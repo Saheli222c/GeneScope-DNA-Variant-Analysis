@@ -1,0 +1,336 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="320596248">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.4(HBB):c.19G&gt;A (p.Glu7Lys) AND Hereditary persistence of fetal hemoglobin</Title>
+  <ReferenceClinVarAssertion ID="7147939" DateLastUpdated="2026-11-14" DateCreated="2023-03-04">
+    <ClinVarAccession Acc="RCV003137529" Version="8" Type="RCV" DateUpdated="2026-11-14" DateCreated="2023-03-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+        <Description DateLastEvaluated="2022-10-29" SubmissionCount="1">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <Description>Paired-end whole-genome sequencing</Description>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="239630703">
+        <Attribute integerValue="1" Type="VariantAlleles"/>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15126" Acc="VCV000015126" Version="163">
+      <Measure Type="single nucleotide variant" ID="30165">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.4(HBB):c.19G&gt;A (p.Glu7Lys)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">E6K</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0010" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0038" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HbC</ElementValue>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5227002:C:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.19G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.19G&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.19G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5069G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4938C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4938C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5069G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5069G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.534C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.534C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70613G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70613G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5227003C&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5227003C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248233C&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248233C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.19G&gt;A" Type="HGVS, previous">NM_000518.4:c.19G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Glu7Lys" Type="HGVS, protein">LRG_1232p1:p.Glu7Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Glu7Lys" Type="HGVS, protein">P68871:p.Glu7Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Glu7Lys" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu7Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Glu7Lys" Accession="NP_000509" Version="1" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu7Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.4:exon 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:exon 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.19G&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">E7K</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">Glu6Lys</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00339" Source="1000 Genomes Project"/>
+          <AlleleFrequency Value="0.00123" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.00414" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00380" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00092" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00536" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+          <AlleleFrequency Value="0.00406" Source="1000 Genomes Project 30x"/>
+        </AlleleFrequencyList>
+        <GlobalMinorAlleleFrequency Value="0.00339" Source="1000 Genomes Project" MinorAllele="T"/>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5227003" stop="5227003" display_start="5227003" display_stop="5227003" variantLength="1" positionVCF="5227003" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248233" stop="5248233" display_start="5248233" display_stop="5248233" variantLength="1" positionVCF="5248233" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="2301" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="227" DB="HBVAR"/>
+        <XRef ID="P68871#VAR_002864" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0010" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0038" DB="OMIM"/>
+        <XRef Type="rs" ID="33930165" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.4(HBB):c.19G&gt;A (p.Glu7Lys)</ElementValue>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">GDX:25245</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">919496</Attribute>
+      </AttributeSet>
+      <XRef ID="CA124780" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="65892">
+      <Trait ID="55601" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hereditary persistence of fetal hemoglobin</ElementValue>
+          <XRef ID="MONDO:0020989" DB="MONDO"/>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Alternate">HPFH</ElementValue>
+          <XRef Type="MIM" ID="141749" DB="OMIM"/>
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="25271"/>
+          <XRef ID="25271" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT Sheet, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Sickle-Cell-Anemia-HBss.pdf</URL>
+          <CitationText>American College of Medical Genetics ACT SHEET, Sickle Cell Anemia, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Beta-Thalassemia-Major-ACT-Sheet.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Newborn Screening ACT Sheet, Hemoglobin F-Only; Hemoglobin F With Decreased A, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Hemoglobin-FS-Algorithm.pdf</URL>
+          <CitationText>ACMG Algorithm, FS: Hemoglobin S Screening Result, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Beta-Thalassemia-Algorithm.pdf</URL>
+          <CitationText>ACMG Algorithm, Hemoglobin F Only or F with Decreased A: Transfusion Dependent or Non Transfusion Dependent beta-Thalassemia; Hb beta 0 Thalassemia; Hb beta+/beta+ Thalassemia; Hb beta0/beta+ Thalassemia Screening Result, 2023</CitationText>
+        </Citation>
+        <XRef ID="MONDO:0020989" DB="MONDO"/>
+        <XRef ID="C0019025" DB="MedGen"/>
+        <XRef Type="MIM" ID="141749" DB="OMIM"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="7114495" SubmissionName="SUB12925816">
+    <ClinVarSubmissionID localKey="b422b5447dfd0e1ce08ba01b1577ad4d" localKeyIsSubmitted="1" submittedAssembly="GRCh38" submitter="Laboratorio de Genetica e Diagnostico Molecular, Hospital Israelita Albert Einstein" submitterDate="2023-03-01"/>
+    <ClinVarAccession Acc="SCV003807059" Version="1" Type="SCV" OrgID="508506" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2023-03-04" DateCreated="2023-03-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2022-10-29">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment>ACMG classification criteria: PS3 strong, PS4 strong, PM2 moderated, PM3 very strong</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Laboratorio de Genetica e Diagnostico Molecular" ID="35047882ed226b59ae516111532a4e3d"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <GeographicOrigin>Brazil</GeographicOrigin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <Description>Paired-end whole-genome sequencing</Description>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1"/>
+      </ObservedData>
+      <TraitSet Type="Finding">
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0000505"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0007663"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0011410"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0031936"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0011343"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0001622"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0001290"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0010519"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0001787"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0010862"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0002342"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0001263"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0025335"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0002194"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0000666"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0000407"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0007359"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0001562"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0001250"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0006934"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0031951"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0001251"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0025336"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0010544"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0000639"/>
+        </Trait>
+      </TraitSet>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.19G&gt;A</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="141749" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

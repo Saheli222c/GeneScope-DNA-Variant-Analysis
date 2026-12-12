@@ -1,0 +1,189 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="303916574">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.316-7C&gt;A AND not specified</Title>
+  <ReferenceClinVarAssertion ID="2285316" DateLastUpdated="2026-05-09" DateCreated="2020-02-10">
+    <ClinVarAccession Acc="RCV001000150" Version="15" Type="RCV" DateUpdated="2026-05-09" DateCreated="2020-02-10"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, conflicting classifications</ReviewStatus>
+        <Description DateLastEvaluated="2018-09-27" SubmissionCount="1">Likely pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="224979240">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="551906" Acc="VCV000551906" Version="28">
+      <Measure Type="single nucleotide variant" ID="546448">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.316-7C&gt;A</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">IVS-II-844</ElementValue>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5225732:G:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.316-7C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.316-7C&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.316-7C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.6339C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_053049" Version="1" Change="g.2054G&gt;T" Type="HGVS, genomic, RefSeqGene">NG_053049.1:g.2054G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.3668G&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.3668G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.6339C&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.6339C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.71883C&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.71883C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5225733G&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5225733G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5246963G&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5246963G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.316-7C&gt;A" Type="HGVS, previous">NM_000518.4:c.316-7C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">intron variant</Attribute>
+          <XRef ID="SO:0001627" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.316-7C&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00003" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00007" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+        </AlleleFrequencyList>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225733" stop="5225733" display_start="5225733" display_stop="5225733" variantLength="1" positionVCF="5225733" referenceAlleleVCF="G" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246963" stop="5246963" display_start="5246963" display_stop="5246963" variantLength="1" positionVCF="5246963" referenceAlleleVCF="G" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">beta-globin gene 3' regulatory region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC110006319</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5223780" stop="5226590" display_start="5223780" display_stop="5226590" Strand="+"/>
+          <XRef ID="110006319" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="5355" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef Type="rs" ID="34483965" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.316-7C&gt;A</ElementValue>
+      </Name>
+      <XRef ID="CA217112896" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="9590">
+      <Trait ID="16789" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">not specified</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">AllHighlyPenetrant</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="public definition">The term 'not specified' was created for use in ClinVar so that submitters can convey the concept that a variant is benign, likely benign, or of uncertain significance for an unspecified set of disorders.  This usage was introduced in 2014 to replace AllHighlyPenetrant.</Attribute>
+        </AttributeSet>
+        <XRef ID="CN169374" DB="MedGen"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="2280881" SubmissionName="Aug 2019 ARUP">
+    <ClinVarSubmissionID localKey="5355|MedGen:CN169374" submittedAssembly="not applicable" submitter="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories" submitterDate="2019-08-05"/>
+    <ClinVarAccession Acc="SCV001156635" Version="1" Type="SCV" OrgID="25969" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2020-02-10" DateCreated="2020-02-10"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2018-09-27">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Likely pathogenic</GermlineClassification>
+      <Comment>The c.[316-12T&gt;C; 316-7C&gt;A] complex variant is reported in the literature in multiple individuals as a very mild beta + thalassemia trait (Belisario 2015, Waye 2013), and has been found in trans with Hb S and Hb C in patients with clinical symptoms (Cross 2007, Belisario 2015, Waye 2013). The c.316-12T&gt;C variant (rs755236703) is only observed on three alleles in the Genome Aggregation Database. The c.316-7C&gt;A variant (rs34483965) is only observed on one allele in the Genome Aggregation Database. These are intronic variants in weakly conserved nucleotides, and computational analyses (Alamut v.2.11) predict that each variant may impact splicing by weakening the nearby canonical acceptor splice site, however, without mRNA analysis it is unclear how the combination of the two variants impact splicing. Based on available information, the c.[316-12T&gt;C; 316-7C&gt;A] complex variant is considered to be likely pathogenic. References: Belisario A et al. Very mild forms of Hb S/beta(+)-thalassemia in Brazilian children. Rev Bras Hematol Hemoter. 2015 37(3):198-201. Cross T et al. Sickle liver disease--an unusual presentation in a compound heterozygote for HbS and a novel beta-thalassemia mutation. Am J Hematol. 2007 82(9):852-4. Waye J et al. Mild beta(+)-thalassemia associated with two linked sequence variants: IVS-II-839 (T&gt;C) and IVS-II-844 (C&gt;A). Hemoglobin. 2013 37(4):378-86.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="ARUP Laboratories, Molecular Genetics and Genomics" ID="5355"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ARUP Molecular Germline Variant Investigation Process</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/w2yp3qyt/arup_molecular_germline_variant_investigation_process.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NC_000011.9:g.5246963G&gt;T</Attribute>
+        </AttributeSet>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">not specified</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="CN169374" Type="CUI"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

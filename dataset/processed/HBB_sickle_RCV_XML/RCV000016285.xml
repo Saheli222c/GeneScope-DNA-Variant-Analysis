@@ -1,0 +1,458 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="320536265">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.4(HBB):c.19G&gt;A (p.Glu7Lys) AND Malaria, resistance to</Title>
+  <ReferenceClinVarAssertion ID="73788" DateLastUpdated="2026-11-14" DateCreated="2013-04-04">
+    <ClinVarAccession Acc="RCV000016285" Version="40" Type="RCV" DateUpdated="2026-11-14" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description DateLastEvaluated="2011-12-02" SubmissionCount="1">protective</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="239555879">
+        <Attribute Type="Description">See Itano and Neel (1950), Neel et al. (1953), Ranney et al. (1953), Hunt and Ingram (1959), Smith and Krevans (1959), Baglioni and Ingram (1961), River et al. (1961), and Fabry et al. (1981).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">13108995</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">13618691</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">13685866</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">14405428</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">14808148</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">17774955</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">7229029</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">14492555</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239555879">
+        <Attribute Type="Description">By restriction haplotyping, Boehm et al. (1985) concluded that the beta-C-globin gene in blacks had a single origin followed by spread of the mutation to other haplotypes through meiotic recombination 5-prime to the beta-globin gene. On 22 of 25 chromosomes studied, they found the same haplotype (defined by 8 polymorphic restriction sites), a haplotype seen only rarely among beta-A-bearing chromosomes. The 3 exceptions showed identity to the typical beta-C allele in the 3-prime end of the beta-globin gene cluster. Trabuchet et al. (1991) presented haplotyping information suggesting a unicentric origin of the HbC mutation in sub-Saharan Africa.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">1680789</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9556665</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239555879">
+        <Attribute Type="Description">Rapid detection of the sickle cell mutation is possible by amplifying the region of codon 6 by PCR and digesting the amplification product by a restriction endonuclease whose recognition site is abolished by the A-to-T mutation, the resulting abnormal fragment being detected with ethidium bromide staining after electrophoresis. Detection of the HbC mutation is more difficult since no known restriction-endonuclease site is abolished or created by the mutation. Fischel-Ghodsian et al. (1990) described a rapid allele-specific PCR amplification technique that allowed detection of the HbC mutation in an even shorter time span than the one required for detecting the HbS mutation (141900.0243).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">2239966</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239555879">
+        <Attribute Type="Description">To test the hypothesis that hemoglobin C protects against severe malaria (611162), Agarwal et al. (2000) conducted a study in the predominantly Dogon population of Bandiagara, Mali, in West Africa, where the frequency of HbC is high (0.087) and that of HbS is low (0.016). They found evidence for an association between HbC and protection against severe malaria in the Dogon population. Indeed, the data suggested less selection for the HbAS state in this group than for HbAC.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">11001883</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239555879">
+        <Attribute Type="Description">In many children with sickle cell disease (603903), functional asplenia develops during the first year of life and septicemia is the leading cause of death in childhood. The risk of septicemia in sickle cell anemia is greatest during the first 3 years of life and is reduced markedly by prophylactic penicillin therapy. Less is known about splenic dysfunction and the risk of overwhelming sepsis in children with SC disease, although functional asplenia has been documented by radionuclide liver-spleen scans in some adult patients (Ballas et al., 1982) and an elevated erythrocyte pit count, a finding that indicates functional asplenia in children with sickle cell anemia, also has been found in some children with SC disease (Pearson et al., 1985). Lane et al. (1994) reported 7 fatal cases of pneumococcal septicemia in children with SC disease. The earliest death occurred in a 1-year-old child who had cyanotic congenital heart; the other children were aged 3.5 to 15 years. Only 1 child had received pneumococcal vaccine or prophylactic penicillin therapy. All 7 children had an acute febrile illness and rapid deterioration despite parenterally administered antibiotic therapy and intensive medical support. Erythrocyte pit counts in 2 patients were 40.3 and 41.7%, respectively (normal, less than 3.6%). Autopsy findings in 5 cases included splenic congestion without infarction in 5, splenomegaly in 4, and bilateral adrenal hemorrhage in 3. Lane et al. (1994) concluded that pneumococcal vaccine should be administered in all children with SC disease. The routine use of prophylactic penicillin therapy in infants and children with SC disease remained controversial. The mutation in codon 6 of HBB in HbS is GAG (glu) to GTG (val); the mutation in HbC is GAG (glu) to AAG (lys). See also 141900.0039 and 141900.0040.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">2412200</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">7137165</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">8201467</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239555879">
+        <Attribute Type="Description">Modiano et al. (2001) performed a large case-control study in Burkina Faso on 4,348 Mossi subjects, and demonstrated that hemoglobin C is associated with a 29% reduction in risk of clinical malaria in HbAC heterozygotes (P = 0.0008) and of 93% in HbCC homozygotes (P = 0.0011). These findings, together with the limited pathology of HbAC and HbCC compared to the severely disadvantaged HbSS and HbSC genotypes and the low HbS gene frequency in the geographic epicenter of HbC, support the hypothesis that, in the long-term and in the absence of malarial control, HbC would replace HbS in central West Africa.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">11713529</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239555879">
+        <Attribute Type="Description">Rihet et al. (2004) surveyed 256 individuals (71 parents and 185 sibs) from 53 families in Burkina Faso over 2 years and found that hemoglobin C carriers were found to have less frequent malaria attacks than AA individuals within the same age group (P = 0.01). Analysis of individual hemoglobin alleles yielded a negative association between HbC and malaria attack (P = 0.00013). Analyses that took into account confounding factors confirmed the negative association of HbC with malaria attack (P = 0.0074) and evidenced a negative correlation between HbC and parasitemia (P = 0.0009).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">14613965</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239555879">
+        <Attribute Type="Description">Fairhurst et al. (2005) reported a marked effect of hemoglobin C on the cell-surface properties of P. falciparum-infected erythrocytes involved in pathogenesis. Relative to parasite-infected normal erythrocytes (HbAA), parasitized AC and CC erythrocytes showed reduced adhesion to endothelial monolayers expressing CD36 (173510) and intercellular adhesion molecule-1 (ICAM1; 147840). They also showed impaired rosetting interactions with nonparasitized erythrocytes, and reduced agglutination in the presence of pooled sera from malaria-immune adults. Abnormal cell-surface display of the main variable cytoadherence ligand, PfEMP-1 (P. falciparum erythrocyte membrane protein-1), correlated with these findings. The abnormalities in PfEMP-1 display were associated with markers of erythrocyte senescence, and were greater in CC than in AC erythrocytes. Fairhurst et al. (2005) suggested that hemoglobin C might protect against malaria by reducing PfEMP1-mediated adherence of parasitized erythrocytes, thereby mitigating the effects of their sequestration in the microvasculature.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">15973412</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239555879">
+        <Attribute Type="Description">Recombinational hotspots are a ubiquitous feature of the human genome, occurring every 60 to 200 kb, and likely contribute to the observed pattern of large haplotypic blocks punctuated by low linkage disequilibrium (LD) over very short (1 to 2 kb) distances. Recombination breaks up ancestral LD and produces new combinations of alleles on which natural selection can act. Positive selection increases the frequency of beneficial mutations, creating LD via genetic 'hitchhiking.' The beta-globin hotspot spans approximately 1 kb and is located approximately 500 bp from the selected site at the beta-globin gene. The close proximity of these beta-globin regions allowed Wood et al. (2005) to empirically examine the signature of selection across a region that recombines at a rate 50 to 90 times higher than the genomic average of 1.1 cM/Mb. Early studies of the HbC polymorphism suggested that this allele was, like the hemoglobin S allele (141900.0243), also subject to balancing selection (Allison, 1954). Subsequently, it was shown that HbC provides protection against Plasmodium falciparum without significantly reducing fitness, indicating that this allele is increasing in frequency as a result of positive directional selection (Agarwal et al., 2000; Modiano et al., 2001; Hedrick, 2004; Rihet et al., 2004). Because the African HbC allele rarely exceeds frequencies of 20% and is geographically concentrated in central West Africa, it is thought that this mutation is very young. Wood et al. (2005) examined the extent of LD surrounding the African HbC allele to estimate its age and the strength of selection acting on this mutation and tested the hypothesis that the beta-globin recombinational hotspot decouples the selected HbC allele from nearby upstream regions. They estimated that the HbC mutation originated less than 5,000 years ago and that selection coefficients are between 0.04 and 0.09. Despite strong selection and the recent origin of the HbC allele, recombination (crossing-over or gene conversion) is observed within 1 kb 5-prime of the selected site on more than one-third of the Hb chromosomes sampled. The rapid decay in LD upstream of the HbC allele demonstrates the large effect the beta-globin hotspot has in mitigating the effects of positive selection on linked variation, in other words a reduction in 'hitchhiking.'</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">11001883</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">11713529</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">14613965</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15000665</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">16175509</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">13115700</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239555879">
+        <Attribute Type="Description">Modiano et al. (2008) adopted 2 partially independent haplotypic approaches to study the Mossi population in Burkina Faso, where both the HbS and HbC alleles are common. They showed that both alleles are monophyletic, but that the HbC allele has acquired higher recombinatorial and DNA slippage haplotypic variability or linkage disequilibrium decay and is likely older than HbS. Modiano et al. (2008) inferred that the HbC allele has accumulated mainly through recessive rather than a semidominant mechanism of selection.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">18048408</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239555879">
+        <Attribute Type="Description">Gouagna et al. (2010) used cross-sectional surveys of 3,739 human subjects and transmission experiments involving 60 children and over 6,000 mosquitoes in Burkina Faso, West Africa, to test whether the HBB variants HbC and HbS, which are protective against malaria, are associated with transmission of the parasite from the human host to the Anopheles mosquito vector. They found that HbC and HbS were associated with significant 2-fold in vivo (P = 1.0 x 10(-6)) and 4-fold ex vivo (P = 7.0 x 10(-5)) increases of parasite transmission from host to vector. In addition, the HbC allele was consistently associated with higher gametocyte rate.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">20305663</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239555879">
+        <Attribute Type="Description">Cyrklaff et al. (2011) found that HbS (141900.0243) and HbC affect the trafficking system that directs parasite-encoded proteins to the surface of infected erythrocytes. Cryoelectron tomography revealed that P. falciparum generates a host-derived actin cytoskeleton within the cytoplasm of wildtype red blood cells that connects the Maurer clefts with the host cell membrane and to which transport vesicles are attached. The actin cytoskeleton and the Maurer clefts were aberrant in erythrocytes containing HbS or HbC. Hemoglobin oxidation products, enriched in HbS and HbC erythrocytes, inhibited actin polymerization in vitro and may account for the protective role in malaria.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">22075726</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15126" Acc="VCV000015126" Version="163">
+      <Measure Type="single nucleotide variant" ID="30165">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.4(HBB):c.19G&gt;A (p.Glu7Lys)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">E6K</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0010" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0038" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HbC</ElementValue>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5227002:C:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.19G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.19G&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.19G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5069G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4938C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4938C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5069G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5069G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.534C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.534C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70613G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70613G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5227003C&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5227003C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248233C&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248233C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.19G&gt;A" Type="HGVS, previous">NM_000518.4:c.19G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Glu7Lys" Type="HGVS, protein">LRG_1232p1:p.Glu7Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Glu7Lys" Type="HGVS, protein">P68871:p.Glu7Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Glu7Lys" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu7Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Glu7Lys" Accession="NP_000509" Version="1" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu7Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.4:exon 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:exon 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.19G&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">E7K</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">Glu6Lys</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00339" Source="1000 Genomes Project"/>
+          <AlleleFrequency Value="0.00123" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.00414" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00380" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00092" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00536" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+          <AlleleFrequency Value="0.00406" Source="1000 Genomes Project 30x"/>
+        </AlleleFrequencyList>
+        <GlobalMinorAlleleFrequency Value="0.00339" Source="1000 Genomes Project" MinorAllele="T"/>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5227003" stop="5227003" display_start="5227003" display_stop="5227003" variantLength="1" positionVCF="5227003" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248233" stop="5248233" display_start="5248233" display_stop="5248233" variantLength="1" positionVCF="5248233" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="2301" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="227" DB="HBVAR"/>
+        <XRef ID="P68871#VAR_002864" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0010" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0038" DB="OMIM"/>
+        <XRef Type="rs" ID="33930165" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.4(HBB):c.19G&gt;A (p.Glu7Lys)</ElementValue>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">GDX:25245</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">919496</Attribute>
+      </AttributeSet>
+      <XRef ID="CA124780" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="1232">
+      <Trait ID="10078" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Malaria, resistance to</ElementValue>
+        </Name>
+        <XRef ID="C2720293" DB="MedGen"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="36553">
+    <ClinVarSubmissionID localKey="141900.0038_MALARIA, RESISTANCE TO" submitter="OMIM" submitterDate="2023-09-15" title="HBB, GLU6LYS_MALARIA, RESISTANCE TO"/>
+    <ClinVarAccession Acc="SCV000036553" Version="5" Type="SCV" OrgID="3" OrganizationCategory="resource" OrgType="primary" DateUpdated="2024-06-09" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2011-12-02">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>protective</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to included disease"/>
+    <ExternalID DB="OMIM" ID="141900.0038" Type="Allelic variant"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">See Itano and Neel (1950), Neel et al. (1953), Ranney et al. (1953), Hunt and Ingram (1959), Smith and Krevans (1959), Baglioni and Ingram (1961), River et al. (1961), and Fabry et al. (1981).</Attribute>
+        <Citation>
+          <ID Source="PubMed">14808148</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">17774955</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">13108995</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">14405428</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">13618691</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">13685866</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">14492555</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">7229029</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">By restriction haplotyping, Boehm et al. (1985) concluded that the beta-C-globin gene in blacks had a single origin followed by spread of the mutation to other haplotypes through meiotic recombination 5-prime to the beta-globin gene. On 22 of 25 chromosomes studied, they found the same haplotype (defined by 8 polymorphic restriction sites), a haplotype seen only rarely among beta-A-bearing chromosomes. The 3 exceptions showed identity to the typical beta-C allele in the 3-prime end of the beta-globin gene cluster. Trabuchet et al. (1991) presented haplotyping information suggesting a unicentric origin of the HbC mutation in sub-Saharan Africa.</Attribute>
+        <Citation>
+          <ID Source="PubMed">9556665</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">1680789</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Rapid detection of the sickle cell mutation is possible by amplifying the region of codon 6 by PCR and digesting the amplification product by a restriction endonuclease whose recognition site is abolished by the A-to-T mutation, the resulting abnormal fragment being detected with ethidium bromide staining after electrophoresis. Detection of the HbC mutation is more difficult since no known restriction-endonuclease site is abolished or created by the mutation. Fischel-Ghodsian et al. (1990) described a rapid allele-specific PCR amplification technique that allowed detection of the HbC mutation in an even shorter time span than the one required for detecting the HbS mutation (141900.0243).</Attribute>
+        <Citation>
+          <ID Source="PubMed">2239966</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">To test the hypothesis that hemoglobin C protects against severe malaria (611162), Agarwal et al. (2000) conducted a study in the predominantly Dogon population of Bandiagara, Mali, in West Africa, where the frequency of HbC is high (0.087) and that of HbS is low (0.016). They found evidence for an association between HbC and protection against severe malaria in the Dogon population. Indeed, the data suggested less selection for the HbAS state in this group than for HbAC.</Attribute>
+        <Citation>
+          <ID Source="PubMed">11001883</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="611162" Type="MIM"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">In many children with sickle cell disease (603903), functional asplenia develops during the first year of life and septicemia is the leading cause of death in childhood. The risk of septicemia in sickle cell anemia is greatest during the first 3 years of life and is reduced markedly by prophylactic penicillin therapy. Less is known about splenic dysfunction and the risk of overwhelming sepsis in children with SC disease, although functional asplenia has been documented by radionuclide liver-spleen scans in some adult patients (Ballas et al., 1982) and an elevated erythrocyte pit count, a finding that indicates functional asplenia in children with sickle cell anemia, also has been found in some children with SC disease (Pearson et al., 1985). Lane et al. (1994) reported 7 fatal cases of pneumococcal septicemia in children with SC disease. The earliest death occurred in a 1-year-old child who had cyanotic congenital heart; the other children were aged 3.5 to 15 years. Only 1 child had received pneumococcal vaccine or prophylactic penicillin therapy. All 7 children had an acute febrile illness and rapid deterioration despite parenterally administered antibiotic therapy and intensive medical support. Erythrocyte pit counts in 2 patients were 40.3 and 41.7%, respectively (normal, less than 3.6%). Autopsy findings in 5 cases included splenic congestion without infarction in 5, splenomegaly in 4, and bilateral adrenal hemorrhage in 3. Lane et al. (1994) concluded that pneumococcal vaccine should be administered in all children with SC disease. The routine use of prophylactic penicillin therapy in infants and children with SC disease remained controversial. The mutation in codon 6 of HBB in HbS is GAG (glu) to GTG (val); the mutation in HbC is GAG (glu) to AAG (lys). See also 141900.0039 and 141900.0040.</Attribute>
+        <Citation>
+          <ID Source="PubMed">7137165</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">2412200</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">8201467</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Modiano et al. (2001) performed a large case-control study in Burkina Faso on 4,348 Mossi subjects, and demonstrated that hemoglobin C is associated with a 29% reduction in risk of clinical malaria in HbAC heterozygotes (P = 0.0008) and of 93% in HbCC homozygotes (P = 0.0011). These findings, together with the limited pathology of HbAC and HbCC compared to the severely disadvantaged HbSS and HbSC genotypes and the low HbS gene frequency in the geographic epicenter of HbC, support the hypothesis that, in the long-term and in the absence of malarial control, HbC would replace HbS in central West Africa.</Attribute>
+        <Citation>
+          <ID Source="PubMed">11713529</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Rihet et al. (2004) surveyed 256 individuals (71 parents and 185 sibs) from 53 families in Burkina Faso over 2 years and found that hemoglobin C carriers were found to have less frequent malaria attacks than AA individuals within the same age group (P = 0.01). Analysis of individual hemoglobin alleles yielded a negative association between HbC and malaria attack (P = 0.00013). Analyses that took into account confounding factors confirmed the negative association of HbC with malaria attack (P = 0.0074) and evidenced a negative correlation between HbC and parasitemia (P = 0.0009).</Attribute>
+        <Citation>
+          <ID Source="PubMed">14613965</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Fairhurst et al. (2005) reported a marked effect of hemoglobin C on the cell-surface properties of P. falciparum-infected erythrocytes involved in pathogenesis. Relative to parasite-infected normal erythrocytes (HbAA), parasitized AC and CC erythrocytes showed reduced adhesion to endothelial monolayers expressing CD36 (173510) and intercellular adhesion molecule-1 (ICAM1; 147840). They also showed impaired rosetting interactions with nonparasitized erythrocytes, and reduced agglutination in the presence of pooled sera from malaria-immune adults. Abnormal cell-surface display of the main variable cytoadherence ligand, PfEMP-1 (P. falciparum erythrocyte membrane protein-1), correlated with these findings. The abnormalities in PfEMP-1 display were associated with markers of erythrocyte senescence, and were greater in CC than in AC erythrocytes. Fairhurst et al. (2005) suggested that hemoglobin C might protect against malaria by reducing PfEMP1-mediated adherence of parasitized erythrocytes, thereby mitigating the effects of their sequestration in the microvasculature.</Attribute>
+        <Citation>
+          <ID Source="PubMed">15973412</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="173510" Type="MIM"/>
+        <XRef DB="OMIM" ID="147840" Type="MIM"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Recombinational hotspots are a ubiquitous feature of the human genome, occurring every 60 to 200 kb, and likely contribute to the observed pattern of large haplotypic blocks punctuated by low linkage disequilibrium (LD) over very short (1 to 2 kb) distances. Recombination breaks up ancestral LD and produces new combinations of alleles on which natural selection can act. Positive selection increases the frequency of beneficial mutations, creating LD via genetic 'hitchhiking.' The beta-globin hotspot spans approximately 1 kb and is located approximately 500 bp from the selected site at the beta-globin gene. The close proximity of these beta-globin regions allowed Wood et al. (2005) to empirically examine the signature of selection across a region that recombines at a rate 50 to 90 times higher than the genomic average of 1.1 cM/Mb. Early studies of the HbC polymorphism suggested that this allele was, like the hemoglobin S allele (141900.0243), also subject to balancing selection (Allison, 1954). Subsequently, it was shown that HbC provides protection against Plasmodium falciparum without significantly reducing fitness, indicating that this allele is increasing in frequency as a result of positive directional selection (Agarwal et al., 2000; Modiano et al., 2001; Hedrick, 2004; Rihet et al., 2004). Because the African HbC allele rarely exceeds frequencies of 20% and is geographically concentrated in central West Africa, it is thought that this mutation is very young. Wood et al. (2005) examined the extent of LD surrounding the African HbC allele to estimate its age and the strength of selection acting on this mutation and tested the hypothesis that the beta-globin recombinational hotspot decouples the selected HbC allele from nearby upstream regions. They estimated that the HbC mutation originated less than 5,000 years ago and that selection coefficients are between 0.04 and 0.09. Despite strong selection and the recent origin of the HbC allele, recombination (crossing-over or gene conversion) is observed within 1 kb 5-prime of the selected site on more than one-third of the Hb chromosomes sampled. The rapid decay in LD upstream of the HbC allele demonstrates the large effect the beta-globin hotspot has in mitigating the effects of positive selection on linked variation, in other words a reduction in 'hitchhiking.'</Attribute>
+        <Citation>
+          <ID Source="PubMed">16175509</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">13115700</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">11001883</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">11713529</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">15000665</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">14613965</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Modiano et al. (2008) adopted 2 partially independent haplotypic approaches to study the Mossi population in Burkina Faso, where both the HbS and HbC alleles are common. They showed that both alleles are monophyletic, but that the HbC allele has acquired higher recombinatorial and DNA slippage haplotypic variability or linkage disequilibrium decay and is likely older than HbS. Modiano et al. (2008) inferred that the HbC allele has accumulated mainly through recessive rather than a semidominant mechanism of selection.</Attribute>
+        <Citation>
+          <ID Source="PubMed">18048408</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Gouagna et al. (2010) used cross-sectional surveys of 3,739 human subjects and transmission experiments involving 60 children and over 6,000 mosquitoes in Burkina Faso, West Africa, to test whether the HBB variants HbC and HbS, which are protective against malaria, are associated with transmission of the parasite from the human host to the Anopheles mosquito vector. They found that HbC and HbS were associated with significant 2-fold in vivo (P = 1.0 x 10(-6)) and 4-fold ex vivo (P = 7.0 x 10(-5)) increases of parasite transmission from host to vector. In addition, the HbC allele was consistently associated with higher gametocyte rate.</Attribute>
+        <Citation>
+          <ID Source="PubMed">20305663</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Cyrklaff et al. (2011) found that HbS (141900.0243) and HbC affect the trafficking system that directs parasite-encoded proteins to the surface of infected erythrocytes. Cryoelectron tomography revealed that P. falciparum generates a host-derived actin cytoskeleton within the cytoplasm of wildtype red blood cells that connects the Maurer clefts with the host cell membrane and to which transport vesicles are attached. The actin cytoskeleton and the Maurer clefts were aberrant in erythrocytes containing HbS or HbC. Hemoglobin oxidation products, enriched in HbS and HbC erythrocytes, inhibited actin polymerization in vitro and may account for the protective role in malaria.</Attribute>
+        <Citation>
+          <ID Source="PubMed">22075726</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">HBB, GLU6LYS</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">GLU6LYS</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="141900.0038" Type="Allelic variant"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="included">MALARIA, RESISTANCE TO</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

@@ -1,0 +1,380 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="320556539">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.4(HBB):c.332T&gt;C (p.Leu111Pro) AND beta Thalassemia</Title>
+  <ReferenceClinVarAssertion ID="1370028" DateLastUpdated="2026-11-14" DateCreated="2018-03-17">
+    <ClinVarAccession Acc="RCV000589517" Version="12" Type="RCV" DateUpdated="2026-11-14" DateCreated="2018-03-17"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, multiple submitters, no conflicts</ReviewStatus>
+        <Description DateLastEvaluated="2025-08-04" SubmissionCount="2">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="239587453">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239587453">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15352" Acc="VCV000015352" Version="30">
+      <Measure Type="single nucleotide variant" ID="30391">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.4(HBB):c.332T&gt;C (p.Leu111Pro)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">L110P</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0262" DB="OMIM"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5225709:A:G</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.332T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.332T&gt;C" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.332T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.6362T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_053049" Version="1" Change="g.2031A&gt;G" Type="HGVS, genomic, RefSeqGene">NG_053049.1:g.2031A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.3645A&gt;G" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.3645A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.6362T&gt;C" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.6362T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.71906T&gt;C" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.71906T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5225710A&gt;G" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5225710A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5246940A&gt;G" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5246940A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.332T&gt;C" Type="HGVS, previous">NM_000518.4:c.332T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Leu111Pro" Type="HGVS, protein">LRG_1232p1:p.Leu111Pro</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Leu111Pro" Type="HGVS, protein">P68871:p.Leu111Pro</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Leu111Pro" Type="HGVS, protein, RefSeq">NP_000509.1:p.Leu111Pro</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Leu111Pro" Accession="NP_000509" Version="1" Type="HGVS, protein, RefSeq">NP_000509.1:p.Leu111Pro</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:exon 3</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.332T&gt;C" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">L111P</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">LEU110PRO</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00001" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.00002" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00001" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00000" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00001" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+        </AlleleFrequencyList>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225710" stop="5225710" display_start="5225710" display_stop="5225710" variantLength="1" positionVCF="5225710" referenceAlleleVCF="A" alternateAlleleVCF="G"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246940" stop="5246940" display_start="5246940" display_stop="5246940" variantLength="1" positionVCF="5246940" referenceAlleleVCF="A" alternateAlleleVCF="G"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">beta-globin gene 3' regulatory region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC110006319</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5223780" stop="5226590" display_start="5223780" display_stop="5226590" Strand="+"/>
+          <XRef ID="110006319" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">15768552</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">2634667</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">2822177</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">3417300</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">18294253</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">19254853</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">12709369</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">21119755</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9140720</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">20437613</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9101288</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">17486498</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">18495504</ID>
+        </Citation>
+        <XRef ID="2221" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="485" DB="HBVAR"/>
+        <XRef ID="P68871#VAR_003033" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0262" DB="OMIM"/>
+        <XRef Type="rs" ID="35256489" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.4(HBB):c.332T&gt;C (p.Leu111Pro)</ElementValue>
+      </Name>
+      <XRef ID="CA125166" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="4697">
+      <Trait ID="11970" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">beta Thalassemia</ElementValue>
+          <XRef ID="65959000" DB="SNOMED CT"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Cooley's anemia</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Erythroblastic anemia</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Mediterranean anemia</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">BTHAL</ElementValue>
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Beta-thalassemia (β-thalassemia) has two clinically significant forms, β-thalassemia major and β-thalassemia intermedia, caused by absent or reduced synthesis of the hemoglobin subunit beta (beta globin chain). Individuals with β-thalassemia major present between ages six and 24 months with pallor due to severe anemia, poor weight gain, stunted growth, mild jaundice, and hepatosplenomegaly. Feeding problems, diarrhea, irritability, and recurrent bouts of fever may occur. Treatment with regular red blood cell transfusions and iron chelation therapy allows for normal growth and development and improves prognosis. Long-term complications associated with iron overload include stunted growth, dilated cardiomyopathy, liver disease, and endocrinopathies. Individuals with β-thalassemia intermedia have a more variable age of presentation due to milder anemia that does not require regular red blood cell transfusions from early childhood. Additional clinical features may include jaundice, cholelithiasis, hepatosplenomegaly, skeletal changes (long bone deformities, characteristic craniofacial features, and osteoporosis), leg ulcers, pulmonary hypertension, extramedullary masses of hyperplastic erythroid marrow, and increased risk of thrombotic complications. Individuals with β-thalassemia intermedia are at risk for iron overload secondary to increased intestinal absorption of iron as a result of dysregulation of iron metabolism caused by ineffective erythropoiesis.</Attribute>
+          <XRef ID="NBK1426" DB="GeneReviews"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="disease mechanism" integerValue="273">loss of function</Attribute>
+          <XRef ID="GTR000501386" DB="Genetic Testing Registry (GTR)"/>
+          <XRef ID="GTR000501909" DB="Genetic Testing Registry (GTR)"/>
+          <XRef ID="GTR000522527" DB="Genetic Testing Registry (GTR)"/>
+          <XRef ID="GTR000556525" DB="Genetic Testing Registry (GTR)"/>
+          <XRef ID="GTR000556526" DB="Genetic Testing Registry (GTR)"/>
+          <XRef ID="GTR000558937" DB="Genetic Testing Registry (GTR)"/>
+          <XRef ID="GTR000570317" DB="Genetic Testing Registry (GTR)"/>
+          <XRef ID="GTR000591289" DB="Genetic Testing Registry (GTR)"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="871"/>
+          <XRef ID="871" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301599</ID>
+          <ID Source="BookShelf">NBK1426</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="ACOG, 2021">
+          <ID Source="PubMed">17197616</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Beta-Thalassemia-Major-ACT-Sheet.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Newborn Screening ACT Sheet, Hemoglobin F-Only; Hemoglobin F With Decreased A, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Hemoglobin-E-ACT-Sheet.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Newborn Screening ACT Sheet, FEA, Hemoglobin E/Beta Plus Thalassemia, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Beta-Thalassemia-Algorithm.pdf</URL>
+          <CitationText>ACMG Algorithm, Hemoglobin F Only or F with Decreased A: Transfusion Dependent or Non Transfusion Dependent beta-Thalassemia; Hb beta 0 Thalassemia; Hb beta+/beta+ Thalassemia; Hb beta0/beta+ Thalassemia Screening Result, 2023</CitationText>
+        </Citation>
+        <XRef ID="MONDO:0019402" DB="MONDO"/>
+        <XRef ID="C0005283" DB="MedGen"/>
+        <XRef ID="848" DB="Orphanet"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="1363474" SubmissionName="2016-2017-variants">
+    <ClinVarSubmissionID localKey="NM_000518.4:c.332T&gt;C|MedGen:C0005283" submittedAssembly="GRCh37" submitter="Women's Health and Genetics/Laboratory Corporation of America, LabCorp" submitterDate="2018-01-25"/>
+    <ClinVarAccession Acc="SCV000697122" Version="1" Type="SCV" OrgID="500026" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2018-03-17" DateCreated="2018-03-17"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2016-08-26">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">19254853</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">2005117</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">21119755</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">15768552</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">10520021</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">2822177</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">18495504</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">3417300</ID>
+      </Citation>
+      <Comment>Variant summary: The HBB c.332T&gt;C (p.Leu111Pro) variant causes a missense change involving a conserved nucleotide with 4/4 in silico tools (SNPs&amp;GO not captured due to low reliability index) predicting a "damaging" outcome. The variant of interest was observed in the large, broad control population, ExAC, with an allele frequency of 1/121382, which does not exceed the estimated maximal expected allele frequency for a pathogenic HBB variant of 1/89. The variant of interest has been reported in multiple affected individuals in both homozygous and compound heterozygous states. In addition, a reputable database cites the variant as "pathogenic." Therefore, the variant of interest has been classified as Pathogenic.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">LabCorp Variant Classification Summary - May 2015</Attribute>
+      <Citation Type="general">
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/rtxspsnt/labcorp_variant_classification_method_-_may_2015.pdf</URL>
+        <CitationText>LabCorp Variant Classification Summary - May 2015.docx</CitationText>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.332T&gt;C</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="dbSNP" ID="35256489" Type="rsNumber"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="C0005283" Type="CUI"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="4085527">
+    <ClinVarSubmissionID localKey="NM_000518.5:c.332T&gt;C|Beta thalassemia" submittedAssembly="GRCh37" submitter="Natera, Inc." submitterDate="2026-02-26"/>
+    <ClinVarAccession Acc="SCV002089188" Version="2" Type="SCV" OrgID="500034" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2026-04-04" DateCreated="2022-04-23"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2025-08-04">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">1576855</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">23530969</ID>
+      </Citation>
+      <Comment Type="public">The c.332T&gt;C variant in HBB is a missense variant predicted to cause substitution of leucine to proline at amino acid 111. This variant is rare in the general population with a frequency below the threshold expected for the associated phenotype(s). This variant has been observed in one or more individuals affected with the associated recessive disease, as either homozygous or compound heterozygous with a second variant (PMID: 1576855, 23530969). Given the available evidence, this variant is classified as Pathogenic.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Natera Variant Classification Schema (03/2026)</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/api/2.0/files/msoyoim1axrv4ddm/natera_clinvar_assertion_criteria_20260328.pdf/?format=attachment</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.332T&gt;C</Attribute>
+        </AttributeSet>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Beta thalassemia</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

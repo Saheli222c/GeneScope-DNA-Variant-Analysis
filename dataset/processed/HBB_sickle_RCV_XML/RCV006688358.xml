@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="318898222">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.112del (p.Trp38fs) AND Beta-thalassemia HBB/LCRB</Title>
+  <ReferenceClinVarAssertion ID="14491251" DateLastUpdated="2026-10-31" DateCreated="2026-05-03">
+    <ClinVarAccession Acc="RCV006688358" Version="1" Type="RCV" DateUpdated="2026-10-31" DateCreated="2026-05-03"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+        <Description DateLastEvaluated="2025-05-29" SubmissionCount="1">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance" integerValue="263">Autosomal recessive inheritance</Attribute>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>no</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="225147792">
+        <Attribute integerValue="1" Type="VariantAlleles"/>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15431" Acc="VCV000015431" Version="121">
+      <Measure Type="Deletion" ID="30470">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.112del (p.Trp38fs)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">CD 36/37 (-T)</ElementValue>
+          <XRef ID="ithaID:134" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226779:AA:A</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.112delT" Type="HGVS, coding" MANESelect="true">NM_000518.5:c.112delT</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.112del</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.112del" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.112del</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5292del</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.312del" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.312del</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4716del" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4716del</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5292del" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5292del</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70836del" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70836del</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226781del" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226781del</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.5248010del" Accession="NC_000011" Version="9" Type="HGVS, genomic, top level">NC_000011.9:g.5248010del</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226780delA" Type="HGVS, genomic, top level, other" integerValue="38">NC_000011.10:g.5226780delA</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248010del" Type="HGVS, genomic, top level, other" integerValue="37">NC_000011.9:g.5248010del</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.5248011del" Accession="NC_000011" Version="9" Type="HGVS, genomic, top level, other">NC_000011.9:g.5248011del</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248011delA" Type="HGVS, genomic, top level, other" integerValue="37">NC_000011.9:g.5248011delA</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248011del" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248011del</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, legacy">HBB:c.112delT</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.112delT" Type="HGVS, previous">NM_000518.4:c.112delT</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.Trp38Glyfs*24</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Trp38fs" Type="HGVS, protein">LRG_1232p1:p.Trp38fs</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Trp38fs" Type="HGVS, protein, RefSeq">NP_000509.1:p.Trp38fs</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:exon 2</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">frameshift variant</Attribute>
+          <XRef ID="SO:0001589" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.112del" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">W38fs</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226780" stop="5226780" display_start="5226780" display_stop="5226780" variantLength="1" positionVCF="5226779" referenceAlleleVCF="CA" alternateAlleleVCF="C"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248010" stop="5248010" display_start="5248010" display_stop="5248010" variantLength="1" positionVCF="5248009" referenceAlleleVCF="CA" alternateAlleleVCF="C"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="6550" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="840" DB="HBVAR"/>
+        <XRef ID="4890402" DB="Labcorp Genetics (formerly Invitae), Labcorp"/>
+        <XRef ID="ithaID:134" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        <XRef Type="Allelic variant" ID="141900.0331" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0341" DB="OMIM"/>
+        <XRef Type="rs" ID="63750532" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.112del (p.Trp38fs)</ElementValue>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">3569470</Attribute>
+      </AttributeSet>
+      <XRef ID="CA125297" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="80504">
+      <Trait ID="65989" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Beta-thalassemia HBB/LCRB</ElementValue>
+          <XRef ID="MONDO:0013517" DB="MONDO"/>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="public definition">Beta-thalassemia (β-thalassemia) has two clinically significant forms, β-thalassemia major and β-thalassemia intermedia, caused by absent or reduced synthesis of the hemoglobin subunit beta (beta globin chain). Individuals with β-thalassemia major present between ages six and 24 months with pallor due to severe anemia, poor weight gain, stunted growth, mild jaundice, and hepatosplenomegaly. Feeding problems, diarrhea, irritability, and recurrent bouts of fever may occur. Treatment with regular red blood cell transfusions and iron chelation therapy allows for normal growth and development and improves prognosis. Long-term complications associated with iron overload include stunted growth, dilated cardiomyopathy, liver disease, and endocrinopathies. Individuals with β-thalassemia intermedia have a more variable age of presentation due to milder anemia that does not require regular red blood cell transfusions from early childhood. Additional clinical features may include jaundice, cholelithiasis, hepatosplenomegaly, skeletal changes (long bone deformities, characteristic craniofacial features, and osteoporosis), leg ulcers, pulmonary hypertension, extramedullary masses of hyperplastic erythroid marrow, and increased risk of thrombotic complications. Individuals with β-thalassemia intermedia are at risk for iron overload secondary to increased intestinal absorption of iron as a result of dysregulation of iron metabolism caused by ineffective erythropoiesis.</Attribute>
+          <XRef ID="NBK1426" DB="GeneReviews"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="24933"/>
+          <XRef ID="24933" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301599</ID>
+          <ID Source="BookShelf">NBK1426</ID>
+        </Citation>
+        <XRef ID="MONDO:0013517" DB="MONDO"/>
+        <XRef ID="CN322236" DB="MedGen"/>
+        <XRef Type="MIM" ID="613985" DB="OMIM"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="14490108" SubmissionName="Run243">
+    <ClinVarSubmissionID localKey="DXB105264|OMIM:613985" submittedAssembly="GRCh37" submitter="First Genomix Gene Laboratory, Genetic Diagnostics Department" submitterDate="2026-04-24"/>
+    <ClinVarAccession Acc="SCV007591742" Version="1" Type="SCV" OrgID="509094" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2026-05-03" DateCreated="2026-05-03"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2025-05-29">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment Type="public">As part of Carrier Screening testing performed at First Genomix, this variant was identified in a heterozygous state in a patient who is not affected with this condition.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="First Genomix Gene Laboratory" ID="DXB105264"/>
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">Autosomal recessive inheritance</Attribute>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>no</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1"/>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.112delT</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="613985" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

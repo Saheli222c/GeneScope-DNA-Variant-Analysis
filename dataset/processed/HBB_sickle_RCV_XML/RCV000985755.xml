@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="93055982">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.4(HBB):c.71T&gt;A (p.Val24Asp) AND not provided</Title>
+  <ReferenceClinVarAssertion ID="2240399" DateLastUpdated="2022-04-23" DateCreated="2020-01-05">
+    <ClinVarAccession Acc="RCV000985755" DateUpdated="2022-04-23" DateCreated="2020-01-05" Version="2" Type="RCV"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+        <Description DateLastEvaluated="2018-11-28" SubmissionCount="1">Uncertain significance</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="97278027">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15358" Acc="VCV000015358" Version="5">
+      <Measure Type="single nucleotide variant" ID="30397">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.4(HBB):c.71T&gt;A (p.Val24Asp)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">V23D</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0271" DB="OMIM"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226950:A:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.71T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.71T&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.71T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5121T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.482A&gt;T" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.482A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4886A&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4886A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5121T&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5121T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70665T&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70665T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226951A&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226951A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248181A&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248181A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.71T&gt;A" Type="HGVS, previous">NM_000518.4:c.71T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Val24Asp" Type="HGVS, protein">LRG_1232p1:p.Val24Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Val24Asp" Type="HGVS, protein">P68871:p.Val24Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Val24Asp" Type="HGVS, protein, RefSeq">NP_000509.1:p.Val24Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.71T&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">V24D</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">VAL23ASP</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226951" stop="5226951" display_start="5226951" display_stop="5226951" variantLength="1" positionVCF="5226951" referenceAlleleVCF="A" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248181" stop="5248181" display_start="5248181" display_stop="5248181" variantLength="1" positionVCF="5248181" referenceAlleleVCF="A" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="269" DB="HBVAR"/>
+        <XRef ID="2850767" DB="Quest Diagnostics Nichols Institute San Juan Capistrano"/>
+        <XRef ID="P68871#VAR_002899" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0271" DB="OMIM"/>
+        <XRef Type="rs" ID="33945546" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.4(HBB):c.71T&gt;A (p.Val24Asp)</ElementValue>
+      </Name>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.4(HBB):c.71T&gt;A (p.Val24Asp)</ElementValue>
+      </Name>
+      <XRef ID="CA125178" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="9460">
+      <Trait ID="17556" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">not provided</ElementValue>
+          <XRef ID="13DG0619" DB="Developmental Genetics Unit, King Faisal Specialist Hospital &amp; Research Centre"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">none provided</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="public definition">The term 'not provided' is registered in MedGen to support identification of submissions to ClinVar for which no condition was named when assessing the variant. 'not provided' differs from 'not specified', which is used when a variant is asserted to be benign, likely benign, or of uncertain significance for conditions that have not been specified.</Attribute>
+        </AttributeSet>
+        <XRef ID="CN517202" DB="MedGen"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="2239201" SubmissionName="SUB6975398">
+    <ClinVarSubmissionID localKey="2850767|not provided" submittedAssembly="GRCh37" submitter="Quest Diagnostics Nichols Institute San Juan Capistrano" submitterDate="2020-03-06"/>
+    <ClinVarAccession Acc="SCV001134238" DateCreated="2020-01-05" DateUpdated="2022-01-01" Version="3" Type="SCV" OrgID="500110" OrganizationCategory="laboratory" OrgType="primary"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2018-11-28">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Uncertain significance</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">18818920</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">19429541</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">9494050</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">26120034</ID>
+      </Citation>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Quest Diagnostics Nichols Institute San Juan Capistrano" ID="2850767"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Quest Diagnostics criteria</Attribute>
+      <Citation>
+        <ID Source="PubMed">26467025</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.71T&gt;A</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">not provided</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

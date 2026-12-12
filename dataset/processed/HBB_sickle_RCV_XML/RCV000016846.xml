@@ -1,0 +1,203 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="262605323">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.253A&gt;G (p.Thr85Ala) AND HEMOGLOBIN SAALE</Title>
+  <ReferenceClinVarAssertion ID="74349" DateLastUpdated="2025-05-16" DateCreated="2013-04-04">
+    <ClinVarAccession Acc="RCV000016846" Version="3" Type="RCV" DateUpdated="2025-05-16" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description DateLastEvaluated="2017-12-12" SubmissionCount="1">other</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="189791872">
+        <Attribute Type="Description">In a 3-year-old anemic German girl, Bisse et al. (2000) detected an abnormal hemoglobin by cation-exchange high performance liquid chromatography. Further studies characterized the variant as a thr84-to-ala replacement in the HBB gene, which the authors named Hb Saale for the river crossing the city in which the proband lived. Hb Saale could be not be separated by electrophoresis or isoelectric focusing. It was found to be slightly unstable, exhibiting a moderate tendency to autooxidize. Functional properties and the heterotropic interactions were similar to those of hemoglobin A.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">10770934</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15579" Acc="VCV000015579" Version="4">
+      <Measure Type="single nucleotide variant" ID="30618">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.253A&gt;G (p.Thr85Ala)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">T84A</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0491" DB="OMIM"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226638:T:C</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.253A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.253A&gt;G" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.253A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5433A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.170T&gt;C" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.170T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_053049" Version="1" Change="g.2960T&gt;C" Type="HGVS, genomic, RefSeqGene">NG_053049.1:g.2960T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4574T&gt;C" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4574T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5433A&gt;G" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5433A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70977A&gt;G" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70977A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226639T&gt;C" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226639T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5247869T&gt;C" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5247869T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.253A&gt;G" Type="HGVS, previous">NM_000518.4:c.253A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Thr85Ala" Type="HGVS, protein">LRG_1232p1:p.Thr85Ala</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Thr85Ala" Type="HGVS, protein, RefSeq">NP_000509.1:p.Thr85Ala</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.253A&gt;G" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">T85A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">THR84ALA</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00000" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+        </AlleleFrequencyList>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226639" stop="5226639" display_start="5226639" display_stop="5226639" variantLength="1" positionVCF="5226639" referenceAlleleVCF="T" alternateAlleleVCF="C"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5247869" stop="5247869" display_start="5247869" display_stop="5247869" variantLength="1" positionVCF="5247869" referenceAlleleVCF="T" alternateAlleleVCF="C"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="2843092" DB="Quest Diagnostics Nichols Institute San Juan Capistrano"/>
+        <XRef Type="Allelic variant" ID="141900.0491" DB="OMIM"/>
+        <XRef Type="rs" ID="35960772" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.253A&gt;G (p.Thr85Ala)</ElementValue>
+      </Name>
+      <XRef ID="CA125482" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="4782">
+      <Trait ID="12055" Type="NamedProteinVariant">
+        <Name>
+          <ElementValue Type="Preferred">HEMOGLOBIN SAALE</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0491" DB="OMIM"/>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="37116">
+    <ClinVarSubmissionID localKey="141900.0491_HEMOGLOBIN SAALE" submitter="OMIM" submitterDate="2017-12-12" title="HBB, THR84ALA_HEMOGLOBIN SAALE"/>
+    <ClinVarAccession Acc="SCV000037116" Version="4" Type="SCV" OrgID="3" OrganizationCategory="resource" OrgType="primary" DateUpdated="2016-07-24" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2017-12-12">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>other</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="OMIM" ID="141900.0491" Type="Allelic variant"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">In a 3-year-old anemic German girl, Bisse et al. (2000) detected an abnormal hemoglobin by cation-exchange high performance liquid chromatography. Further studies characterized the variant as a thr84-to-ala replacement in the HBB gene, which the authors named Hb Saale for the river crossing the city in which the proband lived. Hb Saale could be not be separated by electrophoresis or isoelectric focusing. It was found to be slightly unstable, exhibiting a moderate tendency to autooxidize. Functional properties and the heterotropic interactions were similar to those of hemoglobin A.</Attribute>
+        <Citation>
+          <ID Source="PubMed">10770934</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">HBB, THR84ALA</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">THR84ALA</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="141900.0491" Type="Allelic variant"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">HEMOGLOBIN SAALE</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="298994561">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.4G&gt;A (p.Val2Met) AND not provided</Title>
+  <ReferenceClinVarAssertion ID="11308203" DateLastUpdated="2026-04-04" DateCreated="2025-03-11">
+    <ClinVarAccession Acc="RCV005229803" Version="1" Type="RCV" DateUpdated="2026-04-04" DateCreated="2025-03-11"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+        <Description DateLastEvaluated="2024-02-01" SubmissionCount="1">Likely benign</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="190210698">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15359" Acc="VCV000015359" Version="7">
+      <Measure Type="single nucleotide variant" ID="30398">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.4G&gt;A (p.Val2Met)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HBB, NH2 EXTENSION, VAL1MET, METi RETAINED</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0266" DB="OMIM"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5227017:C:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.4G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.4G&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.4G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5054G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4953C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4953C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5054G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5054G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.549C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.549C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70598G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70598G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5227018C&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5227018C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248248C&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248248C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.4G&gt;A" Type="HGVS, previous">NM_000518.4:c.4G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Val2Met" Type="HGVS, protein">LRG_1232p1:p.Val2Met</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Val2Met" Type="HGVS, protein, RefSeq">NP_000509.1:p.Val2Met</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.4G&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">V2M</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">VAL1MET</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00000" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00001" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+        </AlleleFrequencyList>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5227018" stop="5227018" display_start="5227018" display_stop="5227018" variantLength="1" positionVCF="5227018" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248248" stop="5248248" display_start="5248248" display_stop="5248248" variantLength="1" positionVCF="5248248" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef Type="Allelic variant" ID="141900.0266" DB="OMIM"/>
+        <XRef Type="rs" ID="33958358" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.4G&gt;A (p.Val2Met)</ElementValue>
+      </Name>
+      <XRef ID="CA125180" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="9460">
+      <Trait ID="17556" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">not provided</ElementValue>
+          <XRef ID="13DG0619" DB="Genomic Medicine Center of Excellence, King Faisal Specialist Hospital and Research Centre"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">none provided</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="public definition">The term 'not provided' is registered in MedGen to support identification of submissions to ClinVar for which no condition was named when assessing the variant. 'not provided' differs from 'not specified', which is used when a variant is asserted to be benign, likely benign, or of uncertain significance for conditions that have not been specified.</Attribute>
+        </AttributeSet>
+        <XRef ID="C3661900" DB="MedGen"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="11307660" SubmissionName="2024 ARUP ClinVar Submission">
+    <ClinVarSubmissionID localKey="7726|MedGen:C3661900" submittedAssembly="GRCh37" submitter="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories" submitterDate="2025-01-28"/>
+    <ClinVarAccession Acc="SCV005877804" Version="1" Type="SCV" OrgID="25969" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2025-03-11" DateCreated="2025-03-11"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2024-02-01">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Likely Benign</GermlineClassification>
+      <Comment>The Hb South Florida variant (HBB: c.4G&gt;A; p.Val2Met, also known as Val1Met when numbered from the mature protein, rs33958358, HbVar ID: 713) is reported in the heterozygous state in asymptomatic individuals (Shah 1986). Additionally, it has been reported compound heterozygous with a pathogenic HBB variant in an individual presenting only with beta-thalassemia trait, suggesting a neutral effect for the Hb South Florida variant (Tan 2006 and 2009). Functional studies report this variant interferes with measurements of HbA1c (Boissel 1985, Shah 1986). This variant is reported in ClinVar (Variation ID: 15359). It is only found on one allele in the Genome Aggregation Database, indicating it is not a common polymorphism. Computational analyses predict that this variant is deleterious (REVEL: 0.82). Based on available information this variant is considered to be likely benign. References: Link to HbVar database: https://globin.bx.psu.edu/hbvar/menu.html Boissel JP et al. Amino-terminal processing of proteins: hemoglobin South Florida, a variant with retention of initiator methionine and N alpha-acetylation. Proc Natl Acad Sci U S A. 1985 Dec;82(24):8448-52. PMID: 3866233. Shah SC et al. Hemoglobin South Florida. New variant with normal electrophoretic pattern mistaken for glycosylated hemoglobin. Diabetes. 1986 Oct;35(10):1073-6. PMID: 3758492. Tan JA et al. Characterisation and confirmation of rare beta-thalassaemia mutations in the Malay, Chinese and Indian ethnic groups in Malaysia. Pathology. 2006 Oct;38(5):437-41. PMID: 17008283. Tan JA et al. Interaction of Hb South Florida (codon 1; GTG--&gt;ATG) and HbE, with beta-thalassemia (IVS1-1; G--&gt;A): expression of different clinical phenotypes. Eur J Pediatr. 2009 Sep;168(9):1049-54. PMID: 19034506.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="ARUP Laboratories, Molecular Genetics and Genomics" ID="7726"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ARUP Molecular Germline Variant Investigation Process 2024</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/api/2.0/files/xwiqgyug/arup_molecular_germline_variant_investigation_process_arup-info-0022_2024.pdf/?format=attachment</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NC_000011.9:g.5248248C&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="C3661900" Type="CUI"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

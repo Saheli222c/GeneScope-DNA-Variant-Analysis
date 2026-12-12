@@ -1,0 +1,244 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="318224882">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.2T&gt;G (p.Met1Arg) AND Beta-thalassemia HBB/LCRB</Title>
+  <ReferenceClinVarAssertion ID="11731967" DateLastUpdated="2026-10-31" DateCreated="2025-06-29">
+    <ClinVarAccession Acc="RCV005430107" Version="1" Type="RCV" DateUpdated="2026-10-31" DateCreated="2025-06-29"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description DateLastEvaluated="2017-10-05" SubmissionCount="1">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="197156570">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15434" Acc="VCV000015434" Version="110">
+      <Measure Type="single nucleotide variant" ID="30473">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.2T&gt;G (p.Met1Arg)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Init CD ATG&gt;AGG</ElementValue>
+          <XRef ID="ithaID:45" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5227019:A:C</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.2T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.2T&gt;G" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.2T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5052T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4955A&gt;C" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4955A&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5052T&gt;G" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5052T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.551A&gt;C" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.551A&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70596T&gt;G" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70596T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5227020A&gt;C" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5227020A&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248250A&gt;C" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248250A&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.2T&gt;G" Type="HGVS, previous">NM_000518.4:c.2T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.?</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.Met1?</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Met1Arg" Type="HGVS, protein">LRG_1232p1:p.Met1Arg</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Met1Arg" Type="HGVS, protein, RefSeq">NP_000509.1:p.Met1Arg</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">initiator_codon_variant</Attribute>
+          <XRef ID="SO:0001582" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.2T&gt;G" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.2T&gt;G" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">M1R</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">MET1ARG</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5227020" stop="5227020" display_start="5227020" display_stop="5227020" variantLength="1" positionVCF="5227020" referenceAlleleVCF="A" alternateAlleleVCF="C"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248250" stop="5248250" display_start="5248250" display_stop="5248250" variantLength="1" positionVCF="5248250" referenceAlleleVCF="A" alternateAlleleVCF="C"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="6829" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="ithaID:45" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        <XRef Type="Allelic variant" ID="141900.0344" DB="OMIM"/>
+        <XRef Type="rs" ID="33941849" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.2T&gt;G (p.Met1Arg)</ElementValue>
+      </Name>
+      <XRef ID="CA125299" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="80504">
+      <Trait ID="65989" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Beta-thalassemia HBB/LCRB</ElementValue>
+          <XRef ID="MONDO:0013517" DB="MONDO"/>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="public definition">Beta-thalassemia (β-thalassemia) has two clinically significant forms, β-thalassemia major and β-thalassemia intermedia, caused by absent or reduced synthesis of the hemoglobin subunit beta (beta globin chain). Individuals with β-thalassemia major present between ages six and 24 months with pallor due to severe anemia, poor weight gain, stunted growth, mild jaundice, and hepatosplenomegaly. Feeding problems, diarrhea, irritability, and recurrent bouts of fever may occur. Treatment with regular red blood cell transfusions and iron chelation therapy allows for normal growth and development and improves prognosis. Long-term complications associated with iron overload include stunted growth, dilated cardiomyopathy, liver disease, and endocrinopathies. Individuals with β-thalassemia intermedia have a more variable age of presentation due to milder anemia that does not require regular red blood cell transfusions from early childhood. Additional clinical features may include jaundice, cholelithiasis, hepatosplenomegaly, skeletal changes (long bone deformities, characteristic craniofacial features, and osteoporosis), leg ulcers, pulmonary hypertension, extramedullary masses of hyperplastic erythroid marrow, and increased risk of thrombotic complications. Individuals with β-thalassemia intermedia are at risk for iron overload secondary to increased intestinal absorption of iron as a result of dysregulation of iron metabolism caused by ineffective erythropoiesis.</Attribute>
+          <XRef ID="NBK1426" DB="GeneReviews"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="24933"/>
+          <XRef ID="24933" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301599</ID>
+          <ID Source="BookShelf">NBK1426</ID>
+        </Citation>
+        <XRef ID="MONDO:0013517" DB="MONDO"/>
+        <XRef ID="CN322236" DB="MedGen"/>
+        <XRef Type="MIM" ID="613985" DB="OMIM"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="1538972">
+    <ClinVarSubmissionID localKey="12377|OMIM:613985" submittedAssembly="GRCh37" submitter="Counsyl" submitterDate="2025-06-25"/>
+    <ClinVarAccession Acc="SCV000788668" Version="3" Type="SCV" OrgID="320494" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2025-06-29" DateCreated="2018-08-05"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2017-10-05">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">14715623</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">24086942</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">1517111</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">25525381</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">19429541</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">12955718</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">22335963</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">21797702</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">9101288</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">2306523</ID>
+      </Citation>
+      <Comment>This submission and the accompanying classification are no longer maintained by the submitter. For more information on current observations and classification, please contact variantquestions@myriad.com.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Counsyl" ID="12377"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.2T&gt;G</Attribute>
+        </AttributeSet>
+        <SequenceLocation Assembly="GRCh37" Chr="11" alternateAllele="C" referenceAllele="A" start="5248250" stop="5248250" variantLength="1"/>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="613985" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

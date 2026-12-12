@@ -1,0 +1,362 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="320560029">
+  <RecordStatus>current</RecordStatus>
+  <Replaces>RCV000508011</Replaces>
+  <Title>NM_000518.4(HBB):c.34G&gt;A (p.Val12Ile) AND not provided</Title>
+  <ReferenceClinVarAssertion ID="1733666" DateLastUpdated="2026-11-14" DateCreated="2019-02-18">
+    <ClinVarAccession Acc="RCV000756241" Version="23" Type="RCV" DateUpdated="2026-11-14" DateCreated="2019-02-18"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, multiple submitters, no conflicts</ReviewStatus>
+        <Description DateLastEvaluated="2025-02-17" SubmissionCount="3">Uncertain significance</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="208216939">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="208219336">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="208219336">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15189" Acc="VCV000015189" Version="35">
+      <Measure Type="single nucleotide variant" ID="30228">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.4(HBB):c.34G&gt;A (p.Val12Ile)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">V11I</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0099" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0507" DB="OMIM"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226987:C:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.34G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.34G&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.34G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5084G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4923C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4923C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5084G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5084G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.519C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.519C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70628G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70628G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226988C&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226988C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248218C&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248218C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.34G&gt;A" Type="HGVS, previous">NM_000518.4:c.34G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Val12Ile" Type="HGVS, protein">LRG_1232p1:p.Val12Ile</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Val12Ile" Type="HGVS, protein">P68871:p.Val12Ile</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Val12Ile" Type="HGVS, protein, RefSeq">NP_000509.1:p.Val12Ile</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.34G&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">V12I</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">VAL11ILE</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00005" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.00006" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00007" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00005" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00006" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00008" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+        </AlleleFrequencyList>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226988" stop="5226988" display_start="5226988" display_stop="5226988" variantLength="1" positionVCF="5226988" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248218" stop="5248218" display_start="5248218" display_stop="5248218" variantLength="1" positionVCF="5248218" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="239" DB="HBVAR"/>
+        <XRef ID="843030" DB="Illumina Laboratory Services, Illumina"/>
+        <XRef ID="2832167" DB="Quest Diagnostics Nichols Institute San Juan Capistrano"/>
+        <XRef ID="P68871#VAR_002874" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0099" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0507" DB="OMIM"/>
+        <XRef Type="rs" ID="33974228" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.4(HBB):c.34G&gt;A (p.Val12Ile)</ElementValue>
+      </Name>
+      <XRef ID="CA124888" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="9460">
+      <Trait ID="17556" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">not provided</ElementValue>
+          <XRef ID="13DG0619" DB="Genomic Medicine Center of Excellence, King Faisal Specialist Hospital and Research Centre"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">none provided</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="public definition">The term 'not provided' is registered in MedGen to support identification of submissions to ClinVar for which no condition was named when assessing the variant. 'not provided' differs from 'not specified', which is used when a variant is asserted to be benign, likely benign, or of uncertain significance for conditions that have not been specified.</Attribute>
+        </AttributeSet>
+        <XRef ID="C3661900" DB="MedGen"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="1164989">
+    <ClinVarSubmissionID localKey="S3255|not provided" submittedAssembly="GRCh37" submitter="Quest Diagnostics Nichols Institute San Juan Capistrano" submitterDate="2025-12-02"/>
+    <ClinVarAccession Acc="SCV000601294" Version="7" Type="SCV" OrgID="500110" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2025-12-07" DateCreated="2017-09-30"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2025-02-17">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Uncertain significance</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">28865746</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">3623977</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">1610915</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">24055728</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">35023007</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">31553106</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">32472543</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">19429541</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">19727720</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">6695908</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">1428944</ID>
+      </Citation>
+      <Comment Type="public">The HBB c.34G&gt;A (p.Val12Ile) variant has been reported in the published literature in heterozygous individuals with a normal clinical presentation (PMIDs: 1428944 (1992), 19429541 (2009), 19727720 (2010)). Additionally, this variant is described as having normal stability (HbVar (http://globin.cse.psu.edu/cgi-bin/hbvar/counter)) and not damaging to protein function (PMID: 6695908 (1984)). Analysis of this variant using bioinformatics tools for the prediction of the effect of amino acid changes on protein structure and function yielded predictions that this variant is benign. Based on the available information, we are unable to determine the clinical significance of this variant.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Quest Diagnostics Nichols Institute San Juan Capistrano" ID="S3255"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Quest Diagnostics criteria</Attribute>
+      <Citation>
+        <ID Source="PubMed">26467025</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.34G&gt;A</Attribute>
+        </AttributeSet>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">not provided</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="1730190" SubmissionName="SUB4618058">
+    <ClinVarSubmissionID localKey="7718|Not Provided" submittedAssembly="GRCh37" submitter="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories" submitterDate="2018-10-10"/>
+    <ClinVarAccession Acc="SCV000883990" Version="1" Type="SCV" OrgID="25969" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2019-02-18" DateCreated="2019-02-18"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2018-03-23">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Uncertain significance</GermlineClassification>
+      <Comment>The Hb Hamilton variant (HBB: c.34G&gt;A; Val11Ile) (rs33974228) is not associated with clinical symptoms in heterozygous carriers and demonstrates normal function and relative stability (see HbVar database link and references therein). However, its phenotype when found with other pathogenic globin variants is unknown. Hb Hamilton does not affect the net charge and thus is not detectable by HPLC (see HbVar database link and references therein). This variant is reported in ClinVar (Variation ID: 15189) and is observed in 1:400 live births in the Sardinian population (see HbVar database link and references therein). Based on available information, the clinical significance of this variant is uncertain at this time. REFERENCES HbVar link: http://globin.bx.psu.edu/cgi-bin/hbvar/query_vars3?mode=output&amp;display_format=page&amp;i=239</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Molecular Genetics" ID="7718"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ARUP Molecular Germline Variant Investigation Process</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/w2yp3qyt/arup_molecular_germline_variant_investigation_process.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Alternate">p.Val12Ile</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.34G&gt;A</Attribute>
+        </AttributeSet>
+        <SequenceLocation Assembly="GRCh37" Chr="11" start="5248218" stop="5248218" variantLength="1"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Not Provided</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="5923887" SubmissionName="SUB12507860">
+    <ClinVarSubmissionID localKey="1751203|MedGen:CN517202" submittedAssembly="GRCh37" submitter="Labcorp Genetics (formerly Invitae), Labcorp" submitterDate="2023-01-10"/>
+    <ClinVarAccession Acc="SCV003235744" Version="1" Type="SCV" OrgID="500031" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2023-02-07" DateCreated="2023-02-07"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2018-07-26">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Uncertain significance</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">19727720</ID>
+      </Citation>
+      <Comment>This sequence change replaces valine with isoleucine at codon 12 of the HBB protein (p.Val12Ile). The valine residue is weakly conserved and there is a small physicochemical difference between valine and isoleucine. This variant is present in population databases (rs33974228, ExAC 0.01%). This variant has been observed in individuals with HBB-related conditions (PMID: 19727720) and has been observed in healthy individuals as well (PMID:¬†1610915,¬†3623977). This variant is known as Hb Hamilton in the literature. ClinVar contains an entry for this variant (Variation ID: 15189, 15596). Algorithms developed to predict the effect of missense changes on protein structure and function output the following: SIFT: "Tolerated"; PolyPhen-2: "Benign"; Align-GVGD: "Class C0". The isoleucine amino acid residue is found in multiple mammalian species, suggesting that this missense change does not adversely affect protein function. These predictions have not been confirmed by published functional studies and their clinical significance is uncertain. In summary, the available evidence is currently insufficient to determine the role of this variant in disease. Therefore, it has been classified as a Variant of Uncertain Significance.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Invitae" ID="1751203"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Invitae Variant Classification Sherloc (09022015)</Attribute>
+      <Citation>
+        <ID Source="PubMed">28492532</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NC_000011.9:g.5248218C&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="CN517202" Type="CUI"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

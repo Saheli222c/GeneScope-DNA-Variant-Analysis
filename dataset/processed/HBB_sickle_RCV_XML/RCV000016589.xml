@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="92163734">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.4(HBB):c.212C&gt;A (p.Ala71Asp) AND HEMOGLOBIN SEATTLE</Title>
+  <ReferenceClinVarAssertion ID="74092" DateLastUpdated="2022-04-23" DateCreated="2013-04-04">
+    <ClinVarAccession Acc="RCV000016589" DateUpdated="2022-04-23" DateCreated="2013-04-04" Version="5" Type="RCV"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description DateLastEvaluated="2017-12-12" SubmissionCount="1">other</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="97377798">
+        <Attribute Type="Description">Hemoglobin Seattle was discovered by Stamatoyannopoulos et al. (1969), who showed that it is associated with a considerable decrease in oxygen affinity with almost normal heme-heme interaction and normal Bohr effect. It was their conclusion and that of Huehns et al. (1970) that the change was ala76-to-glu. However, studies reported by Kurachi et al. (1973) led to the conclusion that Hb Seattle has a substitution of alanine by aspartic acid at position 70 of the beta polypeptide. Chow et al. (1994) reported a second example of Hb Seattle in a Ukrainian family.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">4515495</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">5427455</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">7928380</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">5811424</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15346" Acc="VCV000015346" Version="2">
+      <Measure Type="single nucleotide variant" ID="30385">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.4(HBB):c.212C&gt;A (p.Ala71Asp)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">A70D</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0256" DB="OMIM"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226679:G:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.212C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.212C&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.212C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5392C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.211G&gt;T" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.211G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_053049" Version="1" Change="g.3001G&gt;T" Type="HGVS, genomic, RefSeqGene">NG_053049.1:g.3001G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4615G&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4615G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5392C&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5392C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70936C&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70936C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226680G&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226680G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5247910G&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5247910G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Ala71Asp" Type="HGVS, protein">LRG_1232p1:p.Ala71Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Ala71Asp" Type="HGVS, protein">P68871:p.Ala71Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Ala71Asp" Type="HGVS, protein, RefSeq">NP_000509.1:p.Ala71Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.212C&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">A71D</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">ALA70ASP</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226680" stop="5226680" display_start="5226680" display_stop="5226680" variantLength="1" positionVCF="5226680" referenceAlleleVCF="G" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5247910" stop="5247910" display_start="5247910" display_stop="5247910" variantLength="1" positionVCF="5247910" referenceAlleleVCF="G" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="379" DB="HBVAR"/>
+        <XRef ID="P68871#VAR_002969" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0256" DB="OMIM"/>
+        <XRef Type="rs" ID="33946401" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.4(HBB):c.212C&gt;A (p.Ala71Asp)</ElementValue>
+      </Name>
+      <XRef ID="CA125154" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="4620">
+      <Trait ID="11894" Type="NamedProteinVariant">
+        <Name>
+          <ElementValue Type="Preferred">HEMOGLOBIN SEATTLE</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0256" DB="OMIM"/>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="36858">
+    <ClinVarSubmissionID localKey="141900.0256_HEMOGLOBIN SEATTLE" submitter="OMIM" submitterDate="2017-12-12" title="HBB, ALA70ASP_HEMOGLOBIN SEATTLE"/>
+    <ClinVarAccession Acc="SCV000036858" DateCreated="2013-04-04" DateUpdated="2018-03-25" Version="5" Type="SCV" OrgID="3" OrganizationCategory="resource" OrgType="primary"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2017-12-12">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>other</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="OMIM" ID="141900.0256" Type="Allelic variant"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">Hemoglobin Seattle was discovered by Stamatoyannopoulos et al. (1969), who showed that it is associated with a considerable decrease in oxygen affinity with almost normal heme-heme interaction and normal Bohr effect. It was their conclusion and that of Huehns et al. (1970) that the change was ala76-to-glu. However, studies reported by Kurachi et al. (1973) led to the conclusion that Hb Seattle has a substitution of alanine by aspartic acid at position 70 of the beta polypeptide. Chow et al. (1994) reported a second example of Hb Seattle in a Ukrainian family.</Attribute>
+        <Citation>
+          <ID Source="PubMed">5811424</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">5427455</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">4515495</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">7928380</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">HBB, ALA70ASP</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">ALA70ASP</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="141900.0256" Type="Allelic variant"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">HEMOGLOBIN SEATTLE</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

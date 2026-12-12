@@ -1,0 +1,229 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="265457863">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.4(HBB):c.86T&gt;A (p.Leu29Gln) AND Heinz body anemia</Title>
+  <ReferenceClinVarAssertion ID="74115" DateLastUpdated="2025-05-16" DateCreated="2013-04-04">
+    <ClinVarAccession Acc="RCV000016612" Version="29" Type="RCV" DateUpdated="2025-05-16" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description DateLastEvaluated="1986-01-01" SubmissionCount="1">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="191865727">
+        <Attribute Type="Description">This is a form of Hb M, differing from other Hb M variants by the fact that the substitution is not for the histidine at E7 or F8. Hb M (Milwaukee) is another. Severe Heinz body anemia, in addition to methemoglobinemia, is associated with Hb St. Louis. The beta heme group is permanently in a ferric state. See Cohen-Solal et al. (1974), Anderson (1976), Thillet et al. (1976), and Wiedermann et al. (1986).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">186485</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">3557999</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">4281476</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">4808645</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15361" Acc="VCV000015361" Version="2">
+      <Measure Type="single nucleotide variant" ID="30400">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.4(HBB):c.86T&gt;A (p.Leu29Gln)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">L28Q</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0268" DB="OMIM"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226935:A:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.86T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.86T&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.86T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5136T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.467A&gt;T" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.467A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4871A&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4871A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5136T&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5136T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70680T&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70680T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226936A&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226936A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248166A&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248166A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Leu29Gln" Type="HGVS, protein">LRG_1232p1:p.Leu29Gln</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Leu29Gln" Type="HGVS, protein">P68871:p.Leu29Gln</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Leu29Gln" Type="HGVS, protein, RefSeq">NP_000509.1:p.Leu29Gln</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.86T&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">L29Q</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">LEU28GLN</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226936" stop="5226936" display_start="5226936" display_stop="5226936" variantLength="1" positionVCF="5226936" referenceAlleleVCF="A" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248166" stop="5248166" display_start="5248166" display_stop="5248166" variantLength="1" positionVCF="5248166" referenceAlleleVCF="A" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="284" DB="HBVAR"/>
+        <XRef ID="P68871#VAR_035236" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0268" DB="OMIM"/>
+        <XRef Type="rs" ID="33916412" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.4(HBB):c.86T&gt;A (p.Leu29Gln)</ElementValue>
+      </Name>
+      <XRef ID="CA125184" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="6346">
+      <Trait ID="5228" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Heinz body anemia</ElementValue>
+          <XRef ID="HP:0005511" DB="Human Phenotype Ontology"/>
+          <XRef ID="MONDO:0007705" DB="MONDO"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Heinz body hemolytic anemia</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="10718"/>
+          <XRef ID="10718" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <XRef ID="MONDO:0007705" DB="MONDO"/>
+        <XRef ID="C0700299" DB="MedGen"/>
+        <XRef ID="178330" DB="Orphanet"/>
+        <XRef Type="MIM" ID="140700" DB="OMIM"/>
+        <XRef Type="primary" ID="HP:0005511" DB="Human Phenotype Ontology"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="36881">
+    <ClinVarSubmissionID localKey="141900.0268_HEINZ BODY HEMOLYTIC ANEMIA" submitter="OMIM" submitterDate="2017-12-12" title="HBB, LEU28GLN_HEINZ BODY HEMOLYTIC ANEMIA"/>
+    <ClinVarAccession Acc="SCV000036881" Version="3" Type="SCV" OrgID="3" OrganizationCategory="resource" OrgType="primary" DateUpdated="2018-05-09" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="1986-01-01">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to included disease"/>
+    <ExternalID DB="OMIM" ID="141900.0268" Type="Allelic variant"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">This is a form of Hb M, differing from other Hb M variants by the fact that the substitution is not for the histidine at E7 or F8. Hb M (Milwaukee) is another. Severe Heinz body anemia, in addition to methemoglobinemia, is associated with Hb St. Louis. The beta heme group is permanently in a ferric state. See Cohen-Solal et al. (1974), Anderson (1976), Thillet et al. (1976), and Wiedermann et al. (1986).</Attribute>
+        <Citation>
+          <ID Source="PubMed">4281476</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">4808645</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">186485</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">3557999</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">HBB, LEU28GLN</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">LEU28GLN</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="141900.0268" Type="Allelic variant"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="included">HEINZ BODY HEMOLYTIC ANEMIA</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

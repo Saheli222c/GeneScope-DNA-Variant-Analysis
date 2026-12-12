@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="319026868">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.118C&gt;T (p.Gln40Ter) AND Beta zero thalassemia</Title>
+  <ReferenceClinVarAssertion ID="74159" DateLastUpdated="2026-11-07" DateCreated="2013-04-04">
+    <ClinVarAccession Acc="RCV000016656" Version="33" Type="RCV" DateUpdated="2026-11-07" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description DateLastEvaluated="1992-02-01" SubmissionCount="1">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="189306603">
+        <Attribute Type="Description">Chehab et al. (1986) found evidence for new mutation in the codon at beta-39 from CAG (glutamine) to the stop codon TAG. The beta-39 nonsense mutation is the second most common beta-thalassemia (613985) lesion in Italy, accounting for a third of cases, and the most common in Sardinia, accounting for 90% of cases there. In Sardinia, the beta-39 mutation has been identified with 9 different haplotypes. All this suggested to Chehab et al. (1986) that beta-39 is a mutation hotspot. Trecartin et al. (1981) found that the form of beta-zero-thalassemia that is predominant in Sardinia is caused by a single nucleotide mutation at the position corresponding to amino acid number 39 and converting a glutamine codon (CAG) to an amber termination codon (UAG). (Epstein et al. (1963) described 'amber' mutants of phage T4 in a frequently cited paper in a Cold Spring Harbor Symposium on Quantitative Biology. The origin of the unusual name 'amber' is, as Witkowski (1990) called it, 'an interesting footnote in the history of molecular biology.' Edgar (1966) recounted that R. H. Epstein and C. M. Steinberg, then at the California Institute of Technology, had promised Harris Bernstein, then at Yale University, that the mutants, if any were found, would be named after his mother. They were found and were named 'amber,' the English equivalent of 'Bernstein.' The other 2 'stop' codons, UGA and UAA, are sometimes referred to as 'opal' and 'ochre,' respectively.) Rosatelli et al. (1992) used denaturing gradient gel electrophoresis (DGGE) followed by direct sequence analysis of amplified DNA to study 3,000 beta-thalassemia chromosomes in the Sardinian population. They confirmed that the predominant mutation, present in 95.7% of beta-thalassemia chromosomes, was gln39-to-ter.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">1734721</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">6457059</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">2867271</ID>
+        </Citation>
+        <Citation Type="general">
+          <CitationText>Epstein, R. H., Bolle, A., Steinberg, C. M., Kellenberger, E., Boy de la Tour, E., Chevalley, R., Edgar, R. S., Susman, M., Denhardt, G. H., Lielausis, A. Physiological studies of conditional lethal mutants of bacteriophage T4D. Cold Spring Harbor Symp. Quant. Biol. 28: 375-394, 1963.</CitationText>
+        </Citation>
+        <Citation Type="general">
+          <CitationText>Witkowski, J. A. The 51 most-cited articles in the Cold Spring Harbor Symposia on Quantitative Biology. Curr. Contents 33(28): 7-16, 1990.</CitationText>
+        </Citation>
+        <Citation Type="general">
+          <CitationText>Edgar, R. S. Conditional lethals. In: Cairns, J., Stent, G. S., Watson, J. D. Phage and the Origins of Molecular Biology. Cold Spring Harbor, New York: Cold Spring Harbor Laboratory (pub.) 166-170, 1966.</CitationText>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15402" Acc="VCV000015402" Version="169">
+      <Measure Type="single nucleotide variant" ID="30441">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.118C&gt;T (p.Gln40Ter)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Q39*</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0312" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">cd39C&gt;T</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">CD 39 (CAG&gt;TAG)</ElementValue>
+          <XRef ID="ithaID:142" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226773:G:A</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.118C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.118C&gt;T" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.118C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5298C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.305G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.305G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4709G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4709G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5298C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5298C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70842C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70842C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226774G&gt;A" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226774G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248004G&gt;A" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248004G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, legacy">HBB:c.118C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.118C&gt;T" Type="HGVS, previous">NM_000518.4:c.118C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.Gln39Ter</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.Gln40*</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Gln40Ter" Type="HGVS, protein">LRG_1232p1:p.Gln40Ter</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Gln40Ter" Type="HGVS, protein, RefSeq">NP_000509.1:p.Gln40Ter</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.4:exon 2</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:exon 2</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">nonsense</Attribute>
+          <XRef ID="SO:0001587" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.118C&gt;T" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">Q40*</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">GLN39TER</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00008" Source="NHLBI Exome Sequencing Project (ESP) Exome Variant Server"/>
+          <AlleleFrequency Value="0.00020" Source="1000 Genomes Project"/>
+          <AlleleFrequency Value="0.00042" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.00026" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00027" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00014" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00033" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00023" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+          <AlleleFrequency Value="0.00016" Source="1000 Genomes Project 30x"/>
+        </AlleleFrequencyList>
+        <GlobalMinorAlleleFrequency Value="0.00020" Source="1000 Genomes Project" MinorAllele="A"/>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226774" stop="5226774" display_start="5226774" display_stop="5226774" variantLength="1" positionVCF="5226774" referenceAlleleVCF="G" alternateAlleleVCF="A"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248004" stop="5248004" display_start="5248004" display_stop="5248004" variantLength="1" positionVCF="5248004" referenceAlleleVCF="G" alternateAlleleVCF="A"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="2270" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="845" DB="HBVAR"/>
+        <XRef ID="ithaID:142" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        <XRef Type="Allelic variant" ID="141900.0312" DB="OMIM"/>
+        <XRef Type="rs" ID="11549407" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.118C&gt;T (p.Gln40Ter)</ElementValue>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">GDX:25251</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">ALLELE_918</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">1301668</Attribute>
+      </AttributeSet>
+      <XRef ID="CA125259" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="4683">
+      <Trait ID="11956" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Beta zero thalassemia</ElementValue>
+          <XRef ID="86715000" DB="SNOMED CT"/>
+        </Name>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT Sheet, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Sickle-Cell-Anemia-HBss.pdf</URL>
+          <CitationText>American College of Medical Genetics ACT SHEET, Sickle Cell Anemia, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Hemoglobin-EE-ACT-Sheet.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Newborn Screening ACT Sheet, FE, Hemoglobin EE or Hemoglobin E/Beta Zero Thalassemia (Hb EE or Hb E/ß0 Disease), 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Beta-Thalassemia-Major-ACT-Sheet.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Newborn Screening ACT Sheet, Hemoglobin F-Only; Hemoglobin F With Decreased A, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2009">
+          <URL>https://www.acmg.net/PDFLibrary/HB-Screening-Algorithm.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Algorithm, Hb Screening (non-S), 2009</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Hemoglobin-FS-Algorithm.pdf</URL>
+          <CitationText>ACMG Algorithm, FS: Hemoglobin S Screening Result, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Beta-Thalassemia-Algorithm.pdf</URL>
+          <CitationText>ACMG Algorithm, Hemoglobin F Only or F with Decreased A: Transfusion Dependent or Non Transfusion Dependent beta-Thalassemia; Hb beta 0 Thalassemia; Hb beta+/beta+ Thalassemia; Hb beta0/beta+ Thalassemia Screening Result, 2023</CitationText>
+        </Citation>
+        <XRef ID="C0271980" DB="MedGen"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="36925">
+    <ClinVarSubmissionID localKey="141900.0312_BETA-ZERO-THALASSEMIA" submitter="OMIM" submitterDate="2017-12-12" title="HBB, GLN39TER_BETA-ZERO-THALASSEMIA"/>
+    <ClinVarAccession Acc="SCV000036925" Version="2" Type="SCV" OrgID="3" OrganizationCategory="resource" OrgType="primary" DateUpdated="2018-05-09" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="1992-02-01">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="OMIM" ID="141900.0312" Type="Allelic variant"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">Chehab et al. (1986) found evidence for new mutation in the codon at beta-39 from CAG (glutamine) to the stop codon TAG. The beta-39 nonsense mutation is the second most common beta-thalassemia (613985) lesion in Italy, accounting for a third of cases, and the most common in Sardinia, accounting for 90% of cases there. In Sardinia, the beta-39 mutation has been identified with 9 different haplotypes. All this suggested to Chehab et al. (1986) that beta-39 is a mutation hotspot. Trecartin et al. (1981) found that the form of beta-zero-thalassemia that is predominant in Sardinia is caused by a single nucleotide mutation at the position corresponding to amino acid number 39 and converting a glutamine codon (CAG) to an amber termination codon (UAG). (Epstein et al. (1963) described 'amber' mutants of phage T4 in a frequently cited paper in a Cold Spring Harbor Symposium on Quantitative Biology. The origin of the unusual name 'amber' is, as Witkowski (1990) called it, 'an interesting footnote in the history of molecular biology.' Edgar (1966) recounted that R. H. Epstein and C. M. Steinberg, then at the California Institute of Technology, had promised Harris Bernstein, then at Yale University, that the mutants, if any were found, would be named after his mother. They were found and were named 'amber,' the English equivalent of 'Bernstein.' The other 2 'stop' codons, UGA and UAA, are sometimes referred to as 'opal' and 'ochre,' respectively.) Rosatelli et al. (1992) used denaturing gradient gel electrophoresis (DGGE) followed by direct sequence analysis of amplified DNA to study 3,000 beta-thalassemia chromosomes in the Sardinian population. They confirmed that the predominant mutation, present in 95.7% of beta-thalassemia chromosomes, was gln39-to-ter.</Attribute>
+        <Citation>
+          <ID Source="PubMed">2867271</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">6457059</ID>
+        </Citation>
+        <Citation>
+          <CitationText>Epstein, R. H., Bolle, A., Steinberg, C. M., Kellenberger, E., Boy de la Tour, E., Chevalley, R., Edgar, R. S., Susman, M., Denhardt, G. H., Lielausis, A. Physiological studies of conditional lethal mutants of bacteriophage T4D. Cold Spring Harbor Symp. Quant. Biol. 28: 375-394, 1963.</CitationText>
+        </Citation>
+        <Citation>
+          <CitationText>Witkowski, J. A. The 51 most-cited articles in the Cold Spring Harbor Symposia on Quantitative Biology. Curr. Contents 33(28): 7-16, 1990.</CitationText>
+        </Citation>
+        <Citation>
+          <CitationText>Edgar, R. S. Conditional lethals. In: Cairns, J., Stent, G. S., Watson, J. D. Phage and the Origins of Molecular Biology. Cold Spring Harbor, New York: Cold Spring Harbor Laboratory (pub.) 166-170, 1966.</CitationText>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">1734721</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="613985" Type="MIM"/>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">HBB, GLN39TER</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">GLN39TER</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="141900.0312" Type="Allelic variant"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">BETA-ZERO-THALASSEMIA</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

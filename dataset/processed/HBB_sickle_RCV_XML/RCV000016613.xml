@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="298912800">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.4(HBB):c.157G&gt;C (p.Asp53His) AND HEMOGLOBIN SUMMER HILL</Title>
+  <ReferenceClinVarAssertion ID="74116" DateLastUpdated="2026-04-04" DateCreated="2013-04-04">
+    <ClinVarAccession Acc="RCV000016613" Version="4" Type="RCV" DateUpdated="2026-04-04" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description DateLastEvaluated="2017-12-12" SubmissionCount="1">other</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="96318322">
+        <Attribute Type="Description">No hematologic abnormality. See Wilkinson et al. (1980) and Cin et al. (1983).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">6629828</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">7190137</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15362" Acc="VCV000015362" Version="14">
+      <Measure Type="single nucleotide variant" ID="30401">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.4(HBB):c.157G&gt;C (p.Asp53His)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">D52H</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0272" DB="OMIM"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226734:C:G</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.157G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.157G&gt;C" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.157G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5337G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.266C&gt;G" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.266C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4670C&gt;G" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4670C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5337G&gt;C" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5337G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70881G&gt;C" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70881G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226735C&gt;G" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226735C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5247965C&gt;G" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5247965C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.157G&gt;C" Type="HGVS, previous">NM_000518.4:c.157G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Asp53His" Type="HGVS, protein">LRG_1232p1:p.Asp53His</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Asp53His" Type="HGVS, protein">P68871:p.Asp53His</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Asp53His" Type="HGVS, protein, RefSeq">NP_000509.1:p.Asp53His</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.157G&gt;C" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">D53H</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">ASP52HIS</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226735" stop="5226735" display_start="5226735" display_stop="5226735" variantLength="1" positionVCF="5226735" referenceAlleleVCF="C" alternateAlleleVCF="G"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5247965" stop="5247965" display_start="5247965" display_stop="5247965" variantLength="1" positionVCF="5247965" referenceAlleleVCF="C" alternateAlleleVCF="G"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="5280" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="336" DB="HBVAR"/>
+        <XRef ID="P68871#VAR_002944" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0272" DB="OMIM"/>
+        <XRef Type="rs" ID="33961886" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.4(HBB):c.157G&gt;C (p.Asp53His)</ElementValue>
+      </Name>
+      <XRef ID="CA125186" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="4642">
+      <Trait ID="11916" Type="NamedProteinVariant">
+        <Name>
+          <ElementValue Type="Preferred">HEMOGLOBIN SUMMER HILL</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0272" DB="OMIM"/>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="36882">
+    <ClinVarSubmissionID localKey="141900.0272_HEMOGLOBIN SUMMER HILL" submitter="OMIM" submitterDate="2017-12-12" title="HBB, ASP52HIS_HEMOGLOBIN SUMMER HILL"/>
+    <ClinVarAccession Acc="SCV000036882" Version="4" Type="SCV" OrgID="3" OrganizationCategory="resource" OrgType="primary" DateUpdated="2018-03-25" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2017-12-12">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>other</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="OMIM" ID="141900.0272" Type="Allelic variant"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">No hematologic abnormality. See Wilkinson et al. (1980) and Cin et al. (1983).</Attribute>
+        <Citation>
+          <ID Source="PubMed">7190137</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">6629828</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">HBB, ASP52HIS</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">ASP52HIS</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="141900.0272" Type="Allelic variant"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">HEMOGLOBIN SUMMER HILL</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

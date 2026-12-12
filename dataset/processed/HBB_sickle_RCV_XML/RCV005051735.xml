@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="319987356">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.92+1G&gt;A AND Dominant beta-thalassemia</Title>
+  <ReferenceClinVarAssertion ID="10935045" DateLastUpdated="2026-11-07" DateCreated="2025-02-01">
+    <ClinVarAccession Acc="RCV005051735" Version="1" Type="RCV" DateUpdated="2026-11-07" DateCreated="2025-02-01"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+        <Description DateLastEvaluated="2024-06-26" SubmissionCount="1">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="201537654">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15436" Acc="VCV000015436" Version="144">
+      <Measure Type="single nucleotide variant" ID="30475">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.92+1G&gt;A</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">IVS1-1G&gt;A</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">IVS I-1 G&gt;A</ElementValue>
+          <XRef ID="ithaID:101" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226928:C:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.[92+1G&gt;A]" Type="HGVS, coding">NM_000518.4:c.[92+1G&gt;A]</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.92+1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.92+1G&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.92+1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.92+1G&gt;A" Accession="NM_000518.4(HBB)" Type="HGVS, coding, RefSeq">NM_000518.4(HBB):c.92+1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5143G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.460C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.460C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4864C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4864C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5143G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5143G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70687G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70687G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226929C&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226929C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248159C&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248159C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, legacy">HBB:c.92+1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.92+1G&gt;A" Type="HGVS, previous">NM_000518.4(HBB):c.92+1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.92+1G&gt;A" Type="HGVS, previous">NM_000518.4:c.92+1G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.4:intron 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:intron 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">splice donor variant</Attribute>
+          <XRef ID="SO:0001575" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.92+1G&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="nucleotide change">IVS1, G-A, +1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="SubmitterVariantId">D-6677</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00020" Source="1000 Genomes Project"/>
+          <AlleleFrequency Value="0.00005" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00010" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+          <AlleleFrequency Value="0.00031" Source="1000 Genomes Project 30x"/>
+        </AlleleFrequencyList>
+        <GlobalMinorAlleleFrequency Value="0.00020" Source="1000 Genomes Project" MinorAllele="T"/>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226929" stop="5226929" display_start="5226929" display_stop="5226929" variantLength="1" positionVCF="5226929" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248159" stop="5248159" display_start="5248159" display_stop="5248159" variantLength="1" positionVCF="5248159" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="2281" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="817" DB="HBVAR"/>
+        <XRef ID="ithaID:101" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        <XRef Type="Allelic variant" ID="141900.0346" DB="OMIM"/>
+        <XRef Type="rs" ID="33971440" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.92+1G&gt;A</ElementValue>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">GDX:691208</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">ALLELE_5814</Attribute>
+      </AttributeSet>
+      <XRef ID="CA125303" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="6582">
+      <Trait ID="383" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Dominant beta-thalassemia</ElementValue>
+          <XRef ID="MONDO:0011381" DB="MONDO"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Beta-thalassemia, dominant inclusion body type</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Alternate">D-BTHAL</ElementValue>
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="17164"/>
+          <XRef ID="17164" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <XRef ID="MONDO:0011381" DB="MONDO"/>
+        <XRef ID="C1858990" DB="MedGen"/>
+        <XRef ID="231226" DB="Orphanet"/>
+        <XRef ID="848" DB="Orphanet"/>
+        <XRef Type="MIM" ID="603902" DB="OMIM"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="10933760" SubmissionName="SUB14991994">
+    <ClinVarSubmissionID localKey="NM_000518.5:c.92+1G&gt;A|OMIM:603902" submittedAssembly="GRCh37" submitter="Clinical Genomics Laboratory, Washington University in St. Louis" submitterDate="2025-01-06"/>
+    <ClinVarAccession Acc="SCV005685160" Version="1" Type="SCV" OrgID="505219" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2025-02-01" DateCreated="2025-02-01"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2024-06-26">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment>The HBB c.92+1G&gt;A, also published as IVS-I-1 G-&gt;A, variant has been reported in more than twelve individuals affected with b-thalassemia major and b-thalassemia minor (Carrocini GCS et al., PMID: 28366028; Faustino P et al., PMID: 1634236; Jalilian M et al., PMID: 28391758; Shalitin S et al., PMID: 15654898). Of those individuals, four were compound heterozygous for the variant and a pathogenic or likely pathogenic confirmed in trans and eight individuals were homozygous for the variant (Carrocini GCS et al., PMID: 28366028; Faustino, P. et al., PMID: 1634236; Jalilian M et al., PMID: 28391758; Shalitin S et al., PMID: 15654898). This variant has been reported in the ClinVar database as a pathogenic variant by 27 submitters. This variant is only observed on 24 out of 251,366 alleles in the general population (gnomAD v.2.1.1), indicating it is not a common variant. This variant occurs within the canonical splice donor site, which is predicted to cause skipping of the exon, leading to an out of frame transcript. Functional studies show that this variant abolishes correct mRNA splicing, indicating that this variant impacts protein function (Orkin SH et al., PMID: 6190800; Treisman R et al., PMID: 6188062). Another two variants in the same splicing motif, c.92+1G&gt;T and c.92+1G&gt;C, have been reported pathogenic (Variation IDs: 15437 and 869246). Based on available information and the ACMG/AMP guidelines for variant interpretation (Richards S et al., PMID: 25741868), this variant is classified as pathogenic.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.92+1G&gt;A</Attribute>
+        </AttributeSet>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603902" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

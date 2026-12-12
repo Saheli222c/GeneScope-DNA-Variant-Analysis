@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="301343639">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.364G&gt;T (p.Glu122Ter) AND Dominant beta-thalassemia</Title>
+  <ReferenceClinVarAssertion ID="74161" DateLastUpdated="2026-04-12" DateCreated="2013-04-04">
+    <ClinVarAccession Acc="RCV000016658" Version="36" Type="RCV" DateUpdated="2026-04-12" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+        <Description DateLastEvaluated="2022-05-06" SubmissionCount="2">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="201443638">
+        <Attribute Type="Description">See Kazazian et al. (1986), Fei et al. (1989) and Adams et al. (1990).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">2563949</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">4129558</ID>
+        </Citation>
+        <Citation Type="general">
+          <CitationText>Kazazian, H. H., Jr. Personal Communication. 1989. Baltimore, Md.</CitationText>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="201443638">
+        <Attribute Type="Description">Thein et al. (1990) identified the E121X mutation in 3 British families with dominantly inherited inclusion body beta-thalassemia (603902). The clinical features were that of a dominant dyserythropoietic anemia associated with inclusion bodies in normoblasts. The condition was described originally by Weatherall et al. (1973) and was previously labeled dyserythropoietic, congenital, Irish or Weatherall type. The original family reported by Weatherall et al. (1973) was found by Thein et al. (1990) to carry an insertion/deletion mutation with frameshift in the HBB gene (141900.0520).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">1971109</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">20233970</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="201444238">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15404" Acc="VCV000015404" Version="108">
+      <Measure Type="single nucleotide variant" ID="30443">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.364G&gt;T (p.Glu122Ter)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">E121*</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0314" DB="OMIM"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5225677:C:A</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.364G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.364G&gt;T" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.364G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.6394G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_053049" Version="1" Change="g.1999C&gt;A" Type="HGVS, genomic, RefSeqGene">NG_053049.1:g.1999C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.3613C&gt;A" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.3613C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.6394G&gt;T" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.6394G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.71938G&gt;T" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.71938G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5225678C&gt;A" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5225678C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5246908C&gt;A" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5246908C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, legacy">HBB:c.364G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.364G&gt;T" Type="HGVS, previous">NM_000518.4:c.364G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.Glu122*</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Glu122Ter" Type="HGVS, protein">LRG_1232p1:p.Glu122Ter</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Glu122Ter" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu122Ter</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.4:exon 3</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">nonsense</Attribute>
+          <XRef ID="SO:0001587" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.364G&gt;T" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">E122*</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">GLU121TER</Attribute>
+        </AttributeSet>
+        <GlobalMinorAlleleFrequency Value="0.00060" Source="1000 Genomes Project" MinorAllele="G"/>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225678" stop="5225678" display_start="5225678" display_stop="5225678" variantLength="1" positionVCF="5225678" referenceAlleleVCF="C" alternateAlleleVCF="A"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246908" stop="5246908" display_start="5246908" display_stop="5246908" variantLength="1" positionVCF="5246908" referenceAlleleVCF="C" alternateAlleleVCF="A"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">beta-globin gene 3' regulatory region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC110006319</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5223780" stop="5226590" display_start="5223780" display_stop="5226590" Strand="+"/>
+          <XRef ID="110006319" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="12427" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="GTR000500319" DB="Genetic Testing Registry (GTR)"/>
+        <XRef ID="951" DB="HBVAR"/>
+        <XRef Type="Allelic variant" ID="141900.0314" DB="OMIM"/>
+        <XRef Type="rs" ID="33946267" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.364G&gt;T (p.Glu122Ter)</ElementValue>
+      </Name>
+      <XRef ID="CA125263" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="6582">
+      <Trait ID="383" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Dominant beta-thalassemia</ElementValue>
+          <XRef ID="MONDO:0011381" DB="MONDO"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Beta-thalassemia, dominant inclusion body type</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Alternate">D-BTHAL</ElementValue>
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="17164"/>
+          <XRef ID="17164" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <XRef ID="MONDO:0011381" DB="MONDO"/>
+        <XRef ID="C1858990" DB="MedGen"/>
+        <XRef ID="231226" DB="Orphanet"/>
+        <XRef ID="848" DB="Orphanet"/>
+        <XRef Type="MIM" ID="603902" DB="OMIM"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="36927">
+    <ClinVarSubmissionID localKey="141900.0314_BETA-THALASSEMIA, DOMINANT INCLUSION BODY TYPE" submitter="OMIM" submitterDate="2017-12-12" title="HBB, GLU121TER_BETA-THALASSEMIA, DOMINANT INCLUSION BODY TYPE"/>
+    <ClinVarAccession Acc="SCV000036927" Version="3" Type="SCV" OrgID="3" OrganizationCategory="resource" OrgType="primary" DateUpdated="2018-05-09" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2010-06-03">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="OMIM" ID="141900.0314" Type="Allelic variant"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">See Kazazian et al. (1986), Fei et al. (1989) and Adams et al. (1990).</Attribute>
+        <Citation>
+          <CitationText>Kazazian, H. H., Jr. Personal Communication. 1989. Baltimore, Md.</CitationText>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">2563949</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">4129558</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Thein et al. (1990) identified the E121X mutation in 3 British families with dominantly inherited inclusion body beta-thalassemia (603902). The clinical features were that of a dominant dyserythropoietic anemia associated with inclusion bodies in normoblasts. The condition was described originally by Weatherall et al. (1973) and was previously labeled dyserythropoietic, congenital, Irish or Weatherall type. The original family reported by Weatherall et al. (1973) was found by Thein et al. (1990) to carry an insertion/deletion mutation with frameshift in the HBB gene (141900.0520).</Attribute>
+        <Citation>
+          <ID Source="PubMed">1971109</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">20233970</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="603902" Type="MIM"/>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">HBB, GLU121TER</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">GLU121TER</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="141900.0314" Type="Allelic variant"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">BETA-THALASSEMIA, DOMINANT INCLUSION BODY TYPE</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="4987259" SubmissionName="SUB11800792">
+    <ClinVarSubmissionID localKey="NM_000518.4:c.364G&gt;T|MedGen:C4274391" submittedAssembly="GRCh37" submitter="Women's Health and Genetics/Laboratory Corporation of America, LabCorp" submitterDate="2022-07-15"/>
+    <ClinVarAccession Acc="SCV002548063" Version="1" Type="SCV" OrgID="500026" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2022-07-17" DateCreated="2022-07-17"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2022-05-06">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">1971109</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">3014870</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">2207008</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">9875660</ID>
+      </Citation>
+      <Comment>Variant summary: HBB c.364G&gt;T (p.Glu122X, also reported as p.Glu121X) is located in exon 3 (i.e. in the last exon) of the HBB gene. The current variant results in a premature termination codon that is not expected to cause nonsense mediated decay (NMD), but is predicted to cause a C-terminal truncation, removing a part of the 147 amino acid long protein. A truncation downstream of this position has been classified as pathogenic for dominant B-THAL by our laboratory. The variant was absent in 282706 control chromosomes (gnomAD). c.364G&gt;T has been reported in the literature in multiple individuals affected with considerable variation in phenotype, ranging from mild anemia to severe hemolytic anemia with splenomegaly (e.g. Kazazian_1986, Thein_1990, Giordano_1998). The variant segregated with the phenotype in a dominant manner, and the presence of inclusion bodies was also noted in several cases. In at least one of these reported individuals the variant likely occurred as a de novo event (Kazazian 1986). A publication reported the presence of a truncated protein product from a patient, however the amount of the truncated protein was very low, suggesting that this beta-globin variant is highly unstable and is mostly degraded soon after translation, although the presence of the truncated protein product, might also explain the presence of the frequently reported Heinz bodies (Adams_1990). These data indicate that the variant is very likely to be associated with disease. Four ClinVar submitters have assessed the variant since 2014: all four classified the variant as pathogenic. Based on the evidence outlined above, the variant was classified as pathogenic for dominant B-THAL.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">LabCorp Variant Classification Summary - May 2015</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/rtxspsnt/labcorp_variant_classification_method_-_may_2015.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.364G&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="C4274391" Type="CUI"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

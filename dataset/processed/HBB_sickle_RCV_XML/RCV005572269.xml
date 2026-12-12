@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="318226572">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.324C&gt;T (p.Gly108=) AND Inborn genetic diseases</Title>
+  <ReferenceClinVarAssertion ID="12050093" DateLastUpdated="2026-10-31" DateCreated="2025-07-13">
+    <ClinVarAccession Acc="RCV005572269" Version="1" Type="RCV" DateUpdated="2026-10-31" DateCreated="2025-07-13"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+        <Description DateLastEvaluated="2025-03-30" SubmissionCount="1">Likely benign</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="198924700">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="36322" Acc="VCV000036322" Version="71">
+      <Measure Type="single nucleotide variant" ID="44986">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.324C&gt;T (p.Gly108=)</ElementValue>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5225717:G:A</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.324C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.324C&gt;T" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.324C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.6354C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_053049" Version="1" Change="g.2039G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_053049.1:g.2039G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.3653G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.3653G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.6354C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.6354C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.71898C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.71898C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5225718G&gt;A" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5225718G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5246948G&gt;A" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5246948G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.324C&gt;T" Type="HGVS, previous">NM_000518.4:c.324C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Gly108=" Type="HGVS, protein">LRG_1232p1:p.Gly108=</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Gly108=" Type="HGVS, protein, RefSeq">NP_000509.1:p.Gly108=</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">synonymous variant</Attribute>
+          <XRef ID="SO:0001819" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.324C&gt;T" DB="RefSeq"/>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00015" Source="NHLBI Exome Sequencing Project (ESP) Exome Variant Server"/>
+          <AlleleFrequency Value="0.00020" Source="1000 Genomes Project"/>
+          <AlleleFrequency Value="0.00009" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.00029" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00028" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00006" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00002" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00026" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+          <AlleleFrequency Value="0.00016" Source="1000 Genomes Project 30x"/>
+        </AlleleFrequencyList>
+        <GlobalMinorAlleleFrequency Value="0.00020" Source="1000 Genomes Project" MinorAllele="A"/>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225718" stop="5225718" display_start="5225718" display_stop="5225718" variantLength="1" positionVCF="5225718" referenceAlleleVCF="G" alternateAlleleVCF="A"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246948" stop="5246948" display_start="5246948" display_stop="5246948" variantLength="1" positionVCF="5246948" referenceAlleleVCF="G" alternateAlleleVCF="A"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">beta-globin gene 3' regulatory region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC110006319</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5223780" stop="5226590" display_start="5223780" display_stop="5226590" Strand="+"/>
+          <XRef ID="110006319" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="142884" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="741960" DB="Illumina Laboratory Services, Illumina"/>
+        <XRef ID="2838472" DB="Quest Diagnostics Nichols Institute San Juan Capistrano"/>
+        <XRef Type="rs" ID="193922562" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.324C&gt;T (p.Gly108=)</ElementValue>
+      </Name>
+      <XRef ID="CA342866" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="25797">
+      <Trait ID="32761" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Inborn genetic diseases</ElementValue>
+        </Name>
+        <Citation Type="general" Abbrev="Langer et al., 2012">
+          <ID Source="PubMed">22947299</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="SACHDNC, 2013">
+          <ID Source="PubMed">23037933</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="EASAC/FEAM, 2013">
+          <ID Source="PubMed">23169492</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="ESHG/P3G/HUGO/PHGF, 2015">
+          <ID Source="PubMed">25626707</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="Alpha-1 Foundation, 2014">
+          <ID Source="PubMed">24121147</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="NBSTRN, 2015">
+          <ID Source="PubMed">24394680</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="EUNENBS, 2014">
+          <ID Source="PubMed">23652378</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="NSGC, 2014">
+          <ID Source="PubMed">23881473</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="ACMG/ACOG/NSGC/PQF/SMFM, 2015">
+          <ID Source="PubMed">25730230</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="Skirton et al., 2014">
+          <ID Source="PubMed">24022298</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="ACMG, 2013">
+          <ID Source="PubMed">23619275</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="ACOG, 2019">
+          <ID Source="PubMed">31022120</ID>
+        </Citation>
+        <XRef ID="D030342" DB="MeSH"/>
+        <XRef ID="C0950123" DB="MedGen"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="11891363" SubmissionName="FinalClinVarSubmissionFile_20250315to20250615">
+    <ClinVarSubmissionID localKey="a191139|MedGen:C0950123" submittedAssembly="GRCh37" submitter="Ambry Genetics" submitterDate="2025-06-17"/>
+    <ClinVarAccession Acc="SCV006245373" Version="1" Type="SCV" OrgID="61756" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2025-07-13" DateCreated="2025-07-13"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2025-03-30">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Likely benign</GermlineClassification>
+      <Comment>This alteration is classified as likely benign based on a combination of the following: seen in unaffected individuals, population frequency, intact protein function, lack of segregation with disease, co-occurrence, RNA analysis, in silico models, amino acid conservation, lack of disease association in case-control studies, and/or the mechanism of disease or impacted region is inconsistent with a known cause of pathogenicity.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Ambry Genetics" ID="a191139"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Ambry Variant Classification Scheme 2023</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/api/2.0/files/i9igeqse/ambry_variant_classification_scheme_2023.pdf/?format=attachment</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.324C&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="C0950123" Type="CUI"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

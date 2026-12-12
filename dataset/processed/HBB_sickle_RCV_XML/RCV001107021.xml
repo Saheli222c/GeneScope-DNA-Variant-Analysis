@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="315036069">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.246C&gt;A (p.Leu82=) AND Fetal hemoglobin quantitative trait locus 1</Title>
+  <ReferenceClinVarAssertion ID="2573355" DateLastUpdated="2026-09-27" DateCreated="2020-05-31">
+    <ClinVarAccession Acc="RCV001107021" Version="4" Type="RCV" DateUpdated="2026-09-27" DateCreated="2020-05-31"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+        <Description DateLastEvaluated="2017-04-27" SubmissionCount="1">Uncertain significance</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="143176323">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="439778" Acc="VCV000439778" Version="36">
+      <Measure Type="single nucleotide variant" ID="433087">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.246C&gt;A (p.Leu82=)</ElementValue>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226645:G:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.246C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.246C&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.246C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5426C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.177G&gt;T" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.177G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_053049" Version="1" Change="g.2967G&gt;T" Type="HGVS, genomic, RefSeqGene">NG_053049.1:g.2967G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4581G&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4581G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5426C&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5426C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70970C&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70970C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226646G&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226646G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5247876G&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5247876G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.246C&gt;A" Type="HGVS, previous">NM_000518.4:c.246C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.Leu82Leu</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Leu82=" Type="HGVS, protein">LRG_1232p1:p.Leu82=</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Leu82=" Type="HGVS, protein, RefSeq">NP_000509.1:p.Leu82=</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">synonymous variant</Attribute>
+          <XRef ID="SO:0001819" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.246C&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00100" Source="1000 Genomes Project"/>
+          <AlleleFrequency Value="0.00030" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.00022" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00025" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+          <AlleleFrequency Value="0.00094" Source="1000 Genomes Project 30x"/>
+        </AlleleFrequencyList>
+        <GlobalMinorAlleleFrequency Value="0.00100" Source="1000 Genomes Project" MinorAllele="T"/>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226646" stop="5226646" display_start="5226646" display_stop="5226646" variantLength="1" positionVCF="5226646" referenceAlleleVCF="G" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5247876" stop="5247876" display_start="5247876" display_stop="5247876" variantLength="1" positionVCF="5247876" referenceAlleleVCF="G" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="2248" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="100127" DB="Illumina Laboratory Services, Illumina"/>
+        <XRef ID="2846215" DB="Quest Diagnostics Nichols Institute San Juan Capistrano"/>
+        <XRef Type="rs" ID="145669504" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.246C&gt;A (p.Leu82=)</ElementValue>
+      </Name>
+      <XRef ID="CA5839741" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="6347">
+      <Trait ID="1808" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Fetal hemoglobin quantitative trait locus 1</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">HBFQTL1</ElementValue>
+          <XRef Type="MIM" ID="141749" DB="OMIM"/>
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="keyword">Hereditary Persistence of Fetal Hemoglobin</Attribute>
+        </AttributeSet>
+        <XRef ID="C1841621" DB="MedGen"/>
+        <XRef ID="251380" DB="Orphanet"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="2490061" SubmissionName="SUB6641900">
+    <ClinVarSubmissionID localKey="100127|OMIM:141749" submittedAssembly="GRCh37" submitter="Illumina Laboratory Services, Illumina" submitterDate="2020-02-20"/>
+    <ClinVarAccession Acc="SCV001264146" Version="1" Type="SCV" OrgID="504895" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2020-05-31" DateCreated="2020-05-31"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2017-04-27">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Uncertain significance</GermlineClassification>
+      <Comment>This variant was observed as part of a predisposition screen in an ostensibly healthy population. A literature search was performed for the gene, cDNA change, and amino acid change (where applicable). No publications were found based on this search. Allele frequency data from public databases did not allow this variant to be ruled in or out of causing disease. Therefore, this variant is classified as a variant of unknown significance.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Illumina Clinical Services Laboratory" ID="100127"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ICSL Variant Classification Criteria 13 December 2019</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/r0x0xrmc/icsl_variant_classification_criteria_13_december_2019.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.246C&gt;A</Attribute>
+        </AttributeSet>
+        <SequenceLocation Assembly="GRCh37" Chr="11" alternateAllele="T" referenceAllele="G" start="5247876" stop="5247876" variantLength="1"/>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="141749" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

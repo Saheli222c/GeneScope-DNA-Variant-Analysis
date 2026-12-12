@@ -1,0 +1,10 @@
+EvidenceCategory,VariantType,RecordCount
+Benign,SNV,2
+Conflicting,SNV,1
+Likely pathogenic,SNV,2
+Pathogenic,Deletion_or_Complex,8
+Pathogenic,Insertion_or_Complex,2
+Pathogenic,SNV,26
+Pathogenic/Likely pathogenic,SNV,4
+Uncertain significance,SNV,12
+Unclassified,SNV,1

@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="319680811">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.-78A&gt;G AND BETA-PLUS-THALASSEMIA</Title>
+  <ReferenceClinVarAssertion ID="74232" DateLastUpdated="2026-11-07" DateCreated="2013-04-04">
+    <ClinVarAccession Acc="RCV000016729" Version="37" Type="RCV" DateUpdated="2026-11-07" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description DateLastEvaluated="1983-07-25" SubmissionCount="1">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="219111078">
+        <Attribute Type="Description">In Chinese patient with beta-plus-thalassemia, Orkin et al. (1983) found an A-to-G change at position -28 (a TATA box mutation).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">6308558</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15471" Acc="VCV000015471" Version="129">
+      <Measure Type="single nucleotide variant" ID="30510">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.-78A&gt;G</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">-28A&gt;G</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">-28 (A&gt;G)</ElementValue>
+          <XRef ID="ithaID:29" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5227098:T:C</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.-78A&gt;G" Type="HGVS, coding" MANESelect="true">NM_000518.5:c.-78A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.-78A&gt;G" Accession="NM_000518.4(HBB)" Type="HGVS, coding, RefSeq">NM_000518.4(HBB):c.-78A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.4973A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.4973A&gt;G" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.4973A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.5034T&gt;C" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.5034T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.630T&gt;C" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.630T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70517A&gt;G" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70517A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5227099T&gt;C" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5227099T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248329T&gt;C" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248329T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, legacy">HBB:c.-78A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.-78A&gt;G" Type="HGVS, previous">NM_000518.4(HBB):c.-78A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.-78A&gt;G" Type="HGVS, previous">NM_000518.4:c.-78A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:5'UTR</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="nucleotide change">-28A-G, PROMOTER</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00001" Source="The Genome Aggregation Database (gnomAD)"/>
+        </AlleleFrequencyList>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5227099" stop="5227099" display_start="5227099" display_stop="5227099" variantLength="1" positionVCF="5227099" referenceAlleleVCF="T" alternateAlleleVCF="C"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248329" stop="5248329" display_start="5248329" display_stop="5248329" variantLength="1" positionVCF="5248329" referenceAlleleVCF="T" alternateAlleleVCF="C"/>
+        <MeasureRelationship Type="near gene, upstream">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="2310" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="ithaID:29" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        <XRef Type="Allelic variant" ID="141900.0381" DB="OMIM"/>
+        <XRef Type="rs" ID="33931746" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.-78A&gt;G</ElementValue>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">GDX:691384</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">3569493</Attribute>
+      </AttributeSet>
+      <XRef ID="CA125329" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="4364">
+      <Trait ID="11639" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">BETA-PLUS-THALASSEMIA</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0071" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0149" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0168" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0262" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0320" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0321" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0357" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0358" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0359" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0360" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0361" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0362" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0363" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0364" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0366" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0367" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0369" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0370" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0371" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0372" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0373" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0374" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0375" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0376" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0377" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0378" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0379" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0380" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0381" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0382" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0383" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0384" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0385" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0386" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0387" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0398" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0399" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0406" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0417" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0425" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0527" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0528" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0529" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0530" DB="OMIM"/>
+        </Name>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Hemoglobin-E-ACT-Sheet.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Newborn Screening ACT Sheet, FEA, Hemoglobin E/Beta Plus Thalassemia, 2023</CitationText>
+        </Citation>
+        <XRef ID="C3841475" DB="MedGen"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="36999">
+    <ClinVarSubmissionID localKey="141900.0381_BETA-PLUS-THALASSEMIA" submitter="OMIM" submitterDate="2017-12-12" title="HBB, -28A-G, PROMOTER_BETA-PLUS-THALASSEMIA"/>
+    <ClinVarAccession Acc="SCV000036999" Version="3" Type="SCV" OrgID="3" OrganizationCategory="resource" OrgType="primary" DateUpdated="2018-05-09" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="1983-07-25">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="OMIM" ID="141900.0381" Type="Allelic variant"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">In Chinese patient with beta-plus-thalassemia, Orkin et al. (1983) found an A-to-G change at position -28 (a TATA box mutation).</Attribute>
+        <Citation>
+          <ID Source="PubMed">6308558</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">HBB, -28A-G, PROMOTER</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">-28A-G, PROMOTER</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="141900.0381" Type="Allelic variant"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">BETA-PLUS-THALASSEMIA</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

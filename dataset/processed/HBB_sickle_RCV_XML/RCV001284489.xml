@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="320572149">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.4(HBB):c.410G&gt;A (p.Gly137Asp) AND not provided</Title>
+  <ReferenceClinVarAssertion ID="2908255" DateLastUpdated="2026-11-14" DateCreated="2021-01-26">
+    <ClinVarAccession Acc="RCV001284489" Version="25" Type="RCV" DateUpdated="2026-11-14" DateCreated="2021-01-26"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, conflicting classifications</ReviewStatus>
+        <Description DateLastEvaluated="2025-07-31" SubmissionCount="2">Conflicting classifications of pathogenicity</Description>
+        <Explanation DataSource="ClinVar" Type="public">Uncertain significance(1); Likely benign(1)</Explanation>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="239605236">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="239606255">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15202" Acc="VCV000015202" Version="29">
+      <Measure Type="single nucleotide variant" ID="30241">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.4(HBB):c.410G&gt;A (p.Gly137Asp)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">G136D</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0112" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Hb Hope</ElementValue>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5225631:C:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.410G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.410G&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.410G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.6440G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_053049" Version="1" Change="g.1953C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_053049.1:g.1953C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.3567C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.3567C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.6440G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.6440G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.71984G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.71984G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5225632C&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5225632C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5246862C&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5246862C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, legacy">HBB:c.410G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="3" Change="c.410G&gt;A" Type="HGVS, previous">NM_000518.3:c.410G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.410G&gt;A" Type="HGVS, previous">NM_000518.4:c.410G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Gly137Asp" Type="HGVS, protein">LRG_1232p1:p.Gly137Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Gly137Asp" Type="HGVS, protein">P68871:p.Gly137Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Gly137Asp" Type="HGVS, protein, RefSeq">NP_000509.1:p.Gly137Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Gly137Asp" Accession="NP_000509" Version="1" Type="HGVS, protein, RefSeq">NP_000509.1:p.Gly137Asp</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.410G&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">G137D</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">GLY136ASP</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00001" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00001" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00002" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+        </AlleleFrequencyList>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225632" stop="5225632" display_start="5225632" display_stop="5225632" variantLength="1" positionVCF="5225632" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246862" stop="5246862" display_start="5246862" display_stop="5246862" variantLength="1" positionVCF="5246862" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">beta-globin gene 3' regulatory region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC110006319</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5223780" stop="5226590" display_start="5223780" display_stop="5226590" Strand="+"/>
+          <XRef ID="110006319" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">14282052</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15658184</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">1634366</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">2703363</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">6500990</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">19460936</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">12764548</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">20838957</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">19440680</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">17655700</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">721614</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">6874374</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">6723027</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9575456</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">6744613</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15697092</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">1428947</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">808079</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">16540415</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">11791878</ID>
+        </Citation>
+        <XRef ID="2213" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="548" DB="HBVAR"/>
+        <XRef ID="P68871#VAR_003075" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0112" DB="OMIM"/>
+        <XRef Type="rs" ID="33949486" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.4(HBB):c.410G&gt;A (p.Gly137Asp)</ElementValue>
+      </Name>
+      <XRef ID="CA124914" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="9460">
+      <Trait ID="17556" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">not provided</ElementValue>
+          <XRef ID="13DG0619" DB="Genomic Medicine Center of Excellence, King Faisal Specialist Hospital and Research Centre"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">none provided</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="public definition">The term 'not provided' is registered in MedGen to support identification of submissions to ClinVar for which no condition was named when assessing the variant. 'not provided' differs from 'not specified', which is used when a variant is asserted to be benign, likely benign, or of uncertain significance for conditions that have not been specified.</Attribute>
+        </AttributeSet>
+        <XRef ID="C3661900" DB="MedGen"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="1167596">
+    <ClinVarSubmissionID localKey="2213|MedGen:C3661900" submittedAssembly="GRCh37" submitter="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories" submitterDate="2026-01-09"/>
+    <ClinVarAccession Acc="SCV000603900" Version="10" Type="SCV" OrgID="25969" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2026-01-24" DateCreated="2017-03-02"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2025-07-31">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Likely Benign</GermlineClassification>
+      <Comment Type="public">The Hb Hope variant (HBB c.410G&gt;A; p.Gly137Asp, also known as Gly136Asp when numbered from the mature protein; HbVar ID: 548, rs33949486) has been reported in numerous individuals, either found as a heterozygote (Minnich 1965) or in combination with other pathogenic variants (Ingle 2004, Cook 2013, HbVar and references therein). Although this hemoglobin variant is mildly unstable, has reduced oxygen affinity (Minnich 1965), and has been reported to interfere with measurements of HbA1c levels (Chakraborty 2015), it has not been associated with significant clinical phenotypes when found in combination with Hb S/C/E or beta thalassemia traits (Ingle 2004, Cook 2013). The variant is reported in ClinVar (Variation ID: 15202) and is found in the general population with an overall allele frequency of 0.001% (3/251372 alleles) in the Genome Aggregation Database. Based on available information, this variant is considered to be likely benign. References: Link to HbVar database: https://globin.bx.psu.edu/hbvar/menu.html Chakraborty S et al. Interference of the Hope Hemoglobin With Hemoglobin A1c Results. Lab Med. 2015 Summer;46(3):221-5. PMID: 26199262 Cook C et al. The clinical and laboratory spectrum of Hb C [beta6(A3)Glu?Lys, GAG&gt;AAG] disease. Hemoglobin. 2013;37(1):16-25. PMID: 23297836. Ingle J et al. Hb Hope [beta136(H14)Gly--&gt;Asp (GGT--&gt;GAT)]: interactions with Hb S [beta6(A3)Glu--&gt;Val (GAG--&gt;GTG)], other variant hemoglobins and thalassemia. Hemoglobin. 2004; 28(4):277-85. PMID: 15658184. Minnich V et al. Hemoglobin Hope: A beta chain variant. Blood. 1965;25:830-8. PMID: 14282052.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="ARUP Laboratories, Molecular Genetics and Genomics" ID="2213"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ARUP Molecular Germline Variant Investigation Process 2024</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/api/2.0/files/xwiqgyug/arup_molecular_germline_variant_investigation_process_arup-info-0022_2024.pdf/?format=attachment</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NC_000011.9:g.5246862C&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="C3661900" Type="CUI"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="2897636">
+    <ClinVarSubmissionID localKey="S4833|not provided" submittedAssembly="GRCh37" submitter="Quest Diagnostics Nichols Institute San Juan Capistrano" submitterDate="2025-12-02"/>
+    <ClinVarAccession Acc="SCV001470316" Version="5" Type="SCV" OrgID="500110" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2025-12-07" DateCreated="2021-01-26"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2025-06-18">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Uncertain significance</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">35023007</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">31164695</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">31240559</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">31553106</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">6500990</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">808079</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">26351951</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">28125089</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">25244406</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">1428947</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">1634366</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">22145566</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">14282052</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">932531</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">429843</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">37058522</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">38504512</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">38649425</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">38895162</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">29464999</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">31106603</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">33244864</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">33287582</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">23297836</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">19429541</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">15658184</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">26524961</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">27207683</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">25130136</ID>
+      </Citation>
+      <Comment Type="public">The HBB c.410G&gt;A (p.Gly137Asp) variant (also known as Hb Hope) has been reported to be mildly unstable, with normal Bohr effect but decreased oxygen affinity and cooperativity (PMID: 932531 (1976)). Individuals who carry this variant in combination with Hb E (HBB c.79G&gt;A (p.Glu27Lys)) or Hb C (HBB c.19G&gt;A (p.Glu7Lys)) have a normal clinical presentation (PMID: 14282052 (1965), 1634366 (1992), 23297836 (2013), 25244406 (2014), 38504512 (2024), 38649425 (2024)). However, compound heterozygosity of this variant with Hb S (HBB c.20A&gt;T (p.Glu7Val)) or Hb Grady (HBA1 or HBA2 p.Thr119_Pro120insGluPheThr) is associated with mild hemolytic anemia (PMID: 6500990 (1984), 26351951 (2016)). This variant has also been identified in individuals with deletional alpha thalassemia intermedia (--SEA/-alpha3.7) (PMID: 22145566 (2012)) or deletional alpha thalassemia with mild microcytic hypochromic anemia (--SEA/alphaalpha) (PMID: 38895162 (2024)). The frequency of this variant in the general population (Genome Aggregation Database, http://gnomad.broadinstitute.org) is uninformative in the assessment of its pathogenicity. Analysis of this variant using bioinformatics tools for the prediction of the effect of amino acid changes on protein structure and function yielded predictions that this variant is damaging. Based on the available information, we are unable to determine the clinical significance of this variant.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Quest Diagnostics Nichols Institute San Juan Capistrano" ID="S4833"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Quest Diagnostics criteria</Attribute>
+      <Citation>
+        <ID Source="PubMed">26467025</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.410G&gt;A</Attribute>
+        </AttributeSet>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">not provided</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

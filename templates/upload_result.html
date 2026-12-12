@@ -1,0 +1,237 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeneScope - Patient DNA Analysis</title>
+
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            padding: 30px;
+            background: #f1f5fb;
+            font-family: Arial, sans-serif;
+            color: #172b45;
+        }
+
+        .container {
+            max-width: 950px;
+            margin: 30px auto;
+            padding: 35px;
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(0,0,0,.07);
+        }
+
+        h1 { color: #153b5b; }
+
+        h2 {
+            color: #128585;
+            margin-top: 30px;
+        }
+
+        .subtitle { color: #788596; }
+
+        .upload-box {
+            margin-top: 25px;
+            padding: 25px;
+            background: #f3f7fa;
+            border-radius: 12px;
+        }
+
+        input[type="file"] {
+            display: block;
+            width: 100%;
+            margin: 20px 0;
+            padding: 15px;
+            background: white;
+            border: 1px solid #d6dee8;
+            border-radius: 8px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 22px;
+            border: none;
+            background: #128585;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .button:hover { background: #106c70; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .stat {
+            padding: 22px;
+            background: #f3f6fa;
+            border-radius: 12px;
+        }
+
+        .stat span {
+            display: block;
+            color: #788596;
+            margin-bottom: 12px;
+        }
+
+        .stat strong {
+            font-size: 25px;
+            color: #128585;
+        }
+
+        .sequence {
+            padding: 18px;
+            background: #edf4f8;
+            border-radius: 10px;
+            overflow-wrap: anywhere;
+            line-height: 1.8;
+            font-family: monospace;
+        }
+
+        .message {
+            margin-top: 20px;
+            padding: 15px;
+            background: #fff0ef;
+            color: #b33b36;
+            border-radius: 8px;
+        }
+
+        .warning {
+            margin-top: 30px;
+            padding: 17px;
+            background: #fff8e5;
+            border-left: 5px solid #d7a83d;
+            color: #766333;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; }
+            .container { padding: 20px; }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>GeneScope – Patient DNA Analysis</h1>
+
+    <p class="subtitle">
+        Upload a DNA sequence in FASTA, FA or TXT format.
+    </p>
+
+    <div class="upload-box">
+
+        <h2>Upload Patient DNA Sequence</h2>
+
+        <form
+            action="{{ url_for('upload_sequence') }}"
+            method="POST"
+            enctype="multipart/form-data"
+        >
+
+            <label for="dna_file">
+                Select your DNA sequence file:
+            </label>
+
+            <input
+                type="file"
+                id="dna_file"
+                name="dna_file"
+                accept=".fasta,.fa,.txt"
+                required
+            >
+
+            <button type="submit" class="button">
+                Analyze DNA Sequence
+            </button>
+
+        </form>
+
+    </div>
+
+    {% if message %}
+        <div class="message">
+            {{ message }}
+        </div>
+    {% endif %}
+
+    {% if result %}
+
+        <h2>DNA Sequence Analysis Summary</h2>
+
+        <div class="grid">
+
+            <div class="stat">
+                <span>Total DNA Length</span>
+                <strong>{{ result.length }} bp</strong>
+            </div>
+
+            <div class="stat">
+                <span>GC Content</span>
+                <strong>{{ result.gc_content }}%</strong>
+            </div>
+
+            <div class="stat">
+                <span>Adenine (A)</span>
+                <strong>{{ result.a_count }}</strong>
+            </div>
+
+            <div class="stat">
+                <span>Thymine (T)</span>
+                <strong>{{ result.t_count }}</strong>
+            </div>
+
+            <div class="stat">
+                <span>Guanine (G)</span>
+                <strong>{{ result.g_count }}</strong>
+            </div>
+
+            <div class="stat">
+                <span>Cytosine (C)</span>
+                <strong>{{ result.c_count }}</strong>
+            </div>
+
+            <div class="stat">
+                <span>Unknown bases (N)</span>
+                <strong>{{ result.n_count }}</strong>
+            </div>
+
+        </div>
+
+        <h2>DNA Sequence Preview</h2>
+
+        <div class="sequence">
+            {{ result.sequence_preview }}
+        </div>
+
+    {% endif %}
+
+    <div class="warning">
+        <strong>Research prototype only.</strong>
+        This feature calculates DNA sequence statistics.
+        It does not yet identify pathogenic variants or diagnose
+        a genetic disorder.
+    </div>
+
+    <a href="/" class="button">
+        Back to Dashboard
+    </a>
+
+</div>
+
+</body>
+</html>

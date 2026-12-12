@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="318231474">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.316-2A&gt;G AND Thymoma</Title>
+  <ReferenceClinVarAssertion ID="13188262" DateLastUpdated="2026-10-31" DateCreated="2025-11-02">
+    <ClinVarAccession Acc="RCV005887591" Version="1" Type="RCV" DateUpdated="2026-10-31" DateCreated="2025-11-02"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <NoClassification>
+        <ReviewStatus>no classification provided</ReviewStatus>
+        <Description SubmissionCount="1">evidence_only</Description>
+      </NoClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <MeasureSet Type="Variant" ID="21191" Acc="VCV000021191" Version="123">
+      <Measure Type="single nucleotide variant" ID="34043">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.316-2A&gt;G</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">IVS11-849A&gt;G</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">IVS II-849 (A&gt;G)</ElementValue>
+          <XRef ID="ithaID:223" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5225727:T:C</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.316-2A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.316-2A&gt;G" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.316-2A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.316-2A&gt;G" Accession="NM_000518.4(HBB)" Type="HGVS, coding, RefSeq">NM_000518.4(HBB):c.316-2A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.6344A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_053049" Version="1" Change="g.2049T&gt;C" Type="HGVS, genomic, RefSeqGene">NG_053049.1:g.2049T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.3663T&gt;C" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.3663T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.6344A&gt;G" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.6344A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.71888A&gt;G" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.71888A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5225728T&gt;C" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5225728T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5246958T&gt;C" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5246958T&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, legacy">HBB:c.316-2A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.316-2A&gt;G" Type="HGVS, previous">NM_000518.4(HBB):c.316-2A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.316-2A&gt;G" Type="HGVS, previous">NM_000518.4:c.316-2A&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:exon 3</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">splice acceptor variant</Attribute>
+          <XRef ID="SO:0001574" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.316-2A&gt;G" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="nucleotide change">IVS2, A-G, -2</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00020" Source="1000 Genomes Project"/>
+          <AlleleFrequency Value="0.00001" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.00003" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00001" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00010" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+          <AlleleFrequency Value="0.00016" Source="1000 Genomes Project 30x"/>
+        </AlleleFrequencyList>
+        <GlobalMinorAlleleFrequency Value="0.00020" Source="1000 Genomes Project" MinorAllele="C"/>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225728" stop="5225728" display_start="5225728" display_stop="5225728" variantLength="1" positionVCF="5225728" referenceAlleleVCF="T" alternateAlleleVCF="C"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246958" stop="5246958" display_start="5246958" display_stop="5246958" variantLength="1" positionVCF="5246958" referenceAlleleVCF="T" alternateAlleleVCF="C"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">beta-globin gene 3' regulatory region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC110006319</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5223780" stop="5226590" display_start="5223780" display_stop="5226590" Strand="+"/>
+          <XRef ID="110006319" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="2223" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="940" DB="HBVAR"/>
+        <XRef ID="ithaID:223" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        <XRef Type="Allelic variant" ID="141900.0353" DB="OMIM"/>
+        <XRef Type="rs" ID="33914668" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.316-2A&gt;G</ElementValue>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">GDX:25255</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">3569455</Attribute>
+      </AttributeSet>
+      <XRef ID="CA341711" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="35164">
+      <Trait ID="37000" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Thymoma</ElementValue>
+          <XRef ID="HP:0100522" DB="Human Phenotype Ontology"/>
+          <XRef ID="MONDO:0006456" DB="MONDO"/>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="16922"/>
+          <XRef ID="16922" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <Citation Type="practice guideline" Abbrev="NCCN, 2023">
+          <URL>https://www.nccn.org/professionals/physician_gls/pdf/thymic.pdf</URL>
+          <CitationText>NCCN Clinical Practice Guidelines in Oncology (NCCN Guidelines®), Thymomas and Thymic Carcinomas, 2023</CitationText>
+        </Citation>
+        <XRef ID="MONDO:0006456" DB="MONDO"/>
+        <XRef ID="D013945" DB="MeSH"/>
+        <XRef ID="C0040100" DB="MedGen"/>
+        <XRef Type="primary" ID="HP:0100522" DB="Human Phenotype Ontology"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="12864502" SubmissionName="SUB15692110">
+    <ClinVarSubmissionID localKey="VSMv4_528386|MedGen:C0040100|NoClassification|RNAseq|8EC0B1FFEC9972AF854239279EA20501" submittedAssembly="GRCh37" submitter="Dr. Peter K. Rogan Lab, Western University" submitterDate="2025-10-17"/>
+    <ClinVarAccession Acc="SCV006771417" Version="1" Type="SCV" OrgID="505643" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2025-11-02" DateCreated="2025-11-02"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification>
+      <ReviewStatus>no classification provided</ReviewStatus>
+      <NoClassification>evidence_only</NoClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Dr. Peter K. Rogan Lab" ID="VSMv4_528386"/>
+    <ObservedIn Type="Functional">
+      <Sample>
+        <Origin>not applicable</Origin>
+        <Tissue>Thymoma (THYM)</Tissue>
+        <CellLine>TCGA-XM-A8RI</CellLine>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not applicable</AffectedStatus>
+      </Sample>
+      <Method>
+        <Citation>
+          <ID Source="PubMed">31275557</ID>
+        </Citation>
+        <Description>In the sample (TCGA-XM-A8RI), the counts of splice junction spanning reads and abundance of the transcript adjacent to this mutation were compared with RNASeq data from matched tissues and tumors lacking the same mutation using Veridical (PMID:24741438)</Description>
+        <MethodType>in vitro</MethodType>
+        <AssayType Id="EFO:0008896" Source="EFO: The Experimental Factor Ontology">RNAseq</AssayType>
+        <MolecularPhenotypeMeasured>splicing</MolecularPhenotypeMeasured>
+        <NumberOfControls>52</NumberOfControls>
+      </Method>
+      <FunctionalData>
+        <FunctionalEffect Id="SO:0002218" Source="Sequence Ontology">functionally abnormal</FunctionalEffect>
+        <FunctionalConsequence Id="SO:0001573" Source="Sequence Ontology">retained intron</FunctionalConsequence>
+        <FunctionalConsequenceComment>Modifies a natural acceptor site at NC_000011.9:g.5246957 from 10.74 to -3.97 bits. Significant p-values: junction spanning - intron inclusion with mutation (8 reads, p=0.0023), read abundance - intron inclusion (11 reads, p=0.0006). Computations were originally performed using genomic coordinates. This variant was mapped to an appropriate current MANE database designation or, if not present in this source, to the longest relevant transcript in the Biocommons Universal Transcript Archive using the hgvs Python package. The original genomic coordinate was based on GRCh37 and was submitted as an "Alternate designation". Modifications of Figure 2 of PMID:31275557 for ClinVar: a) "strongly corroborating Veridical p-value" refers to "junction-spanning" evidence types; b) add the text "and natural site &lt; 300 nucleotides away?" to "Ri,final &gt; nearest natural site Ri"; c) "Aberrant" and "Likely aberrant" classifications are now both defined as "Functionally abnormal" (analogous to ACMG/AMP reporting); d) "Allele-specific alternative splicing" classification now defined as "Function uncertain" (based on results for similar variants in PMID: 32211018); e) average heterozygosity based-criteria no longer contribute to classification.</FunctionalConsequenceComment>
+        <Result>junction spanning - intron inclusion with mutation (p=0.0023),read abundance - intron inclusion (p=0.0006)</Result>
+      </FunctionalData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Alternate">NC_000011.9:g.5246958T&gt;C</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.316-2A&gt;G</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="C0040100" Type="CUI"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

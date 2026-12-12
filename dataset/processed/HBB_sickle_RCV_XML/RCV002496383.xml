@@ -1,0 +1,533 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="318177736">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.75T&gt;A (p.Gly25=) AND multiple conditions</Title>
+  <ReferenceClinVarAssertion ID="5491327" DateLastUpdated="2026-10-31" DateCreated="2022-12-31">
+    <ClinVarAccession Acc="RCV002496383" Version="8" Type="RCV" DateUpdated="2026-10-31" DateCreated="2022-12-31"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+        <Description DateLastEvaluated="2021-09-16" SubmissionCount="1">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="237476240">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15459" Acc="VCV000015459" Version="115">
+      <Measure Type="single nucleotide variant" ID="30498">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.75T&gt;A (p.Gly25=)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">G24G</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">cd24T&gt;A</ElementValue>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226946:A:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.75T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.75T&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.75T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5125T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.478A&gt;T" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.478A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4882A&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4882A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5125T&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5125T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70669T&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70669T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226947A&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226947A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248177A&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248177A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, incomplete">c.72T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.75T&gt;A" Type="HGVS, previous">NM_000518.4:c.75T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.Gly24Gly</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Gly25=" Type="HGVS, protein">LRG_1232p1:p.Gly25=</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Gly25=" Type="HGVS, protein, RefSeq">NP_000509.1:p.Gly25=</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">In splice site</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">synonymous variant</Attribute>
+          <XRef ID="SO:0001819" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.75T&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">GGT24GGA AND GLY24GLY</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00008" Source="NHLBI Exome Sequencing Project (ESP) Exome Variant Server"/>
+          <AlleleFrequency Value="0.00002" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.00006" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00005" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00000" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00011" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+        </AlleleFrequencyList>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226947" stop="5226947" display_start="5226947" display_stop="5226947" variantLength="1" positionVCF="5226947" referenceAlleleVCF="A" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248177" stop="5248177" display_start="5248177" display_stop="5248177" variantLength="1" positionVCF="5248177" referenceAlleleVCF="A" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="2284" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef Type="Allelic variant" ID="141900.0369" DB="OMIM"/>
+        <XRef Type="rs" ID="33951465" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.75T&gt;A (p.Gly25=)</ElementValue>
+      </Name>
+      <Name>
+        <ElementValue Type="Alternate">HBB, GGT24GGA AND GLY24GLY</ElementValue>
+        <XRef Type="Allelic variant" ID="141900.0369" DB="OMIM"/>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">GDX:691236</Attribute>
+      </AttributeSet>
+      <XRef ID="CA125318" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="TraitChoice" ID="82018">
+      <Trait ID="383" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Dominant beta-thalassemia</ElementValue>
+          <XRef ID="MONDO:0011381" DB="MONDO"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Beta-thalassemia, dominant inclusion body type</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Alternate">D-BTHAL</ElementValue>
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="17164"/>
+          <XRef ID="17164" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <TraitRelationship Type="co-occurring condition" ID="70"/>
+        <XRef ID="MONDO:0011381" DB="MONDO"/>
+        <XRef ID="C1858990" DB="MedGen"/>
+        <XRef ID="231226" DB="Orphanet"/>
+        <XRef ID="848" DB="Orphanet"/>
+        <XRef Type="MIM" ID="603902" DB="OMIM"/>
+      </Trait>
+      <Trait ID="5228" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Heinz body anemia</ElementValue>
+          <XRef ID="HP:0005511" DB="Human Phenotype Ontology"/>
+          <XRef ID="MONDO:0007705" DB="MONDO"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Heinz body hemolytic anemia</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="10718"/>
+          <XRef ID="10718" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <TraitRelationship Type="co-occurring condition" ID="70"/>
+        <XRef ID="MONDO:0007705" DB="MONDO"/>
+        <XRef ID="C0700299" DB="MedGen"/>
+        <XRef ID="178330" DB="Orphanet"/>
+        <XRef Type="MIM" ID="140700" DB="OMIM"/>
+        <XRef Type="primary" ID="HP:0005511" DB="Human Phenotype Ontology"/>
+      </Trait>
+      <Trait ID="5915" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hb SS disease</ElementValue>
+          <XRef ID="127040003" DB="SNOMED CT"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Sickle cell anemia</ElementValue>
+          <XRef ID="232" DB="Orphanet"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Sickle cell disease</ElementValue>
+          <XRef ID="MONDO:0011382" DB="MONDO"/>
+          <XRef ID="C34383" DB="NCI"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HbS disease</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Hemoglobin S Disease</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Sickling disorder due to hemoglobin S</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Hemoglobin SS</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">SCD</ElementValue>
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Sickle cell disease (SCD) is characterized by intermittent vaso-occlusive events and chronic hemolytic anemia. Vaso-occlusive events result in tissue ischemia leading to acute and chronic pain as well as organ damage that can affect any organ system, including the bones, spleen, liver, brain, lungs, kidneys, and joints. Dactylitis (pain and/or swelling of the hands or feet) is often the earliest manifestation of SCD. In children, the spleen can become engorged with blood cells in a "splenic sequestration." The spleen is particularly vulnerable to infarction and the majority of individuals with SCD who are not on hydroxyurea or transfusion therapy become functionally asplenic in early childhood, increasing their risk for certain types of bacterial infections, primarily encapsulated organisms. Acute chest syndrome (ACS) is a major cause of mortality in SCD. Chronic hemolysis can result in varying degrees of anemia, jaundice, cholelithiasis, and delayed growth and sexual maturation as well as activating pathways that contribute to the pathophysiology directly. Individuals with the highest rates of hemolysis are at higher risk for pulmonary artery hypertension, priapism, and leg ulcers and may be relatively protected from vaso-occlusive pain.</Attribute>
+          <XRef ID="NBK1377" DB="GeneReviews"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="8614"/>
+          <XRef ID="8614" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <TraitRelationship Type="co-occurring condition" ID="70"/>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301551</ID>
+          <ID Source="BookShelf">NBK1377</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="USPSTF, 2009">
+          <ID Source="PubMed">19323364</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="ACMG, 2006">
+          <ID Source="pmc">3111605</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT Sheet, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Sickle-Cell-Anemia-HBss.pdf</URL>
+          <CitationText>American College of Medical Genetics ACT SHEET, Sickle Cell Anemia, 2023</CitationText>
+        </Citation>
+        <Citation Type="general" Abbrev="Yawn et al., 2014">
+          <ID Source="PubMed">25203083</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="AHA/ASA, 2014">
+          <ID Source="PubMed">25355838</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="EMQN, 2014">
+          <ID Source="PubMed">25052315</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2012">
+          <URL>https://www.acmg.net/PDFLibrary/Sickle-Cell-Carrier-NBS-ACT-Sheet.pdf</URL>
+          <CitationText>American College of Medical Genetics ACT SHEET, Newborn Screening ACT Sheet, [FAS] Sickle Cell Carrier (HbAS)</CitationText>
+        </Citation>
+        <Citation Type="general" Abbrev="ACOG, 2021">
+          <ID Source="PubMed">17197616</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2009">
+          <URL>https://www.acmg.net/PDFLibrary/HB-S-Screening-Algorithm.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Algorithm, Hb S Screening, 2009</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Sickle-Cell-Carrier-ACT-Sheet.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Carrier Screening ACT Sheet, Sickle Cell Carrier/Trait, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2012">
+          <URL>https://www.acmg.net/PDFLibrary/Sickle-Cell-Disease-Transition.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Transition to Adult Health Care ACT Sheet, Sickle Cell Disease, 2012</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Hemoglobin-FS-Algorithm.pdf</URL>
+          <CitationText>ACMG Algorithm, FS: Hemoglobin S Screening Result, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Hemoglobin-AS-Algorithm.pdf</URL>
+          <CitationText>ACMG Algorithm, FAS: Sickle Cell Trait Screening Result, 2023</CitationText>
+        </Citation>
+        <XRef ID="MONDO:0011382" DB="MONDO"/>
+        <XRef ID="C0002895" DB="MedGen"/>
+        <XRef ID="232" DB="Orphanet"/>
+        <XRef Type="MIM" ID="603903" DB="OMIM"/>
+      </Trait>
+      <Trait ID="6489" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">alpha Thalassemia</ElementValue>
+          <XRef ID="68913001" DB="SNOMED CT"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Alpha thalassemia spectrum</ElementValue>
+          <XRef ID="MONDO:0011399" DB="MONDO"/>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="public definition">Alpha-thalassemia (α-thalassemia) has two clinically significant forms: hemoglobin Bart hydrops fetalis (Hb Bart) syndrome, caused by deletion/inactivation of all four alpha globin alleles (--/--), and hemoglobin H (HbH) disease, most frequently caused by deletion/inactivation of three alpha globin alleles (--/-α). Hb Bart syndrome, the more severe form, is characterized by prenatal onset of generalized edema and pleural and pericardial effusions as a result of congestive heart failure induced by severe anemia. Extramedullary erythropoiesis, marked hepatosplenomegaly, and a massive placenta are common. If untreated, death usually occurs during embryonic life or in the neonatal period. HbH disease has a broad phenotypic spectrum. Although clinical features usually develop in the first years of life, HbH disease may not present until adulthood or may be diagnosed only during routine hematologic analysis in an asymptomatic individual. Individuals may have enlargement of the spleen and mild jaundice. Individuals with HbH disease may develop gallstones and experience acute episodes of hemolysis in response to infections or exposure to oxidant drugs.</Attribute>
+          <XRef ID="NBK1435" DB="GeneReviews"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="621"/>
+          <XRef ID="621" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <TraitRelationship Type="co-occurring condition" ID="70"/>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301608</ID>
+          <ID Source="BookShelf">NBK1435</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="EMQN, 2014">
+          <ID Source="PubMed">25052315</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="ACOG, 2021">
+          <ID Source="PubMed">17197616</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2009">
+          <URL>https://www.acmg.net/PDFLibrary/HB-Screening-Algorithm.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Algorithm, Hb Screening (non-S), 2009</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2012">
+          <URL>https://www.acmg.net/PDFLibrary/Alpha-Thalassemia-ACT-Sheet.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Newborn Screening ACT Sheet, FA + Barts Hb, Alpha (a) Thalassemia, 2012</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Alpha-Thalassemia-Barts-Present-ACT-Sheet.pdf</URL>
+          <CitationText>American College of Medical Genetics Newborn Screening ACT sheet, FA + Barts present (unquantified), FAB, Alpha Thalassemia, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Alpha-Thalassemia-Barts-Present-Algorithm.pdf</URL>
+          <CitationText>ACMG Algorithm, Hemoglobin FA + Barts: Unquantified Barts Alpha Thalassemia Screening Result (FAB), 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Alpha-Thalassemia-Low-Moderate-Barts-Algorithm.pdf</URL>
+          <CitationText>ACMG Algorithm, Hemoglobin FA + Barts: Low/Moderate Barts Alpha Thalassemia Screening Result (FAB2; FAB1), 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Alpha-Thalassemia-Low-Moderate-Barts-ACT-Sheet.pdf</URL>
+          <CitationText>ACMG ACT, FA + Low/Moderate Barts Hb, FAB2, FAB1 Alpha Thalassemia: Silent carrier and alpha thalassemia trait, 2023</CitationText>
+        </Citation>
+        <XRef ID="MONDO:0011399" DB="MONDO"/>
+        <XRef ID="C0002312" DB="MedGen"/>
+        <XRef ID="846" DB="Orphanet"/>
+        <XRef Type="MIM" ID="604131" DB="OMIM"/>
+      </Trait>
+      <Trait ID="10300" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Malaria, susceptibility to</ElementValue>
+          <XRef ID="MONDO:0021024" DB="MONDO"/>
+        </Name>
+        <TraitRelationship Type="co-occurring condition" ID="70"/>
+        <XRef ID="MONDO:0021024" DB="MONDO"/>
+        <XRef ID="C1970028" DB="MedGen"/>
+        <XRef ID="673" DB="Orphanet"/>
+        <XRef Type="MIM" ID="611162" DB="OMIM"/>
+      </Trait>
+      <Trait ID="16291" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">METHEMOGLOBINEMIA, BETA TYPE</ElementValue>
+          <XRef Type="MIM" ID="617971" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0163" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0164" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Methemoglobinemia, beta-globin type</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="13007"/>
+          <XRef ID="13007" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <TraitRelationship Type="co-occurring condition" ID="70"/>
+        <XRef ID="C1840779" DB="MedGen"/>
+        <XRef Type="MIM" ID="617971" DB="OMIM"/>
+      </Trait>
+      <Trait ID="40028" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Erythrocytosis, familial, 6</ElementValue>
+          <XRef ID="MONDO:0054801" DB="MONDO"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">ERYTHROCYTOSIS, BETA-GLOBIN TYPE</ElementValue>
+          <XRef Type="MIM" ID="617980" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">POLYCYTHEMIA, BETA-GLOBIN TYPE</ElementValue>
+          <XRef Type="MIM" ID="617980" DB="OMIM"/>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Alternate">ECYT6</ElementValue>
+          <XRef Type="MIM" ID="617980" DB="OMIM"/>
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="25978"/>
+          <XRef ID="25978" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <TraitRelationship Type="co-occurring condition" ID="70"/>
+        <XRef ID="MONDO:0054801" DB="MONDO"/>
+        <XRef ID="C4693822" DB="MedGen"/>
+        <XRef Type="MIM" ID="617980" DB="OMIM"/>
+      </Trait>
+      <Trait ID="55601" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hereditary persistence of fetal hemoglobin</ElementValue>
+          <XRef ID="MONDO:0020989" DB="MONDO"/>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Alternate">HPFH</ElementValue>
+          <XRef Type="MIM" ID="141749" DB="OMIM"/>
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="25271"/>
+          <XRef ID="25271" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <TraitRelationship Type="co-occurring condition" ID="70"/>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT Sheet, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Sickle-Cell-Anemia-HBss.pdf</URL>
+          <CitationText>American College of Medical Genetics ACT SHEET, Sickle Cell Anemia, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Beta-Thalassemia-Major-ACT-Sheet.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Newborn Screening ACT Sheet, Hemoglobin F-Only; Hemoglobin F With Decreased A, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2009">
+          <URL>https://www.acmg.net/PDFLibrary/HB-Screening-Algorithm.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Algorithm, Hb Screening (non-S), 2009</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Hemoglobin-FS-Algorithm.pdf</URL>
+          <CitationText>ACMG Algorithm, FS: Hemoglobin S Screening Result, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Beta-Thalassemia-Algorithm.pdf</URL>
+          <CitationText>ACMG Algorithm, Hemoglobin F Only or F with Decreased A: Transfusion Dependent or Non Transfusion Dependent beta-Thalassemia; Hb beta 0 Thalassemia; Hb beta+/beta+ Thalassemia; Hb beta0/beta+ Thalassemia Screening Result, 2023</CitationText>
+        </Citation>
+        <XRef ID="MONDO:0020989" DB="MONDO"/>
+        <XRef ID="C0019025" DB="MedGen"/>
+        <XRef Type="MIM" ID="141749" DB="OMIM"/>
+      </Trait>
+      <Trait ID="65989" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Beta-thalassemia HBB/LCRB</ElementValue>
+          <XRef ID="MONDO:0013517" DB="MONDO"/>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="public definition">Beta-thalassemia (β-thalassemia) has two clinically significant forms, β-thalassemia major and β-thalassemia intermedia, caused by absent or reduced synthesis of the hemoglobin subunit beta (beta globin chain). Individuals with β-thalassemia major present between ages six and 24 months with pallor due to severe anemia, poor weight gain, stunted growth, mild jaundice, and hepatosplenomegaly. Feeding problems, diarrhea, irritability, and recurrent bouts of fever may occur. Treatment with regular red blood cell transfusions and iron chelation therapy allows for normal growth and development and improves prognosis. Long-term complications associated with iron overload include stunted growth, dilated cardiomyopathy, liver disease, and endocrinopathies. Individuals with β-thalassemia intermedia have a more variable age of presentation due to milder anemia that does not require regular red blood cell transfusions from early childhood. Additional clinical features may include jaundice, cholelithiasis, hepatosplenomegaly, skeletal changes (long bone deformities, characteristic craniofacial features, and osteoporosis), leg ulcers, pulmonary hypertension, extramedullary masses of hyperplastic erythroid marrow, and increased risk of thrombotic complications. Individuals with β-thalassemia intermedia are at risk for iron overload secondary to increased intestinal absorption of iron as a result of dysregulation of iron metabolism caused by ineffective erythropoiesis.</Attribute>
+          <XRef ID="NBK1426" DB="GeneReviews"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="24933"/>
+          <XRef ID="24933" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <TraitRelationship Type="co-occurring condition" ID="70"/>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301599</ID>
+          <ID Source="BookShelf">NBK1426</ID>
+        </Citation>
+        <XRef ID="MONDO:0013517" DB="MONDO"/>
+        <XRef ID="CN322236" DB="MedGen"/>
+        <XRef Type="MIM" ID="613985" DB="OMIM"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="5457038" SubmissionName="SUB12390657">
+    <ClinVarSubmissionID localKey="NM_000518.5:c.75T&gt;A|OMIM:140700;141749;603902;603903;604131;611162;613985;617971;617980" submittedAssembly="GRCh37" submitter="Fulgent Genetics, Fulgent Genetics" submitterDate="2022-12-13"/>
+    <ClinVarAccession Acc="SCV002813160" Version="1" Type="SCV" OrgID="500105" OrganizationCategory="clinic" OrgType="primary" DateUpdated="2022-12-31" DateCreated="2022-12-31"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2021-09-16">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.75T&gt;A</Attribute>
+        </AttributeSet>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="TraitChoice">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="140700" Type="MIM"/>
+      </Trait>
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="141749" Type="MIM"/>
+      </Trait>
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603902" Type="MIM"/>
+      </Trait>
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="604131" Type="MIM"/>
+      </Trait>
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="611162" Type="MIM"/>
+      </Trait>
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="613985" Type="MIM"/>
+      </Trait>
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="617971" Type="MIM"/>
+      </Trait>
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="617980" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

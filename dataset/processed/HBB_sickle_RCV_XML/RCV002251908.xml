@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="320586731">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.20A&gt;T (p.Glu7Val) AND See cases</Title>
+  <ReferenceClinVarAssertion ID="4944525" DateLastUpdated="2026-11-14" DateCreated="2022-06-11">
+    <ClinVarAccession Acc="RCV002251908" Version="9" Type="RCV" DateUpdated="2026-11-14" DateCreated="2022-06-11"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+        <Description DateLastEvaluated="2022-01-06" SubmissionCount="1">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="239621027">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15333" Acc="VCV000015333" Version="185">
+      <Measure Type="single nucleotide variant" ID="30372">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.20A&gt;T (p.Glu7Val)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">E6V</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0039" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0040" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0243" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0244" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0245" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0246" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0247" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0521" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0523" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HbS</ElementValue>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5227001:T:A</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.20A&gt;T" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5070A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4937T&gt;A" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4937T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5070A&gt;T" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5070A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.533T&gt;A" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.533T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70614A&gt;T" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70614A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5227002T&gt;A" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5227002T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248232T&gt;A" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248232T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.20A&gt;T" Type="HGVS, previous">NM_000518.4:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Glu7Val" Type="HGVS, protein">LRG_1232p1:p.Glu7Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Glu7Val" Type="HGVS, protein">P68871:p.Glu7Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Glu7Val" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu7Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Glu7Val" Accession="NP_000509" Version="1" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu7Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.4:exon 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:exon 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.20A&gt;T" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">E7V</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">Glu6Val</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.02736" Source="1000 Genomes Project"/>
+          <AlleleFrequency Value="0.00438" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.01288" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.01298" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00348" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.02873" Source="1000 Genomes Project 30x"/>
+        </AlleleFrequencyList>
+        <GlobalMinorAlleleFrequency Value="0.02736" Source="1000 Genomes Project" MinorAllele="A"/>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5227002" stop="5227002" display_start="5227002" display_stop="5227002" variantLength="1" positionVCF="5227002" referenceAlleleVCF="T" alternateAlleleVCF="A"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248232" stop="5248232" display_start="5248232" display_stop="5248232" variantLength="1" positionVCF="5248232" referenceAlleleVCF="T" alternateAlleleVCF="A"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="2300" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="582909" DB="Illumina Laboratory Services, Illumina"/>
+        <XRef ID="P68871#VAR_002863" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0039" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0040" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0243" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0244" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0245" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0246" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0247" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0521" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0523" DB="OMIM"/>
+        <XRef Type="rs" ID="334" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.20A&gt;T (p.Glu7Val)</ElementValue>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">GDX:25247</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">ALLELE_532</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">641300</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">46e69c8d-7fde-4756-b9b0-78b81536d9d1</Attribute>
+      </AttributeSet>
+      <XRef ID="CA125138" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="PhenotypeInstruction" ID="16994">
+      <Trait ID="18728" Type="PhenotypeInstruction">
+        <Name>
+          <ElementValue Type="Preferred">See cases</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="4943280" SubmissionName="SUB11489859">
+    <ClinVarSubmissionID localKey="NM_000518.5:c.20A&gt;T|See cases" submittedAssembly="GRCh38" submitter="Laboratorio de Genetica e Diagnostico Molecular, Hospital Israelita Albert Einstein" submitterDate="2022-05-19"/>
+    <ClinVarAccession Acc="SCV002522968" Version="1" Type="SCV" OrgID="508506" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2022-06-11" DateCreated="2022-06-11"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2022-01-06">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment>ACMG classification criteria: PS3, PS4, PM3, BS1</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+        <MethodAttribute>
+          <Attribute Type="StructVarMethodType">Paired-end mapping</Attribute>
+        </MethodAttribute>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <TraitSet Type="Finding">
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0009813"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0000851"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0000175"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0001627"/>
+        </Trait>
+      </TraitSet>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="dbSNP" ID="334" Type="rsNumber"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="PhenotypeInstruction">
+      <Trait Type="PhenotypeInstruction">
+        <Name>
+          <ElementValue Type="Preferred">See cases</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

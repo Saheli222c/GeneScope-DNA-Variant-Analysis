@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="319026889">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.316-106C&gt;G AND BETA-PLUS-THALASSEMIA</Title>
+  <ReferenceClinVarAssertion ID="74218" DateLastUpdated="2026-11-07" DateCreated="2013-04-04">
+    <ClinVarAccession Acc="RCV000016715" Version="33" Type="RCV" DateUpdated="2026-11-07" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description DateLastEvaluated="1982-04-15" SubmissionCount="1">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="225054307">
+        <Attribute Type="Description">A C-to-G change at position 745 of IVS2 was found in a Mediterranean patient with beta-plus-thalassemia (613985) by Orkin et al. (1982). The mutation created a new acceptor splice site.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">6280057</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15457" Acc="VCV000015457" Version="147">
+      <Measure Type="single nucleotide variant" ID="30496">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.316-106C&gt;G</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">IVS2-745C&gt;G</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">IVS II-745 C&gt;G</ElementValue>
+          <XRef ID="ithaID:214" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5225831:G:C</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.316-106C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.316-106C&gt;G" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.316-106C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.316-106C&gt;G" Accession="NM_000518.4(HBB)" Type="HGVS, coding, RefSeq">NM_000518.4(HBB):c.316-106C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.6240C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_053049" Version="1" Change="g.2153G&gt;C" Type="HGVS, genomic, RefSeqGene">NG_053049.1:g.2153G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.3767G&gt;C" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.3767G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.6240C&gt;G" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.6240C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.71784C&gt;G" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.71784C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5225832G&gt;C" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5225832G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5247062G&gt;C" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5247062G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.316-106C&gt;G" Type="HGVS, previous">NM_000518.4(HBB):c.316-106C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.316-106C&gt;G" Type="HGVS, previous">NM_000518.4:c.316-106C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">In splice site</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.4:intron 2</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">intron variant</Attribute>
+          <XRef ID="SO:0001627" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.316-106C&gt;G" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="nucleotide change">IVS2, C-G, +745</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00003" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00002" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+        </AlleleFrequencyList>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225832" stop="5225832" display_start="5225832" display_stop="5225832" variantLength="1" positionVCF="5225832" referenceAlleleVCF="G" alternateAlleleVCF="C"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5247062" stop="5247062" display_start="5247062" display_stop="5247062" variantLength="1" positionVCF="5247062" referenceAlleleVCF="G" alternateAlleleVCF="C"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">beta-globin gene 3' regulatory region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC110006319</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5223780" stop="5226590" display_start="5223780" display_stop="5226590" Strand="+"/>
+          <XRef ID="110006319" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">32860008</ID>
+        </Citation>
+        <XRef ID="2228" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="ithaID:214" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        <XRef Type="Allelic variant" ID="141900.0367" DB="OMIM"/>
+        <XRef Type="rs" ID="34690599" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.316-106C&gt;G</ElementValue>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">GDX:690892</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">ALLELE_960</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">3569457</Attribute>
+      </AttributeSet>
+      <XRef ID="CA125316" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="4364">
+      <Trait ID="11639" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">BETA-PLUS-THALASSEMIA</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0071" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0149" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0168" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0262" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0320" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0321" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0357" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0358" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0359" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0360" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0361" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0362" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0363" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0364" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0366" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0367" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0369" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0370" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0371" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0372" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0373" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0374" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0375" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0376" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0377" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0378" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0379" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0380" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0381" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0382" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0383" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0384" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0385" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0386" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0387" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0398" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0399" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0406" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0417" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0425" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0527" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0528" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0529" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0530" DB="OMIM"/>
+        </Name>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2009">
+          <URL>https://www.acmg.net/PDFLibrary/HB-Screening-Algorithm.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Algorithm, Hb Screening (non-S), 2009</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Hemoglobin-E-ACT-Sheet.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Newborn Screening ACT Sheet, FEA, Hemoglobin E/Beta Plus Thalassemia, 2023</CitationText>
+        </Citation>
+        <XRef ID="C3841475" DB="MedGen"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="36985">
+    <ClinVarSubmissionID localKey="141900.0367_BETA-PLUS-THALASSEMIA" submitter="OMIM" submitterDate="2017-12-12" title="HBB, IVS2, C-G, +745_BETA-PLUS-THALASSEMIA"/>
+    <ClinVarAccession Acc="SCV000036985" Version="2" Type="SCV" OrgID="3" OrganizationCategory="resource" OrgType="primary" DateUpdated="2018-05-09" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="1982-04-15">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="OMIM" ID="141900.0367" Type="Allelic variant"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">A C-to-G change at position 745 of IVS2 was found in a Mediterranean patient with beta-plus-thalassemia (613985) by Orkin et al. (1982). The mutation created a new acceptor splice site.</Attribute>
+        <Citation>
+          <ID Source="PubMed">6280057</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="613985" Type="MIM"/>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">HBB, IVS2, C-G, +745</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">IVS2, C-G, +745</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="141900.0367" Type="Allelic variant"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">BETA-PLUS-THALASSEMIA</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

@@ -1,0 +1,546 @@
+RCVaccession,Condition,ClinicalSignificance,ReviewStatus,VariationID,VariantName
+RCV000016284,HEMOGLOBIN C,Pathogenic,no assertion criteria provided,15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV000016285,"Malaria, resistance to",protective,no assertion criteria provided,15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV000016301,HEMOGLOBIN CITY OF HOPE,other,no assertion criteria provided,15138,NM_000518.4(HBB):c.208G>A (p.Gly70Ser)
+RCV000016317,Hb D-Los Angeles,other,no assertion criteria provided,15152,NM_000518.4(HBB):c.364G>C (p.Glu122Gln)
+RCV000016329,Hemoglobin E,other,no assertion criteria provided,15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV000016330,BETA-PLUS-THALASSEMIA,Pathogenic,no assertion criteria provided,15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV000016331,Hemoglobin E/beta thalassemia disease,Pathogenic,no assertion criteria provided,15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV000016332,"Malaria, resistance to",protective,no assertion criteria provided,15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV000016370,HEMOGLOBIN HAMILTON,other,no assertion criteria provided,15189,NM_000518.4(HBB):c.34G>A (p.Val12Ile)
+RCV000016385,not specified,Likely benign,"criteria provided, single submitter",15202,NM_000518.4(HBB):c.410G>A (p.Gly137Asp)
+RCV000016395,HEMOGLOBIN SAINT ETIENNE,Pathogenic,no assertion criteria provided,15208,NM_000518.5(HBB):c.279C>R (p.His93Gln)
+RCV000016432,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15234,NM_000518.4(HBB):c.92G>C (p.Arg31Thr)
+RCV000016439,HEMOGLOBIN KNOSSOS,other,no assertion criteria provided,15239,NM_000518.5(HBB):c.82G>T (p.Ala28Ser)
+RCV000016440,BETA-PLUS-THALASSEMIA,Pathogenic,no assertion criteria provided,15239,NM_000518.5(HBB):c.82G>T (p.Ala28Ser)
+RCV000016441,Beta-Knossos-thalassemia,Pathogenic,no assertion criteria provided,15239,NM_000518.5(HBB):c.82G>T (p.Ala28Ser)
+RCV000016450,HEMOGLOBIN LA DESIRADE,other,no assertion criteria provided,15245,NM_000518.5(HBB):c.389C>T (p.Ala130Val)
+RCV000016524,HEMOGLOBIN O (ARAB),other,no assertion criteria provided,15292,NM_000518.4(HBB):c.364G>A (p.Glu122Lys)
+RCV000016525,HEMOGLOBIN EGYPT,other,no assertion criteria provided,15292,NM_000518.4(HBB):c.364G>A (p.Glu122Lys)
+RCV000016573,HEMOGLOBIN S,not provided,no classification provided,15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV000016574,Hb SS disease,Pathogenic,"criteria provided, multiple submitters, no conflicts",15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV000016575,"Malaria, resistance to",protective,no assertion criteria provided,15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV000016581,HEMOGLOBIN SABINE,other,no assertion criteria provided,15338,NM_000518.4(HBB):c.275T>C (p.Leu92Pro)
+RCV000016582,HEMOGLOBIN SAINT JACQUES,other,no assertion criteria provided,15339,NM_000518.5(HBB):c.421G>A (p.Ala141Thr)
+RCV000016583,HEMOGLOBIN SAITAMA,other,no assertion criteria provided,15340,NM_000518.5(HBB):c.350A>C (p.His117Pro)
+RCV000016584,HEMOGLOBIN SAKI,other,no assertion criteria provided,15341,NM_000518.4(HBB):c.44T>C (p.Leu15Pro)
+RCV000016585,HEMOGLOBIN SAN DIEGO,other,no assertion criteria provided,15342,NM_000518.5(HBB):c.328G>A (p.Val110Met)
+RCV000016586,HEMOGLOBIN SANTA ANA,other,no assertion criteria provided,15343,NM_000518.4(HBB):c.266T>C (p.Leu89Pro)
+RCV000016587,HEMOGLOBIN SAVANNAH,other,no assertion criteria provided,15344,NM_000518.4(HBB):c.74G>T (p.Gly25Val)
+RCV000016588,HEMOGLOBIN SAVERNE,other,no assertion criteria provided,15345,NM_000518.5(HBB):c.431del (p.His144fs)
+RCV000016589,HEMOGLOBIN SEATTLE,other,no assertion criteria provided,15346,NM_000518.4(HBB):c.212C>A (p.Ala71Asp)
+RCV000016592,HEMOGLOBIN SHANGHAI,other,no assertion criteria provided,15348,NM_000518.4(HBB):c.395A>C (p.Gln132Pro)
+RCV000016593,HEMOGLOBIN SHELBY,other,no assertion criteria provided,15349,NM_000518.5(HBB):c.394C>A (p.Gln132Lys)
+RCV000016594,HEMOGLOBIN LESLIE,other,no assertion criteria provided,15349,NM_000518.5(HBB):c.394C>A (p.Gln132Lys)
+RCV000016595,HEMOGLOBIN DEACONESS,other,no assertion criteria provided,15349,NM_000518.5(HBB):c.394C>A (p.Gln132Lys)
+RCV000016596,HEMOGLOBIN SHEPHERDS BUSH,other,no assertion criteria provided,15350,NM_000518.4(HBB):c.224G>A (p.Gly75Asp)
+RCV000016597,HEMOGLOBIN SHERWOOD FOREST,other,no assertion criteria provided,15351,NM_000518.5(HBB):c.314G>C (p.Arg105Thr)
+RCV000016598,HEMOGLOBIN SHOWA-YAKUSHIJI,other,no assertion criteria provided,15352,NM_000518.4(HBB):c.332T>C (p.Leu111Pro)
+RCV000016599,BETA-PLUS-THALASSEMIA,Pathogenic,no assertion criteria provided,15352,NM_000518.4(HBB):c.332T>C (p.Leu111Pro)
+RCV000016600,Beta-Showa-Yakushiji thalassemia,Pathogenic,no assertion criteria provided,15352,NM_000518.4(HBB):c.332T>C (p.Leu111Pro)
+RCV000016603,HEMOGLOBIN ST. MANDE,other,no assertion criteria provided,15354,NM_000518.5(HBB):c.307A>T (p.Asn103Tyr)
+RCV000016604,HEMOGLOBIN SOGN,other,no assertion criteria provided,15355,NM_000518.4(HBB):c.44T>G (p.Leu15Arg)
+RCV000016605,HEMOGLOBIN SOUTHAMPTON,other,no assertion criteria provided,15356,NM_000518.4(HBB):c.320T>C (p.Leu107Pro)
+RCV000016606,HEMOGLOBIN CASPER,other,no assertion criteria provided,15356,NM_000518.4(HBB):c.320T>C (p.Leu107Pro)
+RCV000016607,HEMOGLOBIN STANMORE,other,no assertion criteria provided,15357,NM_000518.5(HBB):c.335T>C (p.Val112Ala)
+RCV000016608,HEMOGLOBIN STRASBOURG,other,no assertion criteria provided,15358,NM_000518.4(HBB):c.71T>A (p.Val24Asp)
+RCV000016609,HEMOGLOBIN SOUTH FLORIDA,other,no assertion criteria provided,15359,NM_000518.5(HBB):c.4G>A (p.Val2Met)
+RCV000016610,HEMOGLOBIN ST. ANTOINE,other,no assertion criteria provided,15360,NM_000518.5(HBB):c.224_229del (p.Gly75_Leu76del)
+RCV000016611,HEMOGLOBIN ST. LOUIS,other,no assertion criteria provided,15361,NM_000518.4(HBB):c.86T>A (p.Leu29Gln)
+RCV000016612,Heinz body anemia,Pathogenic,no assertion criteria provided,15361,NM_000518.4(HBB):c.86T>A (p.Leu29Gln)
+RCV000016613,HEMOGLOBIN SUMMER HILL,other,no assertion criteria provided,15362,NM_000518.4(HBB):c.157G>C (p.Asp53His)
+RCV000016614,HEMOGLOBIN SUNNYBROOK,other,no assertion criteria provided,15363,NM_000518.4(HBB):c.110C>G (p.Pro37Arg)
+RCV000016615,HEMOGLOBIN SYDNEY,other,no assertion criteria provided,15364,NM_000518.4(HBB):c.203T>C (p.Val68Ala)
+RCV000016616,HEMOGLOBIN SYRACUSE,other,no assertion criteria provided,15365,NM_000518.5(HBB):c.431A>C (p.His144Pro)
+RCV000016655,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15401,NM_000518.5(HBB):c.52A>T (p.Lys18Ter)
+RCV000016656,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15402,NM_000518.5(HBB):c.118C>T (p.Gln40Ter)
+RCV000016657,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15403,NM_000518.5(HBB):c.47G>A (p.Trp16Ter)
+RCV000016658,Dominant beta-thalassemia,Pathogenic,"criteria provided, single submitter",15404,NM_000518.5(HBB):c.364G>T (p.Glu122Ter)
+RCV000016660,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15406,NM_000518.5(HBB):c.130G>T (p.Glu44Ter)
+RCV000016669,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15413,NM_000518.5(HBB):c.25_26del (p.Lys9fs)
+RCV000016671,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15415,NM_000518.5(HBB):c.135del (p.Phe46fs)
+RCV000016672,Beta zero thalassemia,Pathogenic,no assertion criteria provided,36308,NM_000518.5(HBB):c.27dup (p.Ser10fs)
+RCV000016673,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15417,NM_000518.5(HBB):c.126_129del (p.Phe42fs)
+RCV000016674,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15418,NM_000518.5(HBB):c.20del (p.Glu7fs)
+RCV000016678,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15422,NM_000518.5(HBB):c.17_18del (p.Pro6fs)
+RCV000016688,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15431,NM_000518.5(HBB):c.112del (p.Trp38fs)
+RCV000016689,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15432,NM_000518.5(HBB):c.85dup (p.Leu29fs)
+RCV000016691,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15434,NM_000518.5(HBB):c.2T>G (p.Met1Arg)
+RCV000016694,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15436,NM_000518.5(HBB):c.92+1G>A
+RCV000016695,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15437,NM_000518.5(HBB):c.92+1G>T
+RCV000016696,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15438,NM_000518.5(HBB):c.315+1G>A
+RCV000016701,Beta zero thalassemia,Pathogenic,no assertion criteria provided,21191,NM_000518.5(HBB):c.316-2A>G
+RCV000016705,BETA-PLUS-THALASSEMIA,Pathogenic,no assertion criteria provided,15447,NM_000518.5(HBB):c.92+5G>C
+RCV000016708,BETA-PLUS-THALASSEMIA,Pathogenic,no assertion criteria provided,15450,NM_000518.5(HBB):c.92+6T>C
+RCV000016712,BETA-PLUS-THALASSEMIA,Pathogenic,no assertion criteria provided,15454,NM_000518.5(HBB):c.93-21G>A
+RCV000016715,BETA-PLUS-THALASSEMIA,Pathogenic,no assertion criteria provided,15457,NM_000518.5(HBB):c.316-106C>G
+RCV000016716,Beta zero thalassemia,Pathogenic,no assertion criteria provided,15458,NM_000518.5(HBB):c.316-197C>T
+RCV000016717,BETA-PLUS-THALASSEMIA,Pathogenic,no assertion criteria provided,15459,NM_000518.5(HBB):c.75T>A (p.Gly25=)
+RCV000016728,BETA-PLUS-THALASSEMIA,Pathogenic,no assertion criteria provided,15470,NM_000518.5(HBB):c.-78A>C
+RCV000016729,BETA-PLUS-THALASSEMIA,Pathogenic,no assertion criteria provided,15471,NM_000518.5(HBB):c.-78A>G
+RCV000016730,BETA-PLUS-THALASSEMIA,Pathogenic,no assertion criteria provided,36332,NM_000518.5(HBB):c.*110T>C
+RCV000016738,HEMOGLOBIN SOUTH MILWAUKEE,other,no assertion criteria provided,15480,NM_000518.5(HBB):c.316C>T (p.Leu106Phe)
+RCV000016763,HEMOGLOBIN ST. FRANCIS,other,no assertion criteria provided,15501,NM_000518.4(HBB):c.365A>G (p.Glu122Gly)
+RCV000016787,HEMOGLOBIN SARREBOURG,other,no assertion criteria provided,15523,NM_000518.4(HBB):c.395A>G (p.Gln132Arg)
+RCV000016788,HEMOGLOBIN SAINT NAZAIRE,other,no assertion criteria provided,15524,NM_000518.4(HBB):c.310T>A (p.Phe104Ile)
+RCV000016830,HEMOGLOBIN SILVER SPRINGS,other,no assertion criteria provided,15564,NM_000518.5(HBB):c.396G>C (p.Gln132His)
+RCV000016840,HEMOGLOBIN SAGAMI,other,no assertion criteria provided,15573,NM_000518.5(HBB):c.419A>C (p.Asn140Thr)
+RCV000016846,HEMOGLOBIN SAALE,other,no assertion criteria provided,15579,NM_000518.5(HBB):c.253A>G (p.Thr85Ala)
+RCV000016850,HEMOGLOBIN SITIA,other,no assertion criteria provided,15583,NM_000518.4(HBB):c.386C>T (p.Ala129Val)
+RCV000016872,HEMOGLOBIN SANTANDER,other,no assertion criteria provided,15605,NM_000518.5(HBB):c.104T>A (p.Val35Asp)
+RCV000016874,HEMOGLOBIN SANTA CLARA,other,no assertion criteria provided,15607,NM_000518.4(HBB):c.292C>A (p.His98Asn)
+RCV000016875,HEMOGLOBIN SPARTA,other,no assertion criteria provided,15608,NM_000518.4(HBB):c.310T>G (p.Phe104Val)
+RCV000020328,beta Thalassemia,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15417,NM_000518.5(HBB):c.126_129del (p.Phe42fs)
+RCV000020332,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15438,NM_000518.5(HBB):c.315+1G>A
+RCV000020334,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15458,NM_000518.5(HBB):c.316-197C>T
+RCV000020336,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",21191,NM_000518.5(HBB):c.316-2A>G
+RCV000020337,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15401,NM_000518.5(HBB):c.52A>T (p.Lys18Ter)
+RCV000020340,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15436,NM_000518.5(HBB):c.92+1G>A
+RCV000020341,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15447,NM_000518.5(HBB):c.92+5G>C
+RCV000020343,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15454,NM_000518.5(HBB):c.93-21G>A
+RCV000029946,beta Thalassemia,Conflicting classifications of pathogenicity,no assertion criteria provided,36281,NM_000518.5(HBB):c.-106G>C
+RCV000029956,beta Thalassemia,Benign,no assertion criteria provided,36291,NM_000518.5(HBB):c.-31C>T
+RCV000029960,beta Thalassemia,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15471,NM_000518.5(HBB):c.-78A>G
+RCV000029972,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15413,NM_000518.5(HBB):c.25_26del (p.Lys9fs)
+RCV000029974,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",36308,NM_000518.5(HBB):c.27dup (p.Ser10fs)
+RCV000029978,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15457,NM_000518.5(HBB):c.316-106C>G
+RCV000029984,Beta-thalassemia major,Pathogenic,"criteria provided, single submitter",15458,NM_000518.5(HBB):c.316-197C>T
+RCV000029993,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15292,NM_000518.4(HBB):c.364G>A (p.Glu122Lys)
+RCV000029994,beta Thalassemia,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15152,NM_000518.4(HBB):c.364G>C (p.Glu122Gln)
+RCV000029995,beta Thalassemia,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",36327,NM_000518.5(HBB):c.402G>C (p.Val134=)
+RCV000029996,beta Thalassemia,Benign,"criteria provided, single submitter",15202,NM_000518.4(HBB):c.410G>A (p.Gly137Asp)
+RCV000030002,beta Thalassemia,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15459,NM_000518.5(HBB):c.75T>A (p.Gly25=)
+RCV000030008,Beta-thalassemia major,Pathogenic,"criteria provided, single submitter",15454,NM_000518.5(HBB):c.93-21G>A
+RCV000169145,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15415,NM_000518.5(HBB):c.135del (p.Phe46fs)
+RCV000169441,beta Thalassemia,Pathogenic,"criteria provided, single submitter",15432,NM_000518.5(HBB):c.85dup (p.Leu29fs)
+RCV000169505,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15437,NM_000518.5(HBB):c.92+1G>T
+RCV000169609,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15239,NM_000518.5(HBB):c.82G>T (p.Ala28Ser)
+RCV000169614,beta Thalassemia,Likely pathogenic,no assertion criteria provided,15342,NM_000518.5(HBB):c.328G>A (p.Val110Met)
+RCV000173144,not specified,Benign,"criteria provided, multiple submitters, no conflicts",193106,NM_000518.5(HBB):c.9T>C (p.His3=)
+RCV000202465,Hb SS disease,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15152,NM_000518.4(HBB):c.364G>C (p.Glu122Gln)
+RCV000202507,Hb SS disease,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV000202511,Hb SS disease,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15292,NM_000518.4(HBB):c.364G>A (p.Glu122Lys)
+RCV000202534,Hb SS disease,Pathogenic,"criteria provided, single submitter",15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV000224000,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV000224028,not provided,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV000254827,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15402,NM_000518.5(HBB):c.118C>T (p.Gln40Ter)
+RCV000255349,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15438,NM_000518.5(HBB):c.315+1G>A
+RCV000255746,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15447,NM_000518.5(HBB):c.92+5G>C
+RCV000271089,Fetal hemoglobin quantitative trait locus 1,Benign,"criteria provided, single submitter",193106,NM_000518.5(HBB):c.9T>C (p.His3=)
+RCV000297689,beta Thalassemia,Uncertain significance,"criteria provided, single submitter",305000,NM_000518.5(HBB):c.*56A>T
+RCV000311091,beta Thalassemia,Uncertain significance,"criteria provided, single submitter",305001,NM_000518.5(HBB):c.*53C>A
+RCV000328523,beta Thalassemia,Benign,"criteria provided, multiple submitters, no conflicts",193106,NM_000518.5(HBB):c.9T>C (p.His3=)
+RCV000337326,Hb SS disease,Uncertain significance,"criteria provided, single submitter",305000,NM_000518.5(HBB):c.*56A>T
+RCV000362141,Hb SS disease,Benign,"criteria provided, single submitter",193106,NM_000518.5(HBB):c.9T>C (p.His3=)
+RCV000368084,HBB-related disorder,Pathogenic,"criteria provided, multiple submitters, no conflicts",36308,NM_000518.5(HBB):c.27dup (p.Ser10fs)
+RCV000369395,Hb SS disease,Uncertain significance,"criteria provided, single submitter",305001,NM_000518.5(HBB):c.*53C>A
+RCV000379715,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15402,NM_000518.5(HBB):c.118C>T (p.Gln40Ter)
+RCV000390929,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15436,NM_000518.5(HBB):c.92+1G>A
+RCV000396079,beta Thalassemia,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",15138,NM_000518.4(HBB):c.208G>A (p.Gly70Ser)
+RCV000404908,Fetal hemoglobin quantitative trait locus 1,Uncertain significance,"criteria provided, single submitter",305001,NM_000518.5(HBB):c.*53C>A
+RCV000405739,Fetal hemoglobin quantitative trait locus 1,Uncertain significance,"criteria provided, single submitter",305000,NM_000518.5(HBB):c.*56A>T
+RCV000415353,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15450,NM_000518.5(HBB):c.92+6T>C
+RCV000417932,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15450,NM_000518.5(HBB):c.92+6T>C
+RCV000445649,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",36332,NM_000518.5(HBB):c.*110T>C
+RCV000445650,beta Thalassemia,Pathogenic,"criteria provided, single submitter",36287,NM_000518.5(HBB):c.-137C>T
+RCV000477892,multiple conditions,Pathogenic,no assertion criteria provided,15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV000479091,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",36308,NM_000518.5(HBB):c.27dup (p.Ser10fs)
+RCV000496072,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV000505904,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15434,NM_000518.5(HBB):c.2T>G (p.Met1Arg)
+RCV000505921,not specified,Likely benign,"criteria provided, multiple submitters, no conflicts",439778,NM_000518.5(HBB):c.246C>A (p.Leu82=)
+RCV000506024,not specified,Pathogenic,"criteria provided, multiple submitters, no conflicts",15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV000506063,not specified,Likely benign,"criteria provided, multiple submitters, no conflicts",439783,NM_000518.5(HBB):c.294C>T (p.His98=)
+RCV000506082,not specified,Uncertain significance,"criteria provided, single submitter",15480,NM_000518.5(HBB):c.316C>T (p.Leu106Phe)
+RCV000506257,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15471,NM_000518.5(HBB):c.-78A>G
+RCV000506399,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15422,NM_000518.5(HBB):c.17_18del (p.Pro6fs)
+RCV000506445,not provided,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15457,NM_000518.5(HBB):c.316-106C>G
+RCV000506540,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",36332,NM_000518.5(HBB):c.*110T>C
+RCV000506563,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15413,NM_000518.5(HBB):c.25_26del (p.Lys9fs)
+RCV000506716,not specified,Uncertain significance,"criteria provided, single submitter",15362,NM_000518.4(HBB):c.157G>C (p.Asp53His)
+RCV000506797,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15406,NM_000518.5(HBB):c.130G>T (p.Glu44Ter)
+RCV000506942,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15234,NM_000518.4(HBB):c.92G>C (p.Arg31Thr)
+RCV000507146,not specified,Likely benign,"criteria provided, single submitter",36322,NM_000518.5(HBB):c.324C>T (p.Gly108=)
+RCV000507183,not specified,Likely benign,"criteria provided, single submitter",15351,NM_000518.5(HBB):c.314G>C (p.Arg105Thr)
+RCV000507274,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15404,NM_000518.5(HBB):c.364G>T (p.Glu122Ter)
+RCV000507505,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15401,NM_000518.5(HBB):c.52A>T (p.Lys18Ter)
+RCV000507580,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15437,NM_000518.5(HBB):c.92+1G>T
+RCV000507587,not specified,Likely benign,"criteria provided, conflicting classifications",439144,NM_000518.5(HBB):c.274C>T (p.Leu92=)
+RCV000507725,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15415,NM_000518.5(HBB):c.135del (p.Phe46fs)
+RCV000508360,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",21191,NM_000518.5(HBB):c.316-2A>G
+RCV000508367,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15431,NM_000518.5(HBB):c.112del (p.Trp38fs)
+RCV000508375,not specified,Pathogenic,"criteria provided, single submitter",15338,NM_000518.4(HBB):c.275T>C (p.Leu92Pro)
+RCV000508423,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15432,NM_000518.5(HBB):c.85dup (p.Leu29fs)
+RCV000508438,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15292,NM_000518.4(HBB):c.364G>A (p.Glu122Lys)
+RCV000508554,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15417,NM_000518.5(HBB):c.126_129del (p.Phe42fs)
+RCV000508592,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15470,NM_000518.5(HBB):c.-78A>C
+RCV000508601,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15403,NM_000518.5(HBB):c.47G>A (p.Trp16Ter)
+RCV000508624,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",38646,NM_000518.5(HBB):c.48G>A (p.Trp16Ter)
+RCV000508672,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15459,NM_000518.5(HBB):c.75T>A (p.Gly25=)
+RCV000508674,not specified,Uncertain significance,"criteria provided, multiple submitters, no conflicts",15359,NM_000518.5(HBB):c.4G>A (p.Val2Met)
+RCV000508682,not provided,Uncertain significance,"criteria provided, multiple submitters, no conflicts",15341,NM_000518.4(HBB):c.44T>C (p.Leu15Pro)
+RCV000521111,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV000576347,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV000576548,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV000576555,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15418,NM_000518.5(HBB):c.20del (p.Glu7fs)
+RCV000576738,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15403,NM_000518.5(HBB):c.47G>A (p.Trp16Ter)
+RCV000585933,not provided,Benign,"criteria provided, single submitter",439783,NM_000518.5(HBB):c.294C>T (p.His98=)
+RCV000586222,beta Thalassemia,Likely pathogenic,"criteria provided, single submitter",495983,NM_000518.5(HBB):c.226del (p.Leu76fs)
+RCV000586913,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15422,NM_000518.5(HBB):c.17_18del (p.Pro6fs)
+RCV000587075,Sickle cell-Hemoglobin O Arab disease,Pathogenic,"criteria provided, single submitter",15292,NM_000518.4(HBB):c.364G>A (p.Glu122Lys)
+RCV000587680,not provided,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",15138,NM_000518.4(HBB):c.208G>A (p.Gly70Ser)
+RCV000588440,not provided,Uncertain significance,"criteria provided, multiple submitters, no conflicts",15355,NM_000518.4(HBB):c.44T>G (p.Leu15Arg)
+RCV000589075,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",38646,NM_000518.5(HBB):c.48G>A (p.Trp16Ter)
+RCV000589517,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15352,NM_000518.4(HBB):c.332T>C (p.Leu111Pro)
+RCV000589656,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15470,NM_000518.5(HBB):c.-78A>C
+RCV000623118,Inborn genetic diseases,Pathogenic,"criteria provided, single submitter",15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV000641604,"Erythrocytosis, familial, 6",Pathogenic,no assertion criteria provided,15339,NM_000518.5(HBB):c.421G>A (p.Ala141Thr)
+RCV000641606,"Erythrocytosis, familial, 6",Pathogenic,no assertion criteria provided,15342,NM_000518.5(HBB):c.328G>A (p.Val110Met)
+RCV000641613,"Erythrocytosis, familial, 6",Pathogenic,no assertion criteria provided,15365,NM_000518.5(HBB):c.431A>C (p.His144Pro)
+RCV000664667,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15434,NM_000518.5(HBB):c.2T>G (p.Met1Arg)
+RCV000665678,beta Thalassemia,Pathogenic,"criteria provided, single submitter",15406,NM_000518.5(HBB):c.130G>T (p.Glu44Ter)
+RCV000667076,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",551906,NM_000518.5(HBB):c.316-7C>A
+RCV000709890,multiple conditions,not provided,no classification provided,15138,NM_000518.4(HBB):c.208G>A (p.Gly70Ser)
+RCV000723337,Fetal hemoglobin quantitative trait locus 1,Pathogenic,no assertion criteria provided,15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV000723826,not provided,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15152,NM_000518.4(HBB):c.364G>C (p.Glu122Gln)
+RCV000755548,not provided,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",36291,NM_000518.5(HBB):c.-31C>T
+RCV000756241,not provided,Uncertain significance,"criteria provided, multiple submitters, no conflicts",15189,NM_000518.4(HBB):c.34G>A (p.Val12Ile)
+RCV000756242,not provided,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",439144,NM_000518.5(HBB):c.274C>T (p.Leu92=)
+RCV000757364,not provided,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15343,NM_000518.4(HBB):c.266T>C (p.Leu89Pro)
+RCV000757368,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15239,NM_000518.5(HBB):c.82G>T (p.Ala28Ser)
+RCV000759063,not provided,Uncertain significance,"criteria provided, single submitter",15579,NM_000518.5(HBB):c.253A>G (p.Thr85Ala)
+RCV000759069,not provided,Likely benign,"criteria provided, multiple submitters, no conflicts",36322,NM_000518.5(HBB):c.324C>T (p.Gly108=)
+RCV000759788,not provided,Uncertain significance,"criteria provided, multiple submitters, no conflicts",36281,NM_000518.5(HBB):c.-106G>C
+RCV000759796,not provided,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",439778,NM_000518.5(HBB):c.246C>A (p.Leu82=)
+RCV000759798,not provided,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",15349,NM_000518.5(HBB):c.394C>A (p.Gln132Lys)
+RCV000763251,multiple conditions,Pathogenic,"criteria provided, single submitter",15454,NM_000518.5(HBB):c.93-21G>A
+RCV000763252,multiple conditions,Pathogenic,"criteria provided, single submitter",15450,NM_000518.5(HBB):c.92+6T>C
+RCV000763253,multiple conditions,Pathogenic,"criteria provided, single submitter",15447,NM_000518.5(HBB):c.92+5G>C
+RCV000763255,multiple conditions,Pathogenic,"criteria provided, single submitter",15401,NM_000518.5(HBB):c.52A>T (p.Lys18Ter)
+RCV000778329,HBB-related disorder,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15152,NM_000518.4(HBB):c.364G>C (p.Glu122Gln)
+RCV000778330,Hemoglobin E disease,Pathogenic,"criteria provided, multiple submitters, no conflicts",15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV000780308,Hemoglobinopathy,Pathogenic,"criteria provided, single submitter",15432,NM_000518.5(HBB):c.85dup (p.Leu29fs)
+RCV000780310,Hemoglobinopathy,Pathogenic,"criteria provided, single submitter",15406,NM_000518.5(HBB):c.130G>T (p.Glu44Ter)
+RCV000780311,Hemoglobinopathy,Pathogenic,"criteria provided, single submitter",15239,NM_000518.5(HBB):c.82G>T (p.Ala28Ser)
+RCV000781455,Hemoglobinopathy,Pathogenic,"criteria provided, single submitter",15431,NM_000518.5(HBB):c.112del (p.Trp38fs)
+RCV000794203,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15458,NM_000518.5(HBB):c.316-197C>T
+RCV000799079,not provided,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15454,NM_000518.5(HBB):c.93-21G>A
+RCV000853358,Anemia,Pathogenic,"criteria provided, single submitter",15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV000855646,not specified,Uncertain significance,"criteria provided, multiple submitters, no conflicts",15138,NM_000518.4(HBB):c.208G>A (p.Gly70Ser)
+RCV000860902,not provided,Benign/Likely benign,"criteria provided, multiple submitters, no conflicts",36327,NM_000518.5(HBB):c.402G>C (p.Val134=)
+RCV000984185,beta Thalassemia,Pathogenic,"criteria provided, single submitter",15404,NM_000518.5(HBB):c.364G>T (p.Glu122Ter)
+RCV000985755,not provided,Uncertain significance,"criteria provided, single submitter",15358,NM_000518.4(HBB):c.71T>A (p.Val24Asp)
+RCV001000150,not specified,Likely pathogenic,"criteria provided, conflicting classifications",551906,NM_000518.5(HBB):c.316-7C>A
+RCV001004345,Hb SS disease,Pathogenic,"criteria provided, multiple submitters, no conflicts",15431,NM_000518.5(HBB):c.112del (p.Trp38fs)
+RCV001004346,Hb SS disease,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15454,NM_000518.5(HBB):c.93-21G>A
+RCV001004347,Hb SS disease,Pathogenic,"criteria provided, multiple submitters, no conflicts",15450,NM_000518.5(HBB):c.92+6T>C
+RCV001004348,Hb SS disease,Pathogenic,"criteria provided, multiple submitters, no conflicts",15447,NM_000518.5(HBB):c.92+5G>C
+RCV001004349,Hb SS disease,Pathogenic,"criteria provided, single submitter",15437,NM_000518.5(HBB):c.92+1G>T
+RCV001004350,Hb SS disease,Pathogenic,"criteria provided, single submitter",15436,NM_000518.5(HBB):c.92+1G>A
+RCV001004351,Hb SS disease,Pathogenic,"criteria provided, multiple submitters, no conflicts",15234,NM_000518.4(HBB):c.92G>C (p.Arg31Thr)
+RCV001004352,Hb SS disease,Pathogenic,"criteria provided, single submitter",15432,NM_000518.5(HBB):c.85dup (p.Leu29fs)
+RCV001004353,Hb SS disease,Pathogenic,"criteria provided, single submitter",15239,NM_000518.5(HBB):c.82G>T (p.Ala28Ser)
+RCV001004354,Hb SS disease,Pathogenic,"criteria provided, single submitter",15459,NM_000518.5(HBB):c.75T>A (p.Gly25=)
+RCV001004355,Hb SS disease,Pathogenic,"criteria provided, single submitter",15401,NM_000518.5(HBB):c.52A>T (p.Lys18Ter)
+RCV001004356,Hb SS disease,Pathogenic,"criteria provided, single submitter",15403,NM_000518.5(HBB):c.47G>A (p.Trp16Ter)
+RCV001004357,Hb SS disease,Pathogenic,"criteria provided, multiple submitters, no conflicts",36308,NM_000518.5(HBB):c.27dup (p.Ser10fs)
+RCV001004358,Hb SS disease,Pathogenic,"criteria provided, multiple submitters, no conflicts",15413,NM_000518.5(HBB):c.25_26del (p.Lys9fs)
+RCV001004359,Hb SS disease,Pathogenic,"criteria provided, single submitter",15418,NM_000518.5(HBB):c.20del (p.Glu7fs)
+RCV001004360,Hb SS disease,Pathogenic,"criteria provided, multiple submitters, no conflicts",15422,NM_000518.5(HBB):c.17_18del (p.Pro6fs)
+RCV001004361,Hb SS disease,Pathogenic,"criteria provided, single submitter",15434,NM_000518.5(HBB):c.2T>G (p.Met1Arg)
+RCV001004362,Hb SS disease,Pathogenic,"criteria provided, single submitter",15471,NM_000518.5(HBB):c.-78A>G
+RCV001004363,Hb SS disease,Pathogenic,"criteria provided, single submitter",15470,NM_000518.5(HBB):c.-78A>C
+RCV001004364,Hb SS disease,Uncertain significance,"criteria provided, single submitter",36281,NM_000518.5(HBB):c.-106G>C
+RCV001004365,Hb SS disease,Pathogenic,"criteria provided, single submitter",36287,NM_000518.5(HBB):c.-137C>T
+RCV001004557,Hb SS disease,Pathogenic,"criteria provided, single submitter",36332,NM_000518.5(HBB):c.*110T>C
+RCV001004558,Hb SS disease,no classifications from unflagged records,no classifications from unflagged records,15202,NM_000518.4(HBB):c.410G>A (p.Gly137Asp)
+RCV001004559,Hb SS disease,Likely pathogenic,"criteria provided, single submitter",15245,NM_000518.5(HBB):c.389C>T (p.Ala130Val)
+RCV001004560,Hb SS disease,Pathogenic,"criteria provided, single submitter",15404,NM_000518.5(HBB):c.364G>T (p.Glu122Ter)
+RCV001004561,Hb SS disease,Pathogenic,"criteria provided, single submitter",15352,NM_000518.4(HBB):c.332T>C (p.Leu111Pro)
+RCV001004562,Hb SS disease,Pathogenic,"criteria provided, single submitter",21191,NM_000518.5(HBB):c.316-2A>G
+RCV001004563,Hb SS disease,Pathogenic,"criteria provided, single submitter",551906,NM_000518.5(HBB):c.316-7C>A
+RCV001004564,Hb SS disease,Pathogenic,"criteria provided, multiple submitters, no conflicts",15457,NM_000518.5(HBB):c.316-106C>G
+RCV001004565,Hb SS disease,Pathogenic,"criteria provided, single submitter",15458,NM_000518.5(HBB):c.316-197C>T
+RCV001004566,Hb SS disease,Pathogenic,"criteria provided, multiple submitters, no conflicts",15438,NM_000518.5(HBB):c.315+1G>A
+RCV001004567,Hb SS disease,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",15138,NM_000518.4(HBB):c.208G>A (p.Gly70Ser)
+RCV001004568,Hb SS disease,Pathogenic,"criteria provided, single submitter",15406,NM_000518.5(HBB):c.130G>T (p.Glu44Ter)
+RCV001004569,Hb SS disease,Pathogenic,"criteria provided, single submitter",15417,NM_000518.5(HBB):c.126_129del (p.Phe42fs)
+RCV001004570,Hb SS disease,Pathogenic,"criteria provided, multiple submitters, no conflicts",15402,NM_000518.5(HBB):c.118C>T (p.Gln40Ter)
+RCV001008068,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15418,NM_000518.5(HBB):c.20del (p.Glu7fs)
+RCV001078307,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15431,NM_000518.5(HBB):c.112del (p.Trp38fs)
+RCV001078432,beta Thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",869360,NM_000518.5(HBB):c.68_74del (p.Glu23fs)
+RCV001103966,Fetal hemoglobin quantitative trait locus 1,Uncertain significance,"criteria provided, single submitter",36322,NM_000518.5(HBB):c.324C>T (p.Gly108=)
+RCV001103967,beta Thalassemia,Uncertain significance,"criteria provided, single submitter",36322,NM_000518.5(HBB):c.324C>T (p.Gly108=)
+RCV001103968,Hemoglobin E,Uncertain significance,"criteria provided, single submitter",36322,NM_000518.5(HBB):c.324C>T (p.Gly108=)
+RCV001103969,Hb SS disease,Uncertain significance,"criteria provided, single submitter",36322,NM_000518.5(HBB):c.324C>T (p.Gly108=)
+RCV001103970,beta Thalassemia,Uncertain significance,"criteria provided, single submitter",439783,NM_000518.5(HBB):c.294C>T (p.His98=)
+RCV001103971,Fetal hemoglobin quantitative trait locus 1,Uncertain significance,"criteria provided, single submitter",439783,NM_000518.5(HBB):c.294C>T (p.His98=)
+RCV001103972,Hemoglobin E,Uncertain significance,"criteria provided, single submitter",439783,NM_000518.5(HBB):c.294C>T (p.His98=)
+RCV001104053,beta Thalassemia,Uncertain significance,"criteria provided, single submitter",15189,NM_000518.4(HBB):c.34G>A (p.Val12Ile)
+RCV001104254,Hb SS disease,Uncertain significance,"criteria provided, single submitter",439783,NM_000518.5(HBB):c.294C>T (p.His98=)
+RCV001104255,Fetal hemoglobin quantitative trait locus 1,Uncertain significance,"criteria provided, single submitter",439144,NM_000518.5(HBB):c.274C>T (p.Leu92=)
+RCV001104256,Hemoglobin E,Uncertain significance,"criteria provided, single submitter",439144,NM_000518.5(HBB):c.274C>T (p.Leu92=)
+RCV001104257,beta Thalassemia,Uncertain significance,"criteria provided, single submitter",439144,NM_000518.5(HBB):c.274C>T (p.Leu92=)
+RCV001104258,Hb SS disease,Uncertain significance,"criteria provided, single submitter",439144,NM_000518.5(HBB):c.274C>T (p.Leu92=)
+RCV001104259,beta Thalassemia,Uncertain significance,"criteria provided, single submitter",439778,NM_000518.5(HBB):c.246C>A (p.Leu82=)
+RCV001104260,Hemoglobin E,Uncertain significance,"criteria provided, single submitter",439778,NM_000518.5(HBB):c.246C>A (p.Leu82=)
+RCV001104261,Hb SS disease,Uncertain significance,"criteria provided, single submitter",439778,NM_000518.5(HBB):c.246C>A (p.Leu82=)
+RCV001104360,Hemoglobin E,Benign,"criteria provided, single submitter",193106,NM_000518.5(HBB):c.9T>C (p.His3=)
+RCV001104361,Hb SS disease,Benign,"criteria provided, single submitter",36291,NM_000518.5(HBB):c.-31C>T
+RCV001104362,Fetal hemoglobin quantitative trait locus 1,Uncertain significance,"criteria provided, single submitter",36291,NM_000518.5(HBB):c.-31C>T
+RCV001104363,Hemoglobin E,Benign,"criteria provided, single submitter",36291,NM_000518.5(HBB):c.-31C>T
+RCV001105802,Hemoglobin E,Uncertain significance,"criteria provided, single submitter",878836,NM_000518.5(HBB):c.*59A>G
+RCV001105803,Fetal hemoglobin quantitative trait locus 1,Uncertain significance,"criteria provided, single submitter",878836,NM_000518.5(HBB):c.*59A>G
+RCV001105804,Hb SS disease,Uncertain significance,"criteria provided, single submitter",878836,NM_000518.5(HBB):c.*59A>G
+RCV001105805,beta Thalassemia,Uncertain significance,"criteria provided, single submitter",878836,NM_000518.5(HBB):c.*59A>G
+RCV001105806,Hemoglobin E,Uncertain significance,"criteria provided, single submitter",305000,NM_000518.5(HBB):c.*56A>T
+RCV001106913,Hemoglobin E,Uncertain significance,"criteria provided, single submitter",305001,NM_000518.5(HBB):c.*53C>A
+RCV001106914,Hemoglobin E,Uncertain significance,"criteria provided, single submitter",879417,NM_000518.5(HBB):c.*18C>A
+RCV001107021,Fetal hemoglobin quantitative trait locus 1,Uncertain significance,"criteria provided, single submitter",439778,NM_000518.5(HBB):c.246C>A (p.Leu82=)
+RCV001107022,Hemoglobin E,Uncertain significance,"criteria provided, single submitter",15138,NM_000518.4(HBB):c.208G>A (p.Gly70Ser)
+RCV001107023,Fetal hemoglobin quantitative trait locus 1,Uncertain significance,"criteria provided, single submitter",15138,NM_000518.4(HBB):c.208G>A (p.Gly70Ser)
+RCV001107577,Fetal hemoglobin quantitative trait locus 1,Uncertain significance,"criteria provided, single submitter",879417,NM_000518.5(HBB):c.*18C>A
+RCV001107578,beta Thalassemia,Uncertain significance,"criteria provided, single submitter",879417,NM_000518.5(HBB):c.*18C>A
+RCV001107579,Hb SS disease,Uncertain significance,"criteria provided, single submitter",879417,NM_000518.5(HBB):c.*18C>A
+RCV001107580,Fetal hemoglobin quantitative trait locus 1,Uncertain significance,"criteria provided, single submitter",36327,NM_000518.5(HBB):c.402G>C (p.Val134=)
+RCV001107581,Hemoglobin E,Uncertain significance,"criteria provided, single submitter",36327,NM_000518.5(HBB):c.402G>C (p.Val134=)
+RCV001107582,Hb SS disease,Uncertain significance,"criteria provided, single submitter",36327,NM_000518.5(HBB):c.402G>C (p.Val134=)
+RCV001107680,Fetal hemoglobin quantitative trait locus 1,Uncertain significance,"criteria provided, single submitter",879840,NM_000518.5(HBB):c.85C>T (p.Leu29=)
+RCV001107681,beta Thalassemia,Uncertain significance,"criteria provided, single submitter",879840,NM_000518.5(HBB):c.85C>T (p.Leu29=)
+RCV001107682,Hemoglobin E,Uncertain significance,"criteria provided, single submitter",879840,NM_000518.5(HBB):c.85C>T (p.Leu29=)
+RCV001107683,Hb SS disease,Uncertain significance,"criteria provided, single submitter",879840,NM_000518.5(HBB):c.85C>T (p.Leu29=)
+RCV001107684,Fetal hemoglobin quantitative trait locus 1,Uncertain significance,"criteria provided, single submitter",15189,NM_000518.4(HBB):c.34G>A (p.Val12Ile)
+RCV001107685,Hb SS disease,Uncertain significance,"criteria provided, single submitter",15189,NM_000518.4(HBB):c.34G>A (p.Val12Ile)
+RCV001107686,Hemoglobin E,Uncertain significance,"criteria provided, single submitter",15189,NM_000518.4(HBB):c.34G>A (p.Val12Ile)
+RCV001174809,not specified,Likely benign,"criteria provided, single submitter",879840,NM_000518.5(HBB):c.85C>T (p.Leu29=)
+RCV001175347,not specified,Uncertain significance,"criteria provided, single submitter",36281,NM_000518.5(HBB):c.-106G>C
+RCV001175348,Hemoglobin D disease,Pathogenic,"criteria provided, single submitter",15152,NM_000518.4(HBB):c.364G>C (p.Glu122Gln)
+RCV001197268,alpha Thalassemia,Pathogenic,"criteria provided, single submitter",15402,NM_000518.5(HBB):c.118C>T (p.Gln40Ter)
+RCV001262998,Fetal hemoglobin quantitative trait locus 1,Pathogenic,"criteria provided, single submitter",15454,NM_000518.5(HBB):c.93-21G>A
+RCV001262999,Fetal hemoglobin quantitative trait locus 1,Pathogenic,"criteria provided, single submitter",15417,NM_000518.5(HBB):c.126_129del (p.Phe42fs)
+RCV001272129,beta Thalassemia,Uncertain significance,no assertion criteria provided,15355,NM_000518.4(HBB):c.44T>G (p.Leu15Arg)
+RCV001283996,not provided,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",551906,NM_000518.5(HBB):c.316-7C>A
+RCV001284158,not provided,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",15245,NM_000518.5(HBB):c.389C>T (p.Ala130Val)
+RCV001284489,not provided,Conflicting classifications of pathogenicity,"criteria provided, conflicting classifications",15202,NM_000518.4(HBB):c.410G>A (p.Gly137Asp)
+RCV001284630,not provided,Uncertain significance,"criteria provided, single submitter",15362,NM_000518.4(HBB):c.157G>C (p.Asp53His)
+RCV001329338,Fetal hemoglobin quantitative trait locus 1,Pathogenic,"criteria provided, single submitter",15436,NM_000518.5(HBB):c.92+1G>A
+RCV001379381,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",36287,NM_000518.5(HBB):c.-137C>T
+RCV001420720,not specified,Likely benign,"criteria provided, single submitter",36291,NM_000518.5(HBB):c.-31C>T
+RCV001513849,not provided,Benign,"criteria provided, multiple submitters, no conflicts",193106,NM_000518.5(HBB):c.9T>C (p.His3=)
+RCV001527030,not specified,Uncertain significance,"criteria provided, single submitter",15341,NM_000518.4(HBB):c.44T>C (p.Leu15Pro)
+RCV001535873,multiple conditions,Pathogenic,"criteria provided, single submitter",15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV001535933,multiple conditions,Likely pathogenic,"criteria provided, single submitter",15138,NM_000518.4(HBB):c.208G>A (p.Gly70Ser)
+RCV001535943,multiple conditions,Pathogenic,"criteria provided, single submitter",15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV001536065,multiple conditions,Pathogenic,"criteria provided, single submitter",15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV001553627,Hemoglobinopathy,Pathogenic,"criteria provided, single submitter",15342,NM_000518.5(HBB):c.328G>A (p.Val110Met)
+RCV001723571,Dominant beta-thalassemia,Likely pathogenic,"criteria provided, single submitter",15415,NM_000518.5(HBB):c.135del (p.Phe46fs)
+RCV001723572,Dominant beta-thalassemia,Pathogenic,"criteria provided, single submitter",15438,NM_000518.5(HBB):c.315+1G>A
+RCV001731303,not specified,Pathogenic,"criteria provided, single submitter",15438,NM_000518.5(HBB):c.315+1G>A
+RCV001778655,not specified,Uncertain significance,"criteria provided, single submitter",15189,NM_000518.4(HBB):c.34G>A (p.Val12Ile)
+RCV001794452,Beta-thalassemia major,Pathogenic,"criteria provided, single submitter",15234,NM_000518.4(HBB):c.92G>C (p.Arg31Thr)
+RCV001794453,Beta-thalassemia major,Pathogenic,"criteria provided, multiple submitters, no conflicts",15447,NM_000518.5(HBB):c.92+5G>C
+RCV001804165,Hemoglobinopathy,Likely pathogenic,"criteria provided, single submitter",15245,NM_000518.5(HBB):c.389C>T (p.Ala130Val)
+RCV001813746,Heinz body anemia,Pathogenic,"criteria provided, single submitter",15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV001824571,HBB-related disorder,Pathogenic,"criteria provided, multiple submitters, no conflicts",15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV001826467,beta Thalassemia,Uncertain significance,no assertion criteria provided,15341,NM_000518.4(HBB):c.44T>C (p.Leu15Pro)
+RCV001826468,beta Thalassemia,Uncertain significance,no assertion criteria provided,15362,NM_000518.4(HBB):c.157G>C (p.Asp53His)
+RCV001831572,beta Thalassemia,Conflicting classifications of pathogenicity,no assertion criteria provided,15359,NM_000518.5(HBB):c.4G>A (p.Val2Met)
+RCV002069760,not provided,Likely benign,"criteria provided, single submitter",879840,NM_000518.5(HBB):c.85C>T (p.Leu29=)
+RCV002221479,Heinz body anemia,Pathogenic,"criteria provided, single submitter",15402,NM_000518.5(HBB):c.118C>T (p.Gln40Ter)
+RCV002247348,Heinz body anemia,Pathogenic,"criteria provided, single submitter",15152,NM_000518.4(HBB):c.364G>C (p.Glu122Gln)
+RCV002247349,Heinz body anemia,Pathogenic,"criteria provided, single submitter",15450,NM_000518.5(HBB):c.92+6T>C
+RCV002251908,See cases,Pathogenic,"criteria provided, single submitter",15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV002272021,Dominant beta-thalassemia,Pathogenic,"criteria provided, single submitter",15457,NM_000518.5(HBB):c.316-106C>G
+RCV002272029,Dominant beta-thalassemia,Uncertain significance,"criteria provided, single submitter",36291,NM_000518.5(HBB):c.-31C>T
+RCV002288494,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV002288495,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV002288496,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV002288498,Beta-thalassemia HBB/LCRB,Pathogenic,reviewed by expert panel,15401,NM_000518.5(HBB):c.52A>T (p.Lys18Ter)
+RCV002288499,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",15402,NM_000518.5(HBB):c.118C>T (p.Gln40Ter)
+RCV002288500,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",15413,NM_000518.5(HBB):c.25_26del (p.Lys9fs)
+RCV002288501,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",15436,NM_000518.5(HBB):c.92+1G>A
+RCV002288502,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",15438,NM_000518.5(HBB):c.315+1G>A
+RCV002288503,Beta-thalassemia HBB/LCRB,Pathogenic,reviewed by expert panel,15447,NM_000518.5(HBB):c.92+5G>C
+RCV002288504,Beta-thalassemia HBB/LCRB,Pathogenic,reviewed by expert panel,15454,NM_000518.5(HBB):c.93-21G>A
+RCV002288505,Beta-thalassemia HBB/LCRB,Pathogenic,reviewed by expert panel,15457,NM_000518.5(HBB):c.316-106C>G
+RCV002290955,Beta-thalassemia HBB/LCRB,Uncertain significance,"criteria provided, single submitter",15202,NM_000518.4(HBB):c.410G>A (p.Gly137Asp)
+RCV002290956,Beta-thalassemia HBB/LCRB,Uncertain significance,"criteria provided, single submitter",36281,NM_000518.5(HBB):c.-106G>C
+RCV002321485,Inborn genetic diseases,Likely benign,"criteria provided, single submitter",15202,NM_000518.4(HBB):c.410G>A (p.Gly137Asp)
+RCV002336086,Inborn genetic diseases,Pathogenic,"criteria provided, single submitter",15402,NM_000518.5(HBB):c.118C>T (p.Gln40Ter)
+RCV002354172,Inborn genetic diseases,Likely benign,"criteria provided, single submitter",36327,NM_000518.5(HBB):c.402G>C (p.Val134=)
+RCV002371774,Inborn genetic diseases,Pathogenic,"criteria provided, single submitter",15450,NM_000518.5(HBB):c.92+6T>C
+RCV002371775,Inborn genetic diseases,Pathogenic,"criteria provided, single submitter",15454,NM_000518.5(HBB):c.93-21G>A
+RCV002381565,Inborn genetic diseases,Benign,"criteria provided, single submitter",193106,NM_000518.5(HBB):c.9T>C (p.His3=)
+RCV002415418,Inborn genetic diseases,Pathogenic,"criteria provided, single submitter",15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV002415419,Inborn genetic diseases,Pathogenic,"criteria provided, single submitter",15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV002426507,Inborn genetic diseases,Pathogenic,"criteria provided, single submitter",15417,NM_000518.5(HBB):c.126_129del (p.Phe42fs)
+RCV002444432,Inborn genetic diseases,Pathogenic,"criteria provided, single submitter",15437,NM_000518.5(HBB):c.92+1G>T
+RCV002444433,Inborn genetic diseases,Pathogenic,"criteria provided, single submitter",15447,NM_000518.5(HBB):c.92+5G>C
+RCV002465488,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",15417,NM_000518.5(HBB):c.126_129del (p.Phe42fs)
+RCV002476974,multiple conditions,Pathogenic,"criteria provided, single submitter",15292,NM_000518.4(HBB):c.364G>A (p.Glu122Lys)
+RCV002476975,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15352,NM_000518.4(HBB):c.332T>C (p.Leu111Pro)
+RCV002490377,multiple conditions,Uncertain significance,"criteria provided, single submitter",15341,NM_000518.4(HBB):c.44T>C (p.Leu15Pro)
+RCV002496383,multiple conditions,Pathogenic,"criteria provided, single submitter",15459,NM_000518.5(HBB):c.75T>A (p.Gly25=)
+RCV002504815,multiple conditions,Pathogenic,"criteria provided, single submitter",21191,NM_000518.5(HBB):c.316-2A>G
+RCV002505244,multiple conditions,Benign,"criteria provided, single submitter",193106,NM_000518.5(HBB):c.9T>C (p.His3=)
+RCV003137529,Hereditary persistence of fetal hemoglobin,Pathogenic,"criteria provided, single submitter",15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV003137530,Beta-thalassemia HBB/LCRB,Likely pathogenic,"criteria provided, single submitter",15343,NM_000518.4(HBB):c.266T>C (p.Leu89Pro)
+RCV003150807,Sickle cell-hemoglobin C disease,Pathogenic,"criteria provided, single submitter",15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV003150808,Sickle cell-hemoglobin C disease,Pathogenic,"criteria provided, single submitter",15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV003159645,Inborn genetic diseases,Likely benign,"criteria provided, single submitter",439783,NM_000518.5(HBB):c.294C>T (p.His98=)
+RCV003221786,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",36308,NM_000518.5(HBB):c.27dup (p.Ser10fs)
+RCV003230367,not specified,Uncertain significance,"criteria provided, single submitter",15583,NM_000518.4(HBB):c.386C>T (p.Ala129Val)
+RCV003317048,Beta thalassemia intermedia,Pathogenic,"criteria provided, single submitter",36287,NM_000518.5(HBB):c.-137C>T
+RCV003335041,HBB-related disorder,Pathogenic,"criteria provided, multiple submitters, no conflicts",15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV003338382,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",15234,NM_000518.4(HBB):c.92G>C (p.Arg31Thr)
+RCV003389313,multiple conditions,Pathogenic,"criteria provided, single submitter",21191,NM_000518.5(HBB):c.316-2A>G
+RCV003445071,Hereditary persistence of fetal hemoglobin,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15447,NM_000518.5(HBB):c.92+5G>C
+RCV003476897,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",15342,NM_000518.5(HBB):c.328G>A (p.Val110Met)
+RCV003558658,not provided,Pathogenic,"criteria provided, multiple submitters, no conflicts",869360,NM_000518.5(HBB):c.68_74del (p.Glu23fs)
+RCV003985073,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, single submitter",15403,NM_000518.5(HBB):c.47G>A (p.Trp16Ter)
+RCV003987324,"Malaria, susceptibility to",Pathogenic,"criteria provided, single submitter",15402,NM_000518.5(HBB):c.118C>T (p.Gln40Ter)
+RCV003987325,"Malaria, susceptibility to",Pathogenic,"criteria provided, single submitter",15438,NM_000518.5(HBB):c.315+1G>A
+RCV003987326,"Malaria, susceptibility to",Pathogenic,"criteria provided, single submitter",15447,NM_000518.5(HBB):c.92+5G>C
+RCV003988822,"Malaria, susceptibility to",Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15450,NM_000518.5(HBB):c.92+6T>C
+RCV003989105,"Malaria, susceptibility to",Pathogenic,"criteria provided, single submitter",15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV003989106,"Malaria, susceptibility to",no classifications from unflagged records,no classifications from unflagged records,36308,NM_000518.5(HBB):c.27dup (p.Ser10fs)
+RCV003989286,"Malaria, susceptibility to",Pathogenic,"criteria provided, single submitter",15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV003989287,"Malaria, susceptibility to",Pathogenic,"criteria provided, single submitter",15413,NM_000518.5(HBB):c.25_26del (p.Lys9fs)
+RCV003989289,"Malaria, susceptibility to",Likely pathogenic,"criteria provided, single submitter",15454,NM_000518.5(HBB):c.93-21G>A
+RCV003992156,"Malaria, susceptibility to",Pathogenic,"criteria provided, single submitter",15239,NM_000518.5(HBB):c.82G>T (p.Ala28Ser)
+RCV004017254,Inherited hemoglobinopathy,Pathogenic,"criteria provided, single submitter",15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV004532365,HBB-related disorder,Pathogenic,"criteria provided, multiple submitters, no conflicts",15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV004532366,HBB-related disorder,Pathogenic,"criteria provided, multiple submitters, no conflicts",15402,NM_000518.5(HBB):c.118C>T (p.Gln40Ter)
+RCV004532368,HBB-related disorder,Pathogenic,"criteria provided, multiple submitters, no conflicts",15417,NM_000518.5(HBB):c.126_129del (p.Phe42fs)
+RCV004532369,HBB-related disorder,Pathogenic,"criteria provided, multiple submitters, no conflicts",15437,NM_000518.5(HBB):c.92+1G>T
+RCV004532370,HBB-related disorder,Pathogenic,"criteria provided, multiple submitters, no conflicts",15450,NM_000518.5(HBB):c.92+6T>C
+RCV004532371,HBB-related disorder,Pathogenic,"criteria provided, multiple submitters, no conflicts",15458,NM_000518.5(HBB):c.316-197C>T
+RCV004532419,HBB-related disorder,Likely benign,no assertion criteria provided,36327,NM_000518.5(HBB):c.402G>C (p.Val134=)
+RCV004541006,HBB-related disorder,Pathogenic,"criteria provided, single submitter",15422,NM_000518.5(HBB):c.17_18del (p.Pro6fs)
+RCV004566746,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",15418,NM_000518.5(HBB):c.20del (p.Glu7fs)
+RCV004566747,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",15422,NM_000518.5(HBB):c.17_18del (p.Pro6fs)
+RCV004566748,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",15450,NM_000518.5(HBB):c.92+6T>C
+RCV004566754,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",36332,NM_000518.5(HBB):c.*110T>C
+RCV004629226,Inborn genetic diseases,Likely benign,"criteria provided, single submitter",439144,NM_000518.5(HBB):c.274C>T (p.Leu92=)
+RCV004689418,Beta-thalassemia HBB/LCRB,Pathogenic,no assertion criteria provided,15352,NM_000518.4(HBB):c.332T>C (p.Leu111Pro)
+RCV004689419,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",15437,NM_000518.5(HBB):c.92+1G>T
+RCV004732545,HBB-related disorder,Pathogenic,no assertion criteria provided,15234,NM_000518.4(HBB):c.92G>C (p.Arg31Thr)
+RCV004732546,HBB-related disorder,Pathogenic,"criteria provided, multiple submitters, no conflicts",15413,NM_000518.5(HBB):c.25_26del (p.Lys9fs)
+RCV004732547,HBB-related disorder,Pathogenic,"criteria provided, multiple submitters, no conflicts",15447,NM_000518.5(HBB):c.92+5G>C
+RCV004732548,HBB-related disorder,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15457,NM_000518.5(HBB):c.316-106C>G
+RCV004732554,HBB-related disorder,Uncertain significance,no assertion criteria provided,36291,NM_000518.5(HBB):c.-31C>T
+RCV004795418,multiple conditions,Pathogenic,"criteria provided, multiple submitters, no conflicts",15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV004795419,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, single submitter",15406,NM_000518.5(HBB):c.130G>T (p.Glu44Ter)
+RCV004795422,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",15471,NM_000518.5(HBB):c.-78A>G
+RCV004813042,"Malaria, susceptibility to",Pathogenic,"criteria provided, single submitter",15415,NM_000518.5(HBB):c.135del (p.Phe46fs)
+RCV004814907,Dominant beta-thalassemia,Pathogenic,"criteria provided, multiple submitters, no conflicts",15447,NM_000518.5(HBB):c.92+5G>C
+RCV004819209,multiple conditions,Pathogenic,"criteria provided, single submitter",15436,NM_000518.5(HBB):c.92+1G>A
+RCV004821260,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, single submitter",15415,NM_000518.5(HBB):c.135del (p.Phe46fs)
+RCV004975260,Inborn genetic diseases,Pathogenic,"criteria provided, single submitter",15436,NM_000518.5(HBB):c.92+1G>A
+RCV004984649,Inborn genetic diseases,Pathogenic,"criteria provided, single submitter",36308,NM_000518.5(HBB):c.27dup (p.Ser10fs)
+RCV004998097,not provided,Uncertain significance,"criteria provided, single submitter",15573,NM_000518.5(HBB):c.419A>C (p.Asn140Thr)
+RCV005000984,Dominant beta-thalassemia,Pathogenic,"criteria provided, single submitter",15422,NM_000518.5(HBB):c.17_18del (p.Pro6fs)
+RCV005003359,multiple conditions,Uncertain significance,"criteria provided, single submitter",15189,NM_000518.4(HBB):c.34G>A (p.Val12Ile)
+RCV005003361,multiple conditions,Pathogenic,"criteria provided, single submitter",15402,NM_000518.5(HBB):c.118C>T (p.Gln40Ter)
+RCV005003363,multiple conditions,Pathogenic,"criteria provided, single submitter",15415,NM_000518.5(HBB):c.135del (p.Phe46fs)
+RCV005003364,multiple conditions,Pathogenic,"criteria provided, multiple submitters, no conflicts",15417,NM_000518.5(HBB):c.126_129del (p.Phe42fs)
+RCV005003365,multiple conditions,Pathogenic,"criteria provided, single submitter",15418,NM_000518.5(HBB):c.20del (p.Glu7fs)
+RCV005003366,multiple conditions,Pathogenic,"criteria provided, single submitter",15422,NM_000518.5(HBB):c.17_18del (p.Pro6fs)
+RCV005003367,multiple conditions,Pathogenic,"criteria provided, single submitter",15431,NM_000518.5(HBB):c.112del (p.Trp38fs)
+RCV005003368,multiple conditions,Pathogenic,"criteria provided, single submitter",15436,NM_000518.5(HBB):c.92+1G>A
+RCV005003369,multiple conditions,Pathogenic,"criteria provided, single submitter",15437,NM_000518.5(HBB):c.92+1G>T
+RCV005003370,multiple conditions,Pathogenic,"criteria provided, single submitter",15438,NM_000518.5(HBB):c.315+1G>A
+RCV005003371,multiple conditions,Pathogenic,"criteria provided, single submitter",15457,NM_000518.5(HBB):c.316-106C>G
+RCV005003374,multiple conditions,Pathogenic,"criteria provided, single submitter",15470,NM_000518.5(HBB):c.-78A>C
+RCV005003405,multiple conditions,Pathogenic,"criteria provided, single submitter",36308,NM_000518.5(HBB):c.27dup (p.Ser10fs)
+RCV005049343,multiple conditions,Pathogenic,"criteria provided, single submitter",15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV005049344,multiple conditions,Likely pathogenic,"criteria provided, single submitter",15138,NM_000518.4(HBB):c.208G>A (p.Gly70Ser)
+RCV005049345,multiple conditions,Likely pathogenic,"criteria provided, single submitter",15152,NM_000518.4(HBB):c.364G>C (p.Glu122Gln)
+RCV005049349,multiple conditions,Pathogenic,"criteria provided, single submitter",15234,NM_000518.4(HBB):c.92G>C (p.Arg31Thr)
+RCV005049350,multiple conditions,Pathogenic,"criteria provided, single submitter",15239,NM_000518.5(HBB):c.82G>T (p.Ala28Ser)
+RCV005049351,multiple conditions,Pathogenic,"criteria provided, single submitter",15245,NM_000518.5(HBB):c.389C>T (p.Ala130Val)
+RCV005049354,multiple conditions,Pathogenic,"criteria provided, single submitter",15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV005049356,multiple conditions,Pathogenic,"criteria provided, multiple submitters, no conflicts",15401,NM_000518.5(HBB):c.52A>T (p.Lys18Ter)
+RCV005049357,multiple conditions,Pathogenic,"criteria provided, single submitter",15403,NM_000518.5(HBB):c.47G>A (p.Trp16Ter)
+RCV005049358,multiple conditions,Pathogenic,"criteria provided, multiple submitters, no conflicts",15406,NM_000518.5(HBB):c.130G>T (p.Glu44Ter)
+RCV005049360,multiple conditions,Pathogenic,"criteria provided, single submitter",15413,NM_000518.5(HBB):c.25_26del (p.Lys9fs)
+RCV005049362,multiple conditions,Pathogenic,"criteria provided, single submitter",15432,NM_000518.5(HBB):c.85dup (p.Leu29fs)
+RCV005049363,multiple conditions,Pathogenic,"criteria provided, single submitter",15434,NM_000518.5(HBB):c.2T>G (p.Met1Arg)
+RCV005049365,multiple conditions,Pathogenic,"criteria provided, single submitter",15447,NM_000518.5(HBB):c.92+5G>C
+RCV005049368,multiple conditions,Pathogenic,"criteria provided, single submitter",15450,NM_000518.5(HBB):c.92+6T>C
+RCV005049369,multiple conditions,Pathogenic,"criteria provided, single submitter",15454,NM_000518.5(HBB):c.93-21G>A
+RCV005049370,multiple conditions,Pathogenic,"criteria provided, multiple submitters, no conflicts",15458,NM_000518.5(HBB):c.316-197C>T
+RCV005049374,multiple conditions,Pathogenic,"criteria provided, multiple submitters, no conflicts",15471,NM_000518.5(HBB):c.-78A>G
+RCV005049385,multiple conditions,Uncertain significance,"criteria provided, single submitter",36281,NM_000518.5(HBB):c.-106G>C
+RCV005049386,multiple conditions,Likely pathogenic,"criteria provided, single submitter",36287,NM_000518.5(HBB):c.-137C>T
+RCV005049387,multiple conditions,Uncertain significance,"criteria provided, single submitter",36291,NM_000518.5(HBB):c.-31C>T
+RCV005049393,multiple conditions,Uncertain significance,"criteria provided, single submitter",36322,NM_000518.5(HBB):c.324C>T (p.Gly108=)
+RCV005049394,multiple conditions,Pathogenic,"criteria provided, single submitter",36332,NM_000518.5(HBB):c.*110T>C
+RCV005049397,multiple conditions,Pathogenic,"criteria provided, single submitter",38646,NM_000518.5(HBB):c.48G>A (p.Trp16Ter)
+RCV005051735,Dominant beta-thalassemia,Pathogenic,"criteria provided, single submitter",15436,NM_000518.5(HBB):c.92+1G>A
+RCV005091541,not provided,Pathogenic,"criteria provided, single submitter",495983,NM_000518.5(HBB):c.226del (p.Leu76fs)
+RCV005222686,multiple conditions,not provided,no classification provided,15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV005229799,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, multiple submitters, no conflicts",15152,NM_000518.4(HBB):c.364G>C (p.Glu122Gln)
+RCV005229800,Hereditary persistence of fetal hemoglobin,Pathogenic,"criteria provided, single submitter",15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV005229802,Hereditary persistence of fetal hemoglobin,Pathogenic,"criteria provided, single submitter",15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV005229803,not provided,Likely benign,"criteria provided, single submitter",15359,NM_000518.5(HBB):c.4G>A (p.Val2Met)
+RCV005229805,Hereditary persistence of fetal hemoglobin,Pathogenic,"criteria provided, single submitter",15417,NM_000518.5(HBB):c.126_129del (p.Phe42fs)
+RCV005237383,not specified,Uncertain significance,"criteria provided, single submitter",15355,NM_000518.4(HBB):c.44T>G (p.Leu15Arg)
+RCV005238876,not specified,Uncertain significance,"criteria provided, single submitter",305001,NM_000518.5(HBB):c.*53C>A
+RCV005252683,Hemoglobin E/beta- thalassemia,Pathogenic,"criteria provided, single submitter",15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV005252684,Hemoglobin E/beta- thalassemia,Pathogenic,"criteria provided, single submitter",15447,NM_000518.5(HBB):c.92+5G>C
+RCV005357128,multiple conditions,Pathogenic,"criteria provided, single submitter",15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV005357129,multiple conditions,Pathogenic,"criteria provided, single submitter",15161,NM_000518.5(HBB):c.79G>A (p.Glu27Lys)
+RCV005357130,multiple conditions,Pathogenic,"criteria provided, single submitter",15333,NM_000518.5(HBB):c.20A>T (p.Glu7Val)
+RCV005357131,"Erythrocytosis, familial, 6",Pathogenic,"criteria provided, single submitter",15436,NM_000518.5(HBB):c.92+1G>A
+RCV005357132,"Erythrocytosis, familial, 6",Pathogenic,"criteria provided, single submitter",15438,NM_000518.5(HBB):c.315+1G>A
+RCV005357133,"Erythrocytosis, familial, 6",Likely pathogenic,"criteria provided, single submitter",15450,NM_000518.5(HBB):c.92+6T>C
+RCV005357134,"Erythrocytosis, familial, 6",Pathogenic,"criteria provided, single submitter",15454,NM_000518.5(HBB):c.93-21G>A
+RCV005357135,"Erythrocytosis, familial, 6",Pathogenic,"criteria provided, single submitter",15457,NM_000518.5(HBB):c.316-106C>G
+RCV005364880,multiple conditions,Likely pathogenic,"criteria provided, single submitter",15138,NM_000518.4(HBB):c.208G>A (p.Gly70Ser)
+RCV005400415,multiple conditions,Pathogenic,"criteria provided, single submitter",15401,NM_000518.5(HBB):c.52A>T (p.Lys18Ter)
+RCV005400416,multiple conditions,Pathogenic,"criteria provided, single submitter",15417,NM_000518.5(HBB):c.126_129del (p.Phe42fs)
+RCV005406746,Beta thalassemia intermedia,Pathogenic,"criteria provided, single submitter",15450,NM_000518.5(HBB):c.92+6T>C
+RCV005417430,Hemoglobinopathy,Likely pathogenic,"criteria provided, single submitter",15138,NM_000518.4(HBB):c.208G>A (p.Gly70Ser)
+RCV005417432,not specified,Uncertain significance,"criteria provided, single submitter",15501,NM_000518.4(HBB):c.365A>G (p.Glu122Gly)
+RCV005430107,Beta-thalassemia HBB/LCRB,Pathogenic,no assertion criteria provided,15434,NM_000518.5(HBB):c.2T>G (p.Met1Arg)
+RCV005430108,Beta-thalassemia HBB/LCRB,Pathogenic,reviewed by expert panel,15470,NM_000518.5(HBB):c.-78A>C
+RCV005430462,Beta-thalassemia HBB/LCRB,Pathogenic,no assertion criteria provided,15404,NM_000518.5(HBB):c.364G>T (p.Glu122Ter)
+RCV005430554,Beta-thalassemia HBB/LCRB,Likely pathogenic,no assertion criteria provided,551906,NM_000518.5(HBB):c.316-7C>A
+RCV005572269,Inborn genetic diseases,Likely benign,"criteria provided, single submitter",36322,NM_000518.5(HBB):c.324C>T (p.Gly108=)
+RCV005623063,Beta-thalassemia HBB/LCRB,Pathogenic,reviewed by expert panel,15239,NM_000518.5(HBB):c.82G>T (p.Ala28Ser)
+RCV005887591,Thymoma,,,21191,NM_000518.5(HBB):c.316-2A>G
+RCV006258921,not provided,Likely pathogenic,"criteria provided, single submitter",15348,NM_000518.4(HBB):c.395A>C (p.Gln132Pro)
+RCV006258922,not provided,Uncertain significance,"criteria provided, single submitter",15501,NM_000518.4(HBB):c.365A>G (p.Glu122Gly)
+RCV006436387,Dominant beta-thalassemia,Pathogenic,"criteria provided, single submitter",15417,NM_000518.5(HBB):c.126_129del (p.Phe42fs)
+RCV006449929,not provided,Pathogenic,"criteria provided, single submitter",15365,NM_000518.5(HBB):c.431A>C (p.His144Pro)
+RCV006449931,not provided,Likely pathogenic,"criteria provided, single submitter",15607,NM_000518.4(HBB):c.292C>A (p.His98Asn)
+RCV006636187,HBB-related hemoglobinopathies,Pathogenic,"criteria provided, single submitter",15126,NM_000518.4(HBB):c.19G>A (p.Glu7Lys)
+RCV006636188,HBB-related disorder,Pathogenic,"criteria provided, multiple submitters, no conflicts",15438,NM_000518.5(HBB):c.315+1G>A
+RCV006644332,beta Thalassemia,Likely pathogenic,"criteria provided, single submitter",15245,NM_000518.5(HBB):c.389C>T (p.Ala130Val)
+RCV006683973,Dominant beta-thalassemia,Pathogenic,"criteria provided, single submitter",15413,NM_000518.5(HBB):c.25_26del (p.Lys9fs)
+RCV006688354,Beta-thalassemia HBB/LCRB,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",15138,NM_000518.4(HBB):c.208G>A (p.Gly70Ser)
+RCV006688358,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, single submitter",15431,NM_000518.5(HBB):c.112del (p.Trp38fs)
+RCV006694355,Beta-thalassemia HBB/LCRB,Pathogenic,reviewed by expert panel,15458,NM_000518.5(HBB):c.316-197C>T
+RCV006696276,Dominant beta-thalassemia,Pathogenic,"criteria provided, single submitter",15454,NM_000518.5(HBB):c.93-21G>A
+RCV006700152,Hemolytic anemia,Likely pathogenic,"criteria provided, single submitter",15356,NM_000518.4(HBB):c.320T>C (p.Leu107Pro)
+RCV006704479,HBB-related disorder,Pathogenic,"criteria provided, multiple submitters, no conflicts",15401,NM_000518.5(HBB):c.52A>T (p.Lys18Ter)
+RCV006802884,HBB-related disorder,Pathogenic/Likely pathogenic,"criteria provided, multiple submitters, no conflicts",869360,NM_000518.5(HBB):c.68_74del (p.Glu23fs)
+RCV006805750,HBB-related disorder,Pathogenic,"criteria provided, single submitter",15292,NM_000518.4(HBB):c.364G>A (p.Glu122Lys)
+RCV006805751,HBB-related disorder,Pathogenic,"criteria provided, single submitter",15343,NM_000518.4(HBB):c.266T>C (p.Leu89Pro)
+RCV006805752,HBB-related disorder,Pathogenic,"criteria provided, single submitter",15415,NM_000518.5(HBB):c.135del (p.Phe46fs)
+RCV006805756,HBB-related disorder,Pathogenic,"criteria provided, single submitter",15436,NM_000518.5(HBB):c.92+1G>A
+RCV006805757,HBB-related disorder,Pathogenic,"criteria provided, single submitter",15454,NM_000518.5(HBB):c.93-21G>A
+RCV006805761,HBB-related disorder,Pathogenic,"criteria provided, multiple submitters, no conflicts",15471,NM_000518.5(HBB):c.-78A>G
+RCV006805801,not specified,Likely benign,"criteria provided, single submitter",36327,NM_000518.5(HBB):c.402G>C (p.Val134=)
+RCV006805803,HBB-related disorder,Pathogenic,"criteria provided, single submitter",36332,NM_000518.5(HBB):c.*110T>C
+RCV006998726,HBB-related disorder,Likely pathogenic,"criteria provided, single submitter",15245,NM_000518.5(HBB):c.389C>T (p.Ala130Val)
+RCV007018010,HBB-related disorder,Pathogenic,"criteria provided, single submitter",15418,NM_000518.5(HBB):c.20del (p.Glu7fs)
+RCV007018011,HBB-related disorder,Pathogenic,"criteria provided, single submitter",15431,NM_000518.5(HBB):c.112del (p.Trp38fs)
+RCV007018040,HBB-related disorder,Pathogenic,"criteria provided, single submitter",21191,NM_000518.5(HBB):c.316-2A>G
+RCV007089601,Erythrocyte disorder,Pathogenic,"criteria provided, single submitter",15402,NM_000518.5(HBB):c.118C>T (p.Gln40Ter)
+RCV007091543,Beta-thalassemia HBB/LCRB,Pathogenic,"criteria provided, single submitter",15432,NM_000518.5(HBB):c.85dup (p.Leu29fs)
+RCV007119820,Hb SS disease,Pathogenic,"criteria provided, single submitter",15415,NM_000518.5(HBB):c.135del (p.Phe46fs)
+RCV007119825,Hb SS disease,Pathogenic,"criteria provided, single submitter",38646,NM_000518.5(HBB):c.48G>A (p.Trp16Ter)
+RCV007119852,Hb SS disease,Pathogenic,"criteria provided, single submitter",495983,NM_000518.5(HBB):c.226del (p.Leu76fs)
+RCV007119869,Hb SS disease,Pathogenic,"criteria provided, single submitter",869360,NM_000518.5(HBB):c.68_74del (p.Glu23fs)
+RCV007120119,Hb SS disease,Likely pathogenic,"criteria provided, single submitter",5036841,NM_000518.5(HBB):c.83C>G (p.Ala28Gly)

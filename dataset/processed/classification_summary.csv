@@ -1,0 +1,125 @@
+ClinicalSignificance,GeneSymbol,Record_Count
+-,CFTR,18
+Benign,CFTR,147
+Benign,HBA1,10
+Benign,HBA1;LOC106804613,2
+Benign,HBA2,14
+Benign,HBA2;HBM,1
+Benign,HBA2;LOC106804612,2
+Benign,HBB,52
+Benign,HBB;LOC107133510;LOC110006319,2
+Benign/Likely benign,CFTR,78
+Benign/Likely benign,HBA1,8
+Benign/Likely benign,HBA2,4
+Benign/Likely benign,HBB,28
+Conflicting classifications of pathogenicity,CFTR,828
+Conflicting classifications of pathogenicity,HBA1,56
+Conflicting classifications of pathogenicity,HBA1;HBA2;LOC106804612,4
+Conflicting classifications of pathogenicity,HBA2,76
+Conflicting classifications of pathogenicity,HBB,210
+Likely benign,CFTR,3186
+Likely benign,CFTR-AS2;CFTR;LOC111674472,2
+Likely benign,CFTR;CFTR-AS1,4
+Likely benign,CFTR;CFTR-AS2,6
+Likely benign,CFTR;LOC111674463,2
+Likely benign,CFTR;LOC111674477,2
+Likely benign,HBA1,62
+Likely benign,HBA1;HBA2;HBM;HBQ1;LOC106804612;LOC106804613;LOC130058090;LOC130058091,2
+Likely benign,HBA1;LOC106804613,12
+Likely benign,HBA2,66
+Likely benign,HBA2;LOC106804612,18
+Likely benign,HBB,1627
+Likely benign,HBB;LOC106099062;LOC107133510,2
+Likely benign,HBB;LOC107133510;LOC106099062,2
+Likely benign,HBB;LOC107133510;LOC110006319,4
+Likely pathogenic,CFTR,809
+Likely pathogenic,CFTR;CFTR-AS1,4
+Likely pathogenic,CFTR;CFTR-AS2;LOC111674467;LOC113633877;LOC126860160,1
+Likely pathogenic,HBA1,178
+Likely pathogenic,HBA1;HBA2;LOC106804612,2
+Likely pathogenic,HBA1;LOC106804613,2
+Likely pathogenic,HBA2,192
+Likely pathogenic,HBB,147
+Likely pathogenic,HBB;LOC106099062;LOC107133510,2
+Likely pathogenic,HBB;LOC107133510;LOC110006319,2
+Likely pathogenic,LOC106804612;HBA2,2
+Pathogenic,CFTR,1814
+Pathogenic,CFTR;CTTNBP2,1
+Pathogenic,CFTR;LOC113664106,2
+Pathogenic,HBA1,35
+Pathogenic,HBA1;HBA2,3
+Pathogenic,HBA1;HBA2;HBM;HBQ1,4
+Pathogenic,HBA1;HBA2;HBM;HBQ1;HBZ,1
+Pathogenic,HBA1;HBA2;HBM;HBQ1;HBZ;LOC106804612;LOC106804613,1
+Pathogenic,HBA1;HBA2;HBM;HBQ1;LOC106804612;LOC106804613,2
+Pathogenic,HBA1;HBA2;HBM;HBQ1;LOC106804612;LOC106804613;LOC130058090;LOC130058091,5
+Pathogenic,HBA1;HBA2;HBM;HBZ;LOC106804612;LOC106804613,2
+Pathogenic,HBA1;HBA2;HBQ1;LOC106804612;LOC106804613;LOC130058090;LOC130058091,4
+Pathogenic,HBA1;HBA2;HBZ,3
+Pathogenic,HBA1;HBA2;LOC106804612,6
+Pathogenic,HBA1;HBA2;LOC106804612;LOC106804613,4
+Pathogenic,HBA1;LOC106804613,2
+Pathogenic,HBA2,97
+Pathogenic,HBA2;LOC106804612,2
+Pathogenic,HBB,571
+Pathogenic,HBB;HBD,1
+Pathogenic,HBB;HBD;LOC106099062;LOC106099063;LOC107133510;LOC109951029;LOC110006319,2
+Pathogenic,HBB;HBD;LOC106099062;LOC106099063;LOC107133510;LOC110006319,2
+Pathogenic,HBB;HBD;OR51V1,3
+Pathogenic,HBB;LOC106099062;LOC107133510,6
+Pathogenic,HBD;OR52A1;HBE1;HBB;OR52A5;OR51B4;HBG2;HBG1;OR51V1,1
+Pathogenic,HBM;LOC106804612;LOC106804613;HBA1;HBA2,2
+Pathogenic,HBQ1;HBA1;LOC106804613;LOC130058090;LOC130058091,1
+Pathogenic,LOC106804612;HBA1;HBA2;LOC106804613,2
+Pathogenic,LOC106804612;LOC106804613;HBA2,2
+Pathogenic,LOC106804613;HBA1;HBA2;HBQ1;LOC106804612;LOC130058090;LOC130058091,2
+Pathogenic,LOC130058090;HBA1;HBA2;HBM;HBQ1;LOC106804612;LOC106804613;LOC130058091,2
+Pathogenic/Likely pathogenic,CFTR,514
+Pathogenic/Likely pathogenic,HBA1,36
+Pathogenic/Likely pathogenic,HBA2,46
+Pathogenic/Likely pathogenic,HBB,104
+Pathogenic/Likely pathogenic; other,CFTR,2
+Pathogenic/Likely pathogenic; other,HBB,2
+Pathogenic; drug response,CFTR,34
+Pathogenic; other,HBA1,18
+Pathogenic; other,HBA2,6
+Pathogenic; other,HBB,63
+Uncertain significance,CFTR,5164
+Uncertain significance,CFTR-AS1;CFTR,2
+Uncertain significance,CFTR;CFTR-AS2,2
+Uncertain significance,CFTR;CFTR-AS2;LOC111674472,6
+Uncertain significance,CFTR;CFTR-AS2;LOC113633877,2
+Uncertain significance,CFTR;LOC111674463,4
+Uncertain significance,CFTR;LOC111674477,2
+Uncertain significance,FAM234A;HBA1;HBA2;HBM;HBQ1;LUC7L,1
+Uncertain significance,HBA1,188
+Uncertain significance,HBA1;HBA2;HBM;HBQ1;HBZ;LUC7L;MPG;NPRL3;RHBDF1,1
+Uncertain significance,HBA1;HBA2;HBM;LOC106804612;LOC106804613,2
+Uncertain significance,HBA1;LOC106804613,18
+Uncertain significance,HBA2,245
+Uncertain significance,HBA2;HBM;HBZ;NPRL3,1
+Uncertain significance,HBA2;LOC106804612,6
+Uncertain significance,HBB,557
+Uncertain significance,HBB;HBD,1
+Uncertain significance,HBB;HBD;OR51V1,6
+Uncertain significance,HBB;LOC106099062;LOC107133510,4
+Uncertain significance,HBB;LOC107133510;LOC110006319,4
+Uncertain significance,HBB;OR52A1;OR51V1;OR52A5,1
+Uncertain significance,LOC106099062;LOC107133510;HBB,2
+Uncertain significance,LOC110006319;HBB;LOC106099062;LOC107133510,2
+Uncertain significance,OR51V1;HBD;HBB,1
+Uncertain significance; other,HBA1,2
+Uncertain significance; other,HBB,6
+conflicting data from submitters,HBA2;LOC106804612;LOC106804613,2
+drug response,CFTR,24
+no classification for the single variant,CFTR,12
+no classification for the single variant,HBA1,2
+no classification for the single variant,HBA2,5
+no classification for the single variant,HBB,14
+not provided,CFTR,185
+not provided,HBA1,3
+not provided,HBA1;LOC106804613,2
+not provided,HBB,6
+other,HBA1,257
+other,HBA2,46
+other,HBB,356

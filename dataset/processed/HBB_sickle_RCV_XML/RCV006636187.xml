@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="320640056">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.4(HBB):c.19G&gt;A (p.Glu7Lys) AND HBB-related hemoglobinopathies</Title>
+  <ReferenceClinVarAssertion ID="14367256" DateLastUpdated="2026-11-14" DateCreated="2026-03-28">
+    <ClinVarAccession Acc="RCV006636187" Version="1" Type="RCV" DateUpdated="2026-11-14" DateCreated="2026-03-28"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+        <Description DateLastEvaluated="2025-08-30" SubmissionCount="1">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="239670579">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15126" Acc="VCV000015126" Version="163">
+      <Measure Type="single nucleotide variant" ID="30165">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.4(HBB):c.19G&gt;A (p.Glu7Lys)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">E6K</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0010" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0038" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HbC</ElementValue>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5227002:C:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.19G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.19G&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.19G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5069G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4938C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4938C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5069G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5069G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.534C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.534C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70613G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70613G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5227003C&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5227003C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248233C&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248233C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.19G&gt;A" Type="HGVS, previous">NM_000518.4:c.19G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Glu7Lys" Type="HGVS, protein">LRG_1232p1:p.Glu7Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Glu7Lys" Type="HGVS, protein">P68871:p.Glu7Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Glu7Lys" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu7Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Glu7Lys" Accession="NP_000509" Version="1" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu7Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.4:exon 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:exon 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.19G&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">E7K</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">Glu6Lys</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00339" Source="1000 Genomes Project"/>
+          <AlleleFrequency Value="0.00123" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.00414" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00380" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00092" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00536" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+          <AlleleFrequency Value="0.00406" Source="1000 Genomes Project 30x"/>
+        </AlleleFrequencyList>
+        <GlobalMinorAlleleFrequency Value="0.00339" Source="1000 Genomes Project" MinorAllele="T"/>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5227003" stop="5227003" display_start="5227003" display_stop="5227003" variantLength="1" positionVCF="5227003" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248233" stop="5248233" display_start="5248233" display_stop="5248233" variantLength="1" positionVCF="5248233" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="2301" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="227" DB="HBVAR"/>
+        <XRef ID="P68871#VAR_002864" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0010" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0038" DB="OMIM"/>
+        <XRef Type="rs" ID="33930165" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.4(HBB):c.19G&gt;A (p.Glu7Lys)</ElementValue>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">GDX:25245</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">919496</Attribute>
+      </AttributeSet>
+      <XRef ID="CA124780" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="109420">
+      <Trait ID="81300" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">HBB-related hemoglobinopathies</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="14367174" SubmissionName="SUB16027775">
+    <ClinVarSubmissionID localKey="NM_000518.5:c.19G&gt;A|HBB-related hemoglobinopathies" submittedAssembly="GRCh38" submitter="Rady Children's Institute for Genomic Medicine, Rady Children's Hospital San Diego" submitterDate="2026-02-26"/>
+    <ClinVarAccession Acc="SCV007521211" Version="1" Type="SCV" OrgID="506081" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2026-03-28" DateCreated="2026-03-28"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2025-08-30">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">2888754</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">20301551</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">20301599</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">23297836</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">23591685</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">26372199</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">27117572</ID>
+      </Citation>
+      <Comment Type="public">This variant is also referred to as p.Glu6Lys or hemoglobin C allele (HbC) in the literature. Missense variation is an established mechanism of disease for HBB-related disorders (PMID: 20301599, 20301551). This is a known Pathogenic variant that is associated with relatively mild disease when present in homozygosity (PMID: 23591685) but can cause moderate to severe disease when in compound heterozygosity with another beta-thalassemia variant, particularly HbS (PMID: 23297836, 23591685, 20301551, 26372199, 23297836, 27117572). The c.19G&gt;A (p.Glu7Lys) variant affects a weakly conserved amino acid and in silico tools used to predict the effect of this variant on protein function yield discordant results. Functional studies demonstrated that this variant impacts the kinetic properties of the hemoglobin protein by reducing hydrophobicity (PMID: 2888754). The c.19G&gt;A (p.Glu7Lys) variant is present in the latest version of the gnomAD population database at an allele frequency of 0.07% (1186/1611030), including 7 homozygous individuals. Based on the available evidence, c.19G&gt;A (p.Glu7Lys) is classified as Pathogenic.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.19G&gt;A</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">HBB-related hemoglobinopathies</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

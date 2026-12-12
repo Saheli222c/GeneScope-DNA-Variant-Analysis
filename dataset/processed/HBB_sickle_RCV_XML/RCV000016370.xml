@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="320536278">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.4(HBB):c.34G&gt;A (p.Val12Ile) AND HEMOGLOBIN HAMILTON</Title>
+  <ReferenceClinVarAssertion ID="73873" DateLastUpdated="2026-11-14" DateCreated="2013-04-04">
+    <ClinVarAccession Acc="RCV000016370" Version="12" Type="RCV" DateUpdated="2026-11-14" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description DateLastEvaluated="2017-12-12" SubmissionCount="1">other</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="189279094">
+        <Attribute Type="Description">See Manca et al. (1987) and Wong et al. (1984). Manca et al. (1992) described an easy PCR-based method for demonstration of the mutation. They demonstrated the predicted G-to-A transition at codon 11 which abolishes a MaeIII restriction site. This mutation, which is rather common among Sardinians, involves one of the 5 CpG dinucleotides of the beta-globin gene.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">1610915</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">3623977</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">6695908</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15189" Acc="VCV000015189" Version="35">
+      <Measure Type="single nucleotide variant" ID="30228">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.4(HBB):c.34G&gt;A (p.Val12Ile)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">V11I</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0099" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0507" DB="OMIM"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226987:C:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.34G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.34G&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.34G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5084G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4923C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4923C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5084G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5084G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.519C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.519C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70628G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70628G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226988C&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226988C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248218C&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248218C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.34G&gt;A" Type="HGVS, previous">NM_000518.4:c.34G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Val12Ile" Type="HGVS, protein">LRG_1232p1:p.Val12Ile</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Val12Ile" Type="HGVS, protein">P68871:p.Val12Ile</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Val12Ile" Type="HGVS, protein, RefSeq">NP_000509.1:p.Val12Ile</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.34G&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">V12I</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">VAL11ILE</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00005" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.00006" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00007" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00005" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00006" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00008" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+        </AlleleFrequencyList>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226988" stop="5226988" display_start="5226988" display_stop="5226988" variantLength="1" positionVCF="5226988" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248218" stop="5248218" display_start="5248218" display_stop="5248218" variantLength="1" positionVCF="5248218" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="239" DB="HBVAR"/>
+        <XRef ID="843030" DB="Illumina Laboratory Services, Illumina"/>
+        <XRef ID="2832167" DB="Quest Diagnostics Nichols Institute San Juan Capistrano"/>
+        <XRef ID="P68871#VAR_002874" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0099" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0507" DB="OMIM"/>
+        <XRef Type="rs" ID="33974228" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.4(HBB):c.34G&gt;A (p.Val12Ile)</ElementValue>
+      </Name>
+      <XRef ID="CA124888" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="4409">
+      <Trait ID="11684" Type="NamedProteinVariant">
+        <Name>
+          <ElementValue Type="Preferred">HEMOGLOBIN HAMILTON</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0099" DB="OMIM"/>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="36638">
+    <ClinVarSubmissionID localKey="141900.0099_HEMOGLOBIN HAMILTON" submitter="OMIM" submitterDate="2017-12-12" title="HBB, VAL11ILE_HEMOGLOBIN HAMILTON"/>
+    <ClinVarAccession Acc="SCV000036638" Version="4" Type="SCV" OrgID="3" OrganizationCategory="resource" OrgType="primary" DateUpdated="2018-03-25" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2017-12-12">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>other</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="OMIM" ID="141900.0099" Type="Allelic variant"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">See Manca et al. (1987) and Wong et al. (1984). Manca et al. (1992) described an easy PCR-based method for demonstration of the mutation. They demonstrated the predicted G-to-A transition at codon 11 which abolishes a MaeIII restriction site. This mutation, which is rather common among Sardinians, involves one of the 5 CpG dinucleotides of the beta-globin gene.</Attribute>
+        <Citation>
+          <ID Source="PubMed">3623977</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">6695908</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">1610915</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">HBB, VAL11ILE</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">VAL11ILE</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="141900.0099" Type="Allelic variant"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">HEMOGLOBIN HAMILTON</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

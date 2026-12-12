@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="298933428">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.328G&gt;A (p.Val110Met) AND Erythrocytosis, familial, 6</Title>
+  <ReferenceClinVarAssertion ID="1502560" DateLastUpdated="2026-04-04" DateCreated="2018-05-28">
+    <ClinVarAccession Acc="RCV000641606" Version="1" Type="RCV" DateUpdated="2026-04-04" DateCreated="2018-05-28"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description DateLastEvaluated="1995-01-01" SubmissionCount="1">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="189044072">
+        <Attribute Type="Description">This hemoglobin is characterized by high oxygen affinity, and erythrocytosis is associated. See Anderson (1974), Nute et al. (1974), and Harkness et al. (1981). Williamson et al. (1995) observed a 30-year-old man of West Indian origin who showed compound heterozygosity for Hb San Diego and Hb S (141900.0243). He had suffered for about 6 months from severe colicky abdominal pain in episodes of several hours duration. He showed erythrocytosis with a hemoglobin value of 18.8 g/dl. The Hb San Diego mutation represented a GTG-to-ATG change. The Hb S mutation was inherited from the mother; Williamson et al. (1995) suggested that the Hb San Diego mutation occurred de novo on the chromosome 11 derived from the father. DNA testing was consistent with the assumed paternity. The Hb San Diego mutation occurred at a CpG dinucleotide. It was concluded that the abdominal pain was due to increased blood viscosity and the symptoms were relieved by venesection.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">2703368</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">4808644</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">7204093</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">7615400</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15342" Acc="VCV000015342" Version="16">
+      <Measure Type="single nucleotide variant" ID="30381">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.328G&gt;A (p.Val110Met)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">V109M</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0252" DB="OMIM"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5225713:C:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.328G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.328G&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.328G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.6358G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_053049" Version="1" Change="g.2035C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_053049.1:g.2035C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.3649C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.3649C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.6358G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.6358G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.71902G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.71902G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5225714C&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5225714C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5246944C&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5246944C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.328G&gt;A" Type="HGVS, previous">NM_000518.4:c.328G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Val110Met" Type="HGVS, protein">LRG_1232p1:p.Val110Met</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Val110Met" Type="HGVS, protein">P68871:p.Val110Met</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Val110Met" Type="HGVS, protein, RefSeq">NP_000509.1:p.Val110Met</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.328G&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">V110M</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">VAL109MET</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00000" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+        </AlleleFrequencyList>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225714" stop="5225714" display_start="5225714" display_stop="5225714" variantLength="1" positionVCF="5225714" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246944" stop="5246944" display_start="5246944" display_stop="5246944" variantLength="1" positionVCF="5246944" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">beta-globin gene 3' regulatory region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC110006319</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5223780" stop="5226590" display_start="5223780" display_stop="5226590" Strand="+"/>
+          <XRef ID="110006319" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="2222" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="P68871#VAR_003032" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0252" DB="OMIM"/>
+        <XRef Type="rs" ID="33969677" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.328G&gt;A (p.Val110Met)</ElementValue>
+      </Name>
+      <XRef ID="CA125147" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="43611">
+      <Trait ID="40028" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Erythrocytosis, familial, 6</ElementValue>
+          <XRef ID="MONDO:0054801" DB="MONDO"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">ERYTHROCYTOSIS, BETA-GLOBIN TYPE</ElementValue>
+          <XRef Type="MIM" ID="617980" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">POLYCYTHEMIA, BETA-GLOBIN TYPE</ElementValue>
+          <XRef Type="MIM" ID="617980" DB="OMIM"/>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Alternate">ECYT6</ElementValue>
+          <XRef Type="MIM" ID="617980" DB="OMIM"/>
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="25978"/>
+          <XRef ID="25978" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <XRef ID="MONDO:0054801" DB="MONDO"/>
+        <XRef ID="C4693822" DB="MedGen"/>
+        <XRef Type="MIM" ID="617980" DB="OMIM"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="1472982">
+    <ClinVarSubmissionID localKey="141900.0252_ERYTHROCYTOSIS 6" submitter="OMIM" submitterDate="2018-05-21" title="HBB, VAL109MET_ERYTHROCYTOSIS 6"/>
+    <ClinVarAccession Acc="SCV000763248" Version="1" Type="SCV" OrgID="3" OrganizationCategory="resource" OrgType="primary" DateUpdated="2018-05-28" DateCreated="2018-05-28"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="1995-01-01">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to included disease"/>
+    <ExternalID DB="OMIM" ID="141900.0252" Type="Allelic variant"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">This hemoglobin is characterized by high oxygen affinity, and erythrocytosis is associated. See Anderson (1974), Nute et al. (1974), and Harkness et al. (1981). Williamson et al. (1995) observed a 30-year-old man of West Indian origin who showed compound heterozygosity for Hb San Diego and Hb S (141900.0243). He had suffered for about 6 months from severe colicky abdominal pain in episodes of several hours duration. He showed erythrocytosis with a hemoglobin value of 18.8 g/dl. The Hb San Diego mutation represented a GTG-to-ATG change. The Hb S mutation was inherited from the mother; Williamson et al. (1995) suggested that the Hb San Diego mutation occurred de novo on the chromosome 11 derived from the father. DNA testing was consistent with the assumed paternity. The Hb San Diego mutation occurred at a CpG dinucleotide. It was concluded that the abdominal pain was due to increased blood viscosity and the symptoms were relieved by venesection.</Attribute>
+        <Citation>
+          <ID Source="PubMed">2703368</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">4808644</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">7204093</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">7615400</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">HBB, VAL109MET</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">VAL109MET</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="141900.0252" Type="Allelic variant"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="included">ERYTHROCYTOSIS 6</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

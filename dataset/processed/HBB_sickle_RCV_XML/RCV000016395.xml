@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="320536283">
+  <RecordStatus>current</RecordStatus>
+  <Replaces>RCV000016394</Replaces>
+  <Title>NM_000518.5(HBB):c.279C&gt;R (p.His93Gln) AND HEMOGLOBIN SAINT ETIENNE</Title>
+  <ReferenceClinVarAssertion ID="73898" DateLastUpdated="2026-11-14" DateCreated="2013-04-04">
+    <ClinVarAccession Acc="RCV000016395" Version="16" Type="RCV" DateUpdated="2026-11-14" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description DateLastEvaluated="1985-06-01" SubmissionCount="1">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="239555736">
+        <Attribute Type="Description">One patient had an apparent new mutation; the father was 41 years old and the mother 36 at the patient's birth (Aksoy et al. (1972)). See Beuzard et al. (1972) and Aksoy and Erdem (1979).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">111458</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">11946811</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">4639022</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239555736">
+        <Attribute Type="Description">De Weinstein et al. (2000) described this hemoglobin variant in a 36-year-old Argentinian female of Spanish-Portuguese origin. She presented with chronic hemolytic anemia, jaundice, splenomegaly, and gallstones from childhood. She required blood transfusion during her only pregnancy at the age of 23. She underwent splenectomy and cholecystectomy when she was 33 years old. Her 13-year-old son also presented with chronic hemolytic anemia, jaundice, and splenomegaly. It was the third observation of this hemoglobin variant. In the first 2 cases, origination was by de novo mutation. This was the first case in which the precise DNA change was identified: codon 92 was changed from CAC (his) to CAG (gln).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">3839106</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15208" Acc="VCV000015208" Version="2">
+      <Measure Type="single nucleotide variant" ID="30247">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.279C&gt;R (p.His93Gln)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">H92Q</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0118" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HEMOGLOBIN SAINT ETIENNE</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HEMOGLOBIN ISTANBUL</ElementValue>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226612:G:Y</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.279C&gt;R</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.279C&gt;R" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.279C&gt;R</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5459C&gt;R</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.144G&gt;Y" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.144G&gt;Y</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_053049" Version="1" Change="g.2934G&gt;Y" Type="HGVS, genomic, RefSeqGene">NG_053049.1:g.2934G&gt;Y</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4548G&gt;Y" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4548G&gt;Y</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5459C&gt;R" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5459C&gt;R</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226613G&gt;Y" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226613G&gt;Y</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5247843G&gt;Y" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5247843G&gt;Y</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, legacy">HBB:c.[279C&gt;A or 279C&gt;G]</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.279C&gt;R" Type="HGVS, non-validated">NM_000518.4:c.279C&gt;R</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.His93Gln" Type="HGVS, protein">LRG_1232p1:p.His93Gln</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.His93Gln" Type="HGVS, protein, RefSeq">NP_000509.1:p.His93Gln</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.His93Gln" Type="HGVS, protein, RefSeq">NP_000509.1:p.His93Gln</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.279C&gt;R" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">H93Q</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">HIS92GLN</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226613" stop="5226613" display_start="5226613" display_stop="5226613" variantLength="1" positionVCF="5226613" referenceAlleleVCF="G" alternateAlleleVCF="Y"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5247843" stop="5247843" display_start="5247843" display_stop="5247843" variantLength="1" positionVCF="5247843" referenceAlleleVCF="G" alternateAlleleVCF="Y"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="432" DB="HBVAR"/>
+        <XRef Type="Allelic variant" ID="141900.0118" DB="OMIM"/>
+        <XRef Type="rs" ID="34083951" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.279C&gt;R (p.His93Gln)</ElementValue>
+      </Name>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="19884">
+      <Trait ID="32192" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">HEMOGLOBIN SAINT ETIENNE</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0118" DB="OMIM"/>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="36663">
+    <ClinVarSubmissionID localKey="141900.0118_HEMOGLOBIN SAINT ETIENNE" submitter="OMIM" submitterDate="2017-12-12" title="HBB, HIS92GLN_HEMOGLOBIN SAINT ETIENNE"/>
+    <ClinVarAccession Acc="SCV000036663" Version="4" Type="SCV" OrgID="3" OrganizationCategory="resource" OrgType="primary" DateUpdated="2018-05-09" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <ReplacedList>
+      <Replaced Accession="SCV000036662" DateChanged="2014-08-25" Version="1"/>
+    </ReplacedList>
+    <Classification DateLastEvaluated="1985-06-01">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to included disease"/>
+    <ExternalID DB="OMIM" ID="141900.0118" Type="Allelic variant"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">One patient had an apparent new mutation; the father was 41 years old and the mother 36 at the patient's birth (Aksoy et al. (1972)). See Beuzard et al. (1972) and Aksoy and Erdem (1979).</Attribute>
+        <Citation>
+          <ID Source="PubMed">111458</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">11946811</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">4639022</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">De Weinstein et al. (2000) described this hemoglobin variant in a 36-year-old Argentinian female of Spanish-Portuguese origin. She presented with chronic hemolytic anemia, jaundice, splenomegaly, and gallstones from childhood. She required blood transfusion during her only pregnancy at the age of 23. She underwent splenectomy and cholecystectomy when she was 33 years old. Her 13-year-old son also presented with chronic hemolytic anemia, jaundice, and splenomegaly. It was the third observation of this hemoglobin variant. In the first 2 cases, origination was by de novo mutation. This was the first case in which the precise DNA change was identified: codon 92 was changed from CAC (his) to CAG (gln).</Attribute>
+        <Citation>
+          <ID Source="PubMed">3839106</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">HBB, HIS92GLN</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">HIS92GLN</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="141900.0118" Type="Allelic variant"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="included">HEMOGLOBIN SAINT ETIENNE</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

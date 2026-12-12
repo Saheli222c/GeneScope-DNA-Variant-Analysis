@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="319187035">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.27dup (p.Ser10fs) AND Hb SS disease</Title>
+  <ReferenceClinVarAssertion ID="2293219" DateLastUpdated="2026-11-07" DateCreated="2020-03-01">
+    <ClinVarAccession Acc="RCV001004357" Version="10" Type="RCV" DateUpdated="2026-11-07" DateCreated="2020-03-01"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, multiple submitters, no conflicts</ReviewStatus>
+        <Description SubmissionCount="2">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>no</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="237963625">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="237963626">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="36308" Acc="VCV000036308" Version="159">
+      <Measure Type="Duplication" ID="44972">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.27dup (p.Ser10fs)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HBB:c.27_28insG</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">cd8/9+G</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">CD 8/9 (+G)</ElementValue>
+          <XRef ID="ithaID:62" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226994:C:CC</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.26_27insG" Type="HGVS, coding" MANESelect="true">NM_000518.5:c.26_27insG</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.27dup" Type="HGVS, coding">NM_000518.4:c.27dup</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.27dupG" Type="HGVS, coding" MANESelect="true">NM_000518.5:c.27dupG</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.27dup</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.27dup" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.27dup</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5077dup</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4930dup" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4930dup</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5077dup" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5077dup</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.526dup" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.526dup</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70621dup" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70621dup</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226995dup" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226995dup</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.5248224_5248225insC" Accession="NC_000011" Version="9" Type="HGVS, genomic, top level">NC_000011.9:g.5248224_5248225insC</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226994_5226995insC" Type="HGVS, genomic, top level, other" integerValue="38">NC_000011.10:g.5226994_5226995insC</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248224_5248225insC" Type="HGVS, genomic, top level, other" integerValue="37">NC_000011.9:g.5248224_5248225insC</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="g.5248225dup" Accession="NC_000011" Version="9" Type="HGVS, genomic, top level, other">NC_000011.9:g.5248225dup</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248225dupC" Type="HGVS, genomic, top level, other" integerValue="37">NC_000011.9:g.5248225dupC</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248225dup" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248225dup</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.27dupG" Type="HGVS, previous">NM_000518.4:c.27dupG</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.Ser10ValfsX14</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.Ser9ValfsTer13</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Ser10fs" Type="HGVS, protein">LRG_1232p1:p.Ser10fs</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Ser10fs" Type="HGVS, protein, RefSeq">NP_000509.1:p.Ser10fs</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Ser10Valfs*14" Type="HGVS, protein, RefSeq">NP_000509.1:p.Ser10Valfs*14</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:exon 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">frameshift variant</Attribute>
+          <XRef ID="SO:0001589" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.27dup" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">S10fs</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00028" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.00011" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00000" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00013" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00025" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00001" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+        </AlleleFrequencyList>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226994" stop="5226995" display_start="5226994" display_stop="5226995" variantLength="1" positionVCF="5226994" referenceAlleleVCF="A" alternateAlleleVCF="AC"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248224" stop="5248225" display_start="5248224" display_stop="5248225" variantLength="1" positionVCF="5248224" referenceAlleleVCF="A" alternateAlleleVCF="AC"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="786" DB="HBVAR"/>
+        <XRef ID="803140" DB="Illumina Laboratory Services, Illumina"/>
+        <XRef ID="4448816" DB="Labcorp Genetics (formerly Invitae), Labcorp"/>
+        <XRef ID="ithaID:62" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        <XRef Type="Allelic variant" ID="141900.0325" DB="OMIM"/>
+        <XRef Type="rs" ID="35699606" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.27dup (p.Ser10fs)</ElementValue>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">GDX:691309</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">2205350</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">ALLELE_26461</Attribute>
+      </AttributeSet>
+      <XRef ID="CA125282" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="4606">
+      <Trait ID="5915" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hb SS disease</ElementValue>
+          <XRef ID="127040003" DB="SNOMED CT"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Sickle cell anemia</ElementValue>
+          <XRef ID="232" DB="Orphanet"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Sickle cell disease</ElementValue>
+          <XRef ID="MONDO:0011382" DB="MONDO"/>
+          <XRef ID="C34383" DB="NCI"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HbS disease</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Hemoglobin S Disease</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Sickling disorder due to hemoglobin S</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Hemoglobin SS</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">SCD</ElementValue>
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Sickle cell disease (SCD) is characterized by intermittent vaso-occlusive events and chronic hemolytic anemia. Vaso-occlusive events result in tissue ischemia leading to acute and chronic pain as well as organ damage that can affect any organ system, including the bones, spleen, liver, brain, lungs, kidneys, and joints. Dactylitis (pain and/or swelling of the hands or feet) is often the earliest manifestation of SCD. In children, the spleen can become engorged with blood cells in a "splenic sequestration." The spleen is particularly vulnerable to infarction and the majority of individuals with SCD who are not on hydroxyurea or transfusion therapy become functionally asplenic in early childhood, increasing their risk for certain types of bacterial infections, primarily encapsulated organisms. Acute chest syndrome (ACS) is a major cause of mortality in SCD. Chronic hemolysis can result in varying degrees of anemia, jaundice, cholelithiasis, and delayed growth and sexual maturation as well as activating pathways that contribute to the pathophysiology directly. Individuals with the highest rates of hemolysis are at higher risk for pulmonary artery hypertension, priapism, and leg ulcers and may be relatively protected from vaso-occlusive pain.</Attribute>
+          <XRef ID="NBK1377" DB="GeneReviews"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="8614"/>
+          <XRef ID="8614" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301551</ID>
+          <ID Source="BookShelf">NBK1377</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="USPSTF, 2009">
+          <ID Source="PubMed">19323364</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="ACMG, 2006">
+          <ID Source="pmc">3111605</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT Sheet, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Sickle-Cell-Anemia-HBss.pdf</URL>
+          <CitationText>American College of Medical Genetics ACT SHEET, Sickle Cell Anemia, 2023</CitationText>
+        </Citation>
+        <Citation Type="general" Abbrev="Yawn et al., 2014">
+          <ID Source="PubMed">25203083</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="AHA/ASA, 2014">
+          <ID Source="PubMed">25355838</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="EMQN, 2014">
+          <ID Source="PubMed">25052315</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2012">
+          <URL>https://www.acmg.net/PDFLibrary/Sickle-Cell-Carrier-NBS-ACT-Sheet.pdf</URL>
+          <CitationText>American College of Medical Genetics ACT SHEET, Newborn Screening ACT Sheet, [FAS] Sickle Cell Carrier (HbAS)</CitationText>
+        </Citation>
+        <Citation Type="general" Abbrev="ACOG, 2021">
+          <ID Source="PubMed">17197616</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2009">
+          <URL>https://www.acmg.net/PDFLibrary/HB-S-Screening-Algorithm.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Algorithm, Hb S Screening, 2009</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Sickle-Cell-Carrier-ACT-Sheet.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Carrier Screening ACT Sheet, Sickle Cell Carrier/Trait, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2012">
+          <URL>https://www.acmg.net/PDFLibrary/Sickle-Cell-Disease-Transition.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Transition to Adult Health Care ACT Sheet, Sickle Cell Disease, 2012</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Hemoglobin-FS-Algorithm.pdf</URL>
+          <CitationText>ACMG Algorithm, FS: Hemoglobin S Screening Result, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Hemoglobin-AS-Algorithm.pdf</URL>
+          <CitationText>ACMG Algorithm, FAS: Sickle Cell Trait Screening Result, 2023</CitationText>
+        </Citation>
+        <XRef ID="MONDO:0011382" DB="MONDO"/>
+        <XRef ID="C0002895" DB="MedGen"/>
+        <XRef ID="232" DB="Orphanet"/>
+        <XRef Type="MIM" ID="603903" DB="OMIM"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="2292349" SubmissionName="BG_GA_2018_SNVs_INDELS">
+    <ClinVarSubmissionID localKey="NC_000011.9:g.5248225dupC|OMIM:603903" submittedAssembly="GRCh37" submitter="Baylor Genetics" submitterDate="2019-09-27"/>
+    <ClinVarAccession Acc="SCV001163293" Version="1" Type="SCV" OrgID="1006" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2020-03-01" DateCreated="2020-03-01"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification>
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NC_000011.9:g.5248225dupC</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="15461921" SubmissionName="SUB16522184">
+    <ClinVarSubmissionID localKey="NM_000518.5:c.27dupG|OMIM:603903" submittedAssembly="GRCh38" submitter="Kariminejad - Najmabadi Pathology &amp; Genetics Center" submitterDate="2026-09-30"/>
+    <ClinVarAccession Acc="SCV008128814" Version="1" Type="SCV" OrgID="506221" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2026-10-31" DateCreated="2026-10-31"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification>
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>no</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <Comment Type="public">This variant was identified through clinical carrier screening in an individual without a reported clinical phenotype associated with the condition.</Comment>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.27dupG</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

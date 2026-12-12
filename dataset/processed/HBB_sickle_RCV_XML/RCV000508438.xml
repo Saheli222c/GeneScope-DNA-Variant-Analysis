@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="320554251">
+  <RecordStatus>current</RecordStatus>
+  <Replaces>RCV000507677</Replaces>
+  <Title>NM_000518.4(HBB):c.364G&gt;A (p.Glu122Lys) AND not provided</Title>
+  <ReferenceClinVarAssertion ID="1172115" DateLastUpdated="2026-11-14" DateCreated="2017-09-30">
+    <ClinVarAccession Acc="RCV000508438" Version="32" Type="RCV" DateUpdated="2026-11-14" DateCreated="2017-09-30"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, multiple submitters, no conflicts</ReviewStatus>
+        <Description DateLastEvaluated="2025-04-24" SubmissionCount="3">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="239583989">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239583989">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="239585635">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15292" Acc="VCV000015292" Version="50">
+      <Measure Type="single nucleotide variant" ID="30331">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.4(HBB):c.364G&gt;A (p.Glu122Lys)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">E121K</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0202" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0245" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0507" DB="OMIM"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5225677:C:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.364G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.364G&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.364G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.6394G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_053049" Version="1" Change="g.1999C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_053049.1:g.1999C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.3613C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.3613C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.6394G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.6394G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.71938G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.71938G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5225678C&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5225678C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5246908C&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5246908C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.364G&gt;A" Type="HGVS, previous">NM_000518.4:c.364G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Glu122Lys" Type="HGVS, protein">LRG_1232p1:p.Glu122Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Glu122Lys" Type="HGVS, protein">P68871:p.Glu122Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Glu122Lys" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu122Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Glu122Lys" Accession="NP_000509" Version="1" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu122Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.364G&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">E122K</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">Glu121Lys</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00002" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+        </AlleleFrequencyList>
+        <GlobalMinorAlleleFrequency Value="0.00060" Source="1000 Genomes Project" MinorAllele="G"/>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225678" stop="5225678" display_start="5225678" display_stop="5225678" variantLength="1" positionVCF="5225678" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246908" stop="5246908" display_start="5246908" display_stop="5246908" variantLength="1" positionVCF="5246908" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">beta-globin gene 3' regulatory region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC110006319</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5223780" stop="5226590" display_start="5223780" display_stop="5226590" Strand="+"/>
+          <XRef ID="110006319" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">14282052</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">2930724</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">5481775</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">5915974</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9834244</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">20704537</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15108284</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">11179419</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">6716421</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">1732017</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">18254282</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15710581</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9049622</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">8195007</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">20854120</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">19783722</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15710580</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15543018</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">893136</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">1112610</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">3859465</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15502081</ID>
+        </Citation>
+        <XRef ID="2217" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="510" DB="HBVAR"/>
+        <XRef ID="P68871#VAR_003049" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0202" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0245" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0507" DB="OMIM"/>
+        <XRef Type="rs" ID="33946267" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.4(HBB):c.364G&gt;A (p.Glu122Lys)</ElementValue>
+      </Name>
+      <XRef ID="CA125070" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="9460">
+      <Trait ID="17556" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">not provided</ElementValue>
+          <XRef ID="13DG0619" DB="Genomic Medicine Center of Excellence, King Faisal Specialist Hospital and Research Centre"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">none provided</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="public definition">The term 'not provided' is registered in MedGen to support identification of submissions to ClinVar for which no condition was named when assessing the variant. 'not provided' differs from 'not specified', which is used when a variant is asserted to be benign, likely benign, or of uncertain significance for conditions that have not been specified.</Attribute>
+        </AttributeSet>
+        <XRef ID="C3661900" DB="MedGen"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="1164992">
+    <ClinVarSubmissionID localKey="S7526|not provided" submittedAssembly="GRCh37" submitter="Quest Diagnostics Nichols Institute San Juan Capistrano" submitterDate="2024-12-30"/>
+    <ClinVarAccession Acc="SCV000601297" Version="3" Type="SCV" OrgID="500110" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2025-01-19" DateCreated="2017-09-30"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2024-09-17">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>pathogenic</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">32371413</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">31553106</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">31973650</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">37554704</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">36695330</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">35064169</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">33091040</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">3859465</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">7908281</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">22975760</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">20954261</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">10203101</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">24880717</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">5481775</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">10583251</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">20788973</ID>
+      </Citation>
+      <Comment>The HBB c.364G&gt;A (p.Glu122Lys) variant (also known as Hb O-Arab or p.Glu121Lys) has been described in individuals with normal clinical presentation when in heterozygosity and mild anemia when in homozygosity, and with structural hemoglobinopathy association (HbVar (http://globin.bx.psu.edu/) and ITHANET (http://www.ithanet.eu/)). It has also been identified in compound heterozygosity with the Hb S variant to cause severe sickling hemoglobinopathy with laboratory and clinical manifestations similar to those homozygous sickle cell anemia and higher severity relative to Hb SC disease, and described to cause increased red cell mean corpuscular hemoglobin concentration (MCHC) similar to that of Hb C (PMIDs: 20788973 (1960), 5481775 (1970), 10203101 (1999), 10583251 (1999), 22975760 (2013), 24880717 (2014), 32371413 (2020), 35064169 (2022), and 37554704 (2023)). Furthermore, when the variant is on the same chain as the Hb variant, these two changes are collectively known as HbS-Oman which can present from no to a dominant expression of a sickle cell anemia clinical syndrome (PMIDs: 9834244 (1998) and 10583251 (1999)). This variant has also been reported along with Hb D-Los Angeles or Hb C in individuals with hemoglobinopathies including a mild microcytic anemia (PMIDs: 31973650 (2020) and 33091040 (2020)). In vitro studies have shown that this variant results in the impaired hemoglobin function in Hb S compound heterozygous individuals (PMIDs: 5481775 (1970), 3859465 (1985), and 10583251 (1999)). The frequency of this variant in the general population, 0.000014 (4/282706 chromosomes (Genome Aggregation Database, http://gnomad.broadinstitute.org)), is consistent with pathogenicity.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Quest Diagnostics Nichols Institute San Juan Capistrano" ID="S7526"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Quest Diagnostics criteria</Attribute>
+      <Citation>
+        <ID Source="PubMed">26467025</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.364G&gt;A</Attribute>
+        </AttributeSet>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">not provided</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="1167625">
+    <ClinVarSubmissionID localKey="2217|MedGen:C3661900" submittedAssembly="GRCh37" submitter="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories" submitterDate="2026-01-09"/>
+    <ClinVarAccession Acc="SCV000603929" Version="12" Type="SCV" OrgID="25969" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2026-01-24" DateCreated="2017-09-30"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2025-04-24">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment Type="public">The Hb O-Arab variant (HBB: c.364G&gt;A; p.Glu122Lys, also known as Glu121Lys when numbered from the mature protein, rs33946267, HbVar ID: 510) is not associated with clinical manifestations in heterozygous carriers but can cause sickling disease when found in trans to Hb S or Hb C (Milner 1970, Ramot 1960, Rossi 2011, Zimmerman 1999, HbVar database and references therein). This variant has also been reported in cis to Hb S in a doubly substituted variant known as Hb S-Oman (HbVar ID: 687, Langdown 1989, HbVar database and references therein) which causes red cell sickling and has been reported in heterozygous individuals either with sickle cell disease or that were asymptomatic, though individuals with less severe clinical symptoms often had alpha thalassemia trait (Al Balushi 2017, Nagel 1998). Functional characterization of the Hb O-Arab variant globin in the presence of Hb S indicates that the Hb S/Hb O-Arab hemoglobin precipitates at a lower concentration that Hb S/Hb S or HbS/Hb A, suggestive of a strong sickling effect (Milner 1970). Hb O-Arab is listed as pathogenic by multiple laboratories in ClinVar (Variation ID: 15292), and it is found in the general population with an overall allele frequency of 0.001% (4/282706 alleles) in the Genome Aggregation Database. Based on available information, the variant is considered to be pathogenic. References: Link to HbVar database: https://globin.bx.psu.edu/hbvar/menu.html Al Balushi HWM et al. The super sickling haemoglobin HbS-Oman: a study of red cell sickling, K+ permeability and associations with disease severity in patients heterozygous for HbA and HbS-Oman (HbA/S-Oman genotype). Br J Haematol. 2017 Oct;179(2):256-265. PMID: 28699687. Langdown JV et al. A new doubly substituted sickling haemoglobin: HbS-Oman. Br J Haematol. 1989 Mar;71(3):443-4. PMID: 2930724. Milner P et al. Hemoglobin O arab in four negro families and its interaction with hemoglobin S and hemoglobin C. N Engl J Med. 1970; 283(26):1417-25. PMID: 5481775 Nagel RL et al. HbS-oman heterozygote: a new dominant sickle syndrome. Blood. 1998 Dec 1;92(11):4375-82. PMID: 9834244. Ramot B et al. Haemoglobin O in An Arab Family. Br Med J. 1960; 2(5208):1262-4. PMID: 20788973. Rossi P et al. Bone marrow necrosis and sickle cell crisis associated with double heterozygosity for HbS and HbOARAB. Am J Hematol. 2011; 86(3):309-10. PMID: 20954261. Zimmerman S et al. Hemoglobin S/O(Arab): thirteen new cases and review of the literature. Am J Hematol. 1999; 60(4):279-84. PMID: 10203101.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="ARUP Laboratories, Molecular Genetics and Genomics" ID="2217"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ARUP Molecular Germline Variant Investigation Process 2024</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/api/2.0/files/xwiqgyug/arup_molecular_germline_variant_investigation_process_arup-info-0022_2024.pdf/?format=attachment</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NC_000011.9:g.5246908C&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="C3661900" Type="CUI"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="2394315">
+    <ClinVarSubmissionID localKey="4889974|MedGen:CN517202" submittedAssembly="GRCh37" submitter="Labcorp Genetics (formerly Invitae), Labcorp" submitterDate="2026-02-05"/>
+    <ClinVarAccession Acc="SCV001228754" Version="7" Type="SCV" OrgID="500031" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2026-02-15" DateCreated="2020-04-15"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2024-02-04">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">3859465</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">5481775</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">24245819</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">24616059</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">25666204</ID>
+      </Citation>
+      <Comment Type="public">This sequence change replaces glutamic acid, which is acidic and polar, with lysine, which is basic and polar, at codon 122 of the HBB protein (p.Glu122Lys). The frequency data for this variant in the population databases is considered unreliable, as metrics indicate poor data quality at this position in the gnomAD database. This missense change has been observed in individual(s) with sickle cell anemia (PMID: 3859465, 5481775). In at least one individual the data is consistent with being in trans (on the opposite chromosome) from a pathogenic variant. It has also been observed to segregate with disease in related individuals. This variant is also known as HbO-Arab or p.Glu121Lys. ClinVar contains an entry for this variant (Variation ID: 15292). Advanced modeling of protein sequence and biophysical properties (such as structural, functional, and spatial information, amino acid conservation, physicochemical variation, residue mobility, and thermodynamic stability) has been performed at Invitae for this missense variant, however the output from this modeling did not meet the statistical confidence thresholds required to predict the impact of this variant on HBB protein function. This variant disrupts the p.Glu122 amino acid residue in HBB. Other variant(s) that disrupt this residue have been determined to be pathogenic (PMID: 24245819, 24616059, 25666204). This suggests that this residue is clinically significant, and that variants that disrupt this residue are likely to be disease-causing. For these reasons, this variant has been classified as Pathogenic.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Labcorp Genetics (formerly Invitae)" ID="4889974"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Invitae Variant Classification Sherloc (09022015)</Attribute>
+      <Citation>
+        <ID Source="PubMed">28492532</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NC_000011.9:g.5246908C&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="CN517202" Type="CUI"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

@@ -1,0 +1,2 @@
+Name,GeneSymbol,ClinicalSignificance,Assembly,ChromosomeAccession,Chromosome,ReviewStatus,VariationID,PositionVCF,ReferenceAlleleVCF,AlternateAlleleVCF
+NM_000518.5(HBB):c.20A>T (p.Glu7Val),HBB;LOC106099062;LOC107133510,Pathogenic,GRCh38,NC_000011.10,11,"criteria provided, multiple submitters, no conflicts",15333,5227002,T,A

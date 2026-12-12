@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="320536270">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.79G&gt;A (p.Glu27Lys) AND Hemoglobin E</Title>
+  <ReferenceClinVarAssertion ID="73832" DateLastUpdated="2026-11-14" DateCreated="2013-04-04">
+    <ClinVarAccession Acc="RCV000016329" Version="16" Type="RCV" DateUpdated="2026-11-14" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description DateLastEvaluated="2009-11-03" SubmissionCount="1">other</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="239556144">
+        <Attribute Type="Description">This mutation is a cause of beta-plus-thalassemia (613985). See Hunt and Ingram (1961), Shibata et al. (1962), Blackwell et al. (1970), Fairbanks et al. (1980), Benz et al. (1981), and Kazazian et al. (1984).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">13716853</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15470211</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">5658717</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">7395858</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">14091853</ID>
+        </Citation>
+        <Citation Type="general">
+          <CitationText>Kazazian, H. H., Jr. Personal Communication. 1992. Baltimore, Md.</CitationText>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556144">
+        <Attribute Type="Description">Orkin et al. (1982) reported the complete nucleotide sequence of a beta-E-globin gene. They found a GAG-to-AAG change in codon 26 as the only abnormality. Expression of the beta-E gene was tested by introducing it into HeLa cells. Two abnormalities of RNA processing were shown: slow excision of intervening sequence-1 and alternative splicing into exon 1 at a cryptic donor sequence within which the codon 26 nucleotide substitution resides.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">6280057</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556144">
+        <Attribute Type="Description">Antonarakis et al. (1982) used the Kazazian haplotype approach of analyzing DNA polymorphisms in the beta-globin cluster to present evidence that the beta-E mutation occurred at least twice in Southeast Asia. Thein et al. (1987) demonstrated that the GAG-to-AAG change could be recognized by the restriction enzyme MnlI which cleaves DNA at the sequence 3-prime-GGAG-5-prime.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">3031297</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">6275383</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556144">
+        <Attribute Type="Description">Rey et al. (1991) described SE disease in 3 black American children of Haitian origin. They pointed out that the disorder is probably more benign than SC disease, SO(Arab) disease, and SC(Harlem) disease, all of which have increased risk of the complications of sickling including pneumococcal sepsis.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">1960615</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556144">
+        <Attribute Type="Description">Rees et al. (1996) reported a girl homozygous for Hb E with severe anemia and anisopoikilocytosis, who was also homozygous for pyrimidine 5-prime nucleotidase deficiency (P5N; 266120). In erythrocytes deficient for P5N, the stability of the Hb E was decreased.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">8839873</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556144">
+        <Attribute Type="Description">Hemoglobin E is very common in parts of Southeast Asia. Chotivanich et al. (2002) examined the possible protective role of Hb E and other prevalent inherited hemoglobin abnormalities against malaria (611162) in Thailand. They assessed the effect of Hb E by means of a mixed erythrocyte invasion assay. In vitro, starting at 1% parasitemia, Plasmodium falciparum preferentially invaded normal (HbAA) compared to abnormal hemoglobin red blood cells, including those heterozygous and homozygous for Hb E. The heterozygote HbAE cells differed markedly from all the other cells tested, with invasion restricted to approximately 25% of the red blood cells. Despite their microcytosis, AE heterozygous cells were functionally relatively normal in contrast to the red blood cells from the other hemoglobinopathies studied. Chotivanich et al. (2002) interpreted these findings as suggesting that HbAE erythrocytes have an unidentified membrane abnormality that renders most of the red blood cell population relatively resistant to invasion by P. falciparum. This would not protect from uncomplicated malaria infections but would prevent the development of heavy parasite burdens and was considered consistent with the 'Haldane hypothesis' of heterozygote protection against severe malaria for Hb E.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">12149194</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556144">
+        <Attribute Type="Description">The Hb E variant is concentrated in parts of Southeast Asia where malaria is endemic, and Hb E carrier status confers some protection against Plasmodium falciparum malaria. To examine the effect of natural selection on the pattern of linkage disequilibrium (LD) and to infer the evolutionary history of the Hb E variant, Ohashi et al. (2004) analyzed biallelic markers surrounding the Hb E variant in a Thai population. Pairwise LD analysis of Hb E and 43 surrounding biallelic markers revealed LD of Hb E extending beyond 100 kb, whereas no LD was observed between non-Hb E variants and the same markers. The inferred haplotype network suggested a single origin of the Hb E variant in the Thai population. Forward-in-time computer simulations under a variety of selection models indicated that the Hb E variant arose 1,240 to 4,440 years ago. Thus, the Hb E mutation occurred recently and allele frequency increased rapidly. The study demonstrated that a high resolution LD map across the human genome can detect recent variants that have been subjected to positive selection.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">15114532</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556144">
+        <Attribute Type="Description">The highest frequencies of the Hb E gene in large population samples, approximately 0.3, had been observed in the southern part of northeastern Thailand. Even higher frequencies were observed by Flatz et al. (2004) in Austroasiatic populations in southern Laos. One frequency was as high as 0.433 in a population of Sekong Province.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">15481886</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556144">
+        <Attribute Type="Description">As in other areas of Southeast Asia, hemoglobin E is a very common hemoglobin variant in India, where the highest prevalence of hemoglobin E has been observed in the northeastern regions. In West Bengal, carrier frequency varies from 5 to 35% in different subpopulations, whereas in Assam and Meghalaya, the heterozygous frequency ranges from 27 to 51%. Individuals heterozygous for hemoglobin E have normal or near-normal mean corpuscular volume (MCV) with 27 to 31% of the abnormal Hb in peripheral blood. Homozygosity for hemoglobin E is commonly benign, characterized by mild hypochromic microcytic anemia with the presence of target cells. Edison et al. (2005) observed hyperbilirubinemia among patients with homozygosity for the hemoglobin E gene in the Indian population, with jaundice being the major complaint at presentation. A study of UGT1A1 gene polymorphism showed that the variant TA(7) in the promoter region of the UGT1A1 gene (191740.0011) was associated with hyperbilirubinemia in homozygous HbE patients.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">16114182</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556144">
+        <Attribute Type="Description">The role of the TA(7) polymorphism of UGT1A1 in the determination of jaundice and gallstones in hemoglobin E beta-thalassemia had been pointed out by Premawardhena et al. (2001) in studies from Sri Lanka. The same group (Premawardhena et al., 2003) studied the global distribution of length polymorphisms of the promoters of the UGT1A1 gene. They found that homozygosity for the TA(7) allele occurred in 10 to 25% of the populations of Africa and the Indian subcontinent, with a variable frequency in Europe. It occurred at a much lower frequency in Southeast Asia, Melanesia, and the Pacific Islands, ranging from 0 to 5%. African populations showed a much greater diversity of length alleles than other populations. These findings defined those populations with a high frequency of hemoglobin E beta-thalassemia and related disorders that are at increased risk for hyperbilirubinemia and gallbladder disease. Beutler et al. (1998) had suggested that the wide diversity in the frequency of the UGT1A1 promoter alleles might reflect a balanced polymorphism mediated through the protective effect of bilirubin against oxidative damage.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">11425418</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">12850492</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9653159</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556144">
+        <Attribute Type="Description">O'Donnell et al. (2009) studied Sri Lankan patients with HbE beta-thalassemia for exposure to malaria caused by P. falciparum or P. vivax. They found that there were high frequencies of antibodies to both malaria parasites, as well as DNA-based evidence of current infection with P. vivax. Comparisons with age-matched controls showed that there was a higher frequency of antibodies in thalassemic patients, particularly against P. vivax and in young children, that was unlikely to be related to transfusion. A higher frequency was also found in patients who had undergone splenectomy. O'Donnell et al. (2009) proposed that patients with HbE beta-thalassemia may be more prone to malaria, particularly P. vivax malaria.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">19841268</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556144">
+        <Attribute Type="Description">The estimated number of worldwide annual births of patients with HbE beta-thalassemia is 19,128 (Modell and Darlison, 2008 and Weatherall, 2010).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">4351905</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">18568278</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15161" Acc="VCV000015161" Version="157">
+      <Measure Type="single nucleotide variant" ID="30200">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.79G&gt;A (p.Glu27Lys)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">E26K</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0071" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0276" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">CD 26 GAG&gt;AAG [Glu&gt;Lys]</ElementValue>
+          <XRef ID="ithaID:88" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Hb E</ElementValue>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226942:C:T</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.79G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.79G&gt;A" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.79G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5129G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.474C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.474C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4878C&gt;T" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4878C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5129G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5129G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70673G&gt;A" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70673G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226943C&gt;T" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226943C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248173C&gt;T" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248173C&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.79G&gt;A" Type="HGVS, previous">NM_000518.4:c.79G&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Glu27Lys" Type="HGVS, protein">LRG_1232p1:p.Glu27Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Glu27Lys" Type="HGVS, protein">P68871:p.Glu27Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Glu27Lys" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu27Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Glu27Lys" Accession="NP_000509" Version="1" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu27Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:exon 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.79G&gt;A" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">E27K</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">Glu26Lys</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="SubmitterVariantId">C_956</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00280" Source="1000 Genomes Project"/>
+          <AlleleFrequency Value="0.00029" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.00041" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00006" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00016" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00025" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00007" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+          <AlleleFrequency Value="0.00281" Source="1000 Genomes Project 30x"/>
+        </AlleleFrequencyList>
+        <GlobalMinorAlleleFrequency Value="0.00280" Source="1000 Genomes Project" MinorAllele="T"/>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226943" stop="5226943" display_start="5226943" display_stop="5226943" variantLength="1" positionVCF="5226943" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248173" stop="5248173" display_start="5248173" display_stop="5248173" variantLength="1" positionVCF="5248173" referenceAlleleVCF="C" alternateAlleleVCF="T"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="2283" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="1359481" DB="Illumina Laboratory Services, Illumina"/>
+        <XRef ID="ithaID:88" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        <XRef ID="P68871#VAR_002907" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0071" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0276" DB="OMIM"/>
+        <XRef Type="rs" ID="33950507" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.79G&gt;A (p.Glu27Lys)</ElementValue>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">GDX:496628</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">ALLELE_531</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">2086808</Attribute>
+      </AttributeSet>
+      <XRef ID="CA124838" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="4370">
+      <Trait ID="11645" Type="NamedProteinVariant">
+        <Name>
+          <ElementValue Type="Preferred">Hemoglobin E</ElementValue>
+          <XRef ID="83815000" DB="SNOMED CT"/>
+        </Name>
+        <XRef ID="C3889325" DB="MedGen"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="36597">
+    <ClinVarSubmissionID localKey="141900.0071_HEMOGLOBIN E" submitter="OMIM" submitterDate="2023-09-15" title="HBB, GLU26LYS_HEMOGLOBIN E"/>
+    <ClinVarAccession Acc="SCV000036597" Version="9" Type="SCV" OrgID="3" OrganizationCategory="resource" OrgType="primary" DateUpdated="2024-06-09" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2009-11-03">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>other</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="OMIM" ID="141900.0071" Type="Allelic variant"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">This mutation is a cause of beta-plus-thalassemia (613985). See Hunt and Ingram (1961), Shibata et al. (1962), Blackwell et al. (1970), Fairbanks et al. (1980), Benz et al. (1981), and Kazazian et al. (1984).</Attribute>
+        <Citation>
+          <ID Source="PubMed">13716853</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">14091853</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">5658717</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">7395858</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">15470211</ID>
+        </Citation>
+        <Citation>
+          <CitationText>Kazazian, H. H., Jr. Personal Communication. 1992. Baltimore, Md.</CitationText>
+        </Citation>
+        <XRef DB="OMIM" ID="613985" Type="MIM"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Orkin et al. (1982) reported the complete nucleotide sequence of a beta-E-globin gene. They found a GAG-to-AAG change in codon 26 as the only abnormality. Expression of the beta-E gene was tested by introducing it into HeLa cells. Two abnormalities of RNA processing were shown: slow excision of intervening sequence-1 and alternative splicing into exon 1 at a cryptic donor sequence within which the codon 26 nucleotide substitution resides.</Attribute>
+        <Citation>
+          <ID Source="PubMed">6280057</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Antonarakis et al. (1982) used the Kazazian haplotype approach of analyzing DNA polymorphisms in the beta-globin cluster to present evidence that the beta-E mutation occurred at least twice in Southeast Asia. Thein et al. (1987) demonstrated that the GAG-to-AAG change could be recognized by the restriction enzyme MnlI which cleaves DNA at the sequence 3-prime-GGAG-5-prime.</Attribute>
+        <Citation>
+          <ID Source="PubMed">6275383</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">3031297</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Rey et al. (1991) described SE disease in 3 black American children of Haitian origin. They pointed out that the disorder is probably more benign than SC disease, SO(Arab) disease, and SC(Harlem) disease, all of which have increased risk of the complications of sickling including pneumococcal sepsis.</Attribute>
+        <Citation>
+          <ID Source="PubMed">1960615</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Rees et al. (1996) reported a girl homozygous for Hb E with severe anemia and anisopoikilocytosis, who was also homozygous for pyrimidine 5-prime nucleotidase deficiency (P5N; 266120). In erythrocytes deficient for P5N, the stability of the Hb E was decreased.</Attribute>
+        <Citation>
+          <ID Source="PubMed">8839873</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Hemoglobin E is very common in parts of Southeast Asia. Chotivanich et al. (2002) examined the possible protective role of Hb E and other prevalent inherited hemoglobin abnormalities against malaria (611162) in Thailand. They assessed the effect of Hb E by means of a mixed erythrocyte invasion assay. In vitro, starting at 1% parasitemia, Plasmodium falciparum preferentially invaded normal (HbAA) compared to abnormal hemoglobin red blood cells, including those heterozygous and homozygous for Hb E. The heterozygote HbAE cells differed markedly from all the other cells tested, with invasion restricted to approximately 25% of the red blood cells. Despite their microcytosis, AE heterozygous cells were functionally relatively normal in contrast to the red blood cells from the other hemoglobinopathies studied. Chotivanich et al. (2002) interpreted these findings as suggesting that HbAE erythrocytes have an unidentified membrane abnormality that renders most of the red blood cell population relatively resistant to invasion by P. falciparum. This would not protect from uncomplicated malaria infections but would prevent the development of heavy parasite burdens and was considered consistent with the 'Haldane hypothesis' of heterozygote protection against severe malaria for Hb E.</Attribute>
+        <Citation>
+          <ID Source="PubMed">12149194</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="611162" Type="MIM"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">The Hb E variant is concentrated in parts of Southeast Asia where malaria is endemic, and Hb E carrier status confers some protection against Plasmodium falciparum malaria. To examine the effect of natural selection on the pattern of linkage disequilibrium (LD) and to infer the evolutionary history of the Hb E variant, Ohashi et al. (2004) analyzed biallelic markers surrounding the Hb E variant in a Thai population. Pairwise LD analysis of Hb E and 43 surrounding biallelic markers revealed LD of Hb E extending beyond 100 kb, whereas no LD was observed between non-Hb E variants and the same markers. The inferred haplotype network suggested a single origin of the Hb E variant in the Thai population. Forward-in-time computer simulations under a variety of selection models indicated that the Hb E variant arose 1,240 to 4,440 years ago. Thus, the Hb E mutation occurred recently and allele frequency increased rapidly. The study demonstrated that a high resolution LD map across the human genome can detect recent variants that have been subjected to positive selection.</Attribute>
+        <Citation>
+          <ID Source="PubMed">15114532</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">The highest frequencies of the Hb E gene in large population samples, approximately 0.3, had been observed in the southern part of northeastern Thailand. Even higher frequencies were observed by Flatz et al. (2004) in Austroasiatic populations in southern Laos. One frequency was as high as 0.433 in a population of Sekong Province.</Attribute>
+        <Citation>
+          <ID Source="PubMed">15481886</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">As in other areas of Southeast Asia, hemoglobin E is a very common hemoglobin variant in India, where the highest prevalence of hemoglobin E has been observed in the northeastern regions. In West Bengal, carrier frequency varies from 5 to 35% in different subpopulations, whereas in Assam and Meghalaya, the heterozygous frequency ranges from 27 to 51%. Individuals heterozygous for hemoglobin E have normal or near-normal mean corpuscular volume (MCV) with 27 to 31% of the abnormal Hb in peripheral blood. Homozygosity for hemoglobin E is commonly benign, characterized by mild hypochromic microcytic anemia with the presence of target cells. Edison et al. (2005) observed hyperbilirubinemia among patients with homozygosity for the hemoglobin E gene in the Indian population, with jaundice being the major complaint at presentation. A study of UGT1A1 gene polymorphism showed that the variant TA(7) in the promoter region of the UGT1A1 gene (191740.0011) was associated with hyperbilirubinemia in homozygous HbE patients.</Attribute>
+        <Citation>
+          <ID Source="PubMed">16114182</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">The role of the TA(7) polymorphism of UGT1A1 in the determination of jaundice and gallstones in hemoglobin E beta-thalassemia had been pointed out by Premawardhena et al. (2001) in studies from Sri Lanka. The same group (Premawardhena et al., 2003) studied the global distribution of length polymorphisms of the promoters of the UGT1A1 gene. They found that homozygosity for the TA(7) allele occurred in 10 to 25% of the populations of Africa and the Indian subcontinent, with a variable frequency in Europe. It occurred at a much lower frequency in Southeast Asia, Melanesia, and the Pacific Islands, ranging from 0 to 5%. African populations showed a much greater diversity of length alleles than other populations. These findings defined those populations with a high frequency of hemoglobin E beta-thalassemia and related disorders that are at increased risk for hyperbilirubinemia and gallbladder disease. Beutler et al. (1998) had suggested that the wide diversity in the frequency of the UGT1A1 promoter alleles might reflect a balanced polymorphism mediated through the protective effect of bilirubin against oxidative damage.</Attribute>
+        <Citation>
+          <ID Source="PubMed">11425418</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">12850492</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">9653159</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">O'Donnell et al. (2009) studied Sri Lankan patients with HbE beta-thalassemia for exposure to malaria caused by P. falciparum or P. vivax. They found that there were high frequencies of antibodies to both malaria parasites, as well as DNA-based evidence of current infection with P. vivax. Comparisons with age-matched controls showed that there was a higher frequency of antibodies in thalassemic patients, particularly against P. vivax and in young children, that was unlikely to be related to transfusion. A higher frequency was also found in patients who had undergone splenectomy. O'Donnell et al. (2009) proposed that patients with HbE beta-thalassemia may be more prone to malaria, particularly P. vivax malaria.</Attribute>
+        <Citation>
+          <ID Source="PubMed">19841268</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">The estimated number of worldwide annual births of patients with HbE beta-thalassemia is 19,128 (Modell and Darlison, 2008 and Weatherall, 2010).</Attribute>
+        <Citation>
+          <ID Source="PubMed">18568278</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">4351905</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">HBB, GLU26LYS</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">GLU26LYS</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="141900.0071" Type="Allelic variant"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">HEMOGLOBIN E</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

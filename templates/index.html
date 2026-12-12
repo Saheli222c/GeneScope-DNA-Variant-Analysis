@@ -1,0 +1,367 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeneScope | DNA Variant Analysis</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="app-layout">
+
+    <aside class="sidebar">
+        <div class="logo">Gene<span>Scope</span></div>
+        <p class="menu-label">MAIN MENU</p>
+
+        <nav class="sidebar-nav">
+            <a href="#dashboard">▦ Dashboard</a>
+            <a href="#search">⌕ Variant Search</a>
+            <a href="#database">▤ Variant Database</a>
+            <a href="{{ url_for('upload_sequence') }}">🧬 Patient DNA Upload</a>
+            <a href="#about">ⓘ About Project</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="dna-icon">🧬</div>
+            <h3>HBB Analysis</h3>
+            <p>Research Prototype</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <section id="dashboard" class="hero">
+            <div>
+                <p class="eyebrow">BIOINFORMATICS RESEARCH PROJECT</p>
+                <h1>Explore Genetic Variants</h1>
+                <p>
+                    Analyze HBB genetic variants, compare DNA sequences,
+                    and review ClinVar clinical significance evidence.
+                </p>
+                <a href="#search" class="hero-button">Start Analysis →</a>
+                <a href="{{ url_for('upload_sequence') }}" class="hero-button">
+                    Upload Patient DNA →
+                </a>
+            </div>
+            <div class="hero-dna">🧬</div>
+        </section>
+
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon blue">▤</div>
+                <p>Total Variants</p>
+                <h2>{{ stats.total }}</h2>
+                <small>Selected HBB records</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon purple">⌁</div>
+                <p>SNVs</p>
+                <h2>{{ stats.snv }}</h2>
+                <small>Single nucleotide variants</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">↘</div>
+                <p>Deletions / Complex</p>
+                <h2>{{ stats.deletion }}</h2>
+                <small>Deletion or complex variants</small>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">↗</div>
+                <p>Insertions / Complex</p>
+                <h2>{{ stats.insertion }}</h2>
+                <small>Insertion or complex variants</small>
+            </div>
+        </section>
+
+        <section class="panel">
+            <div class="section-heading">
+                <h2>Clinical Evidence Overview</h2>
+                <p>ClinVar evidence categories in the selected dataset</p>
+            </div>
+
+            <div class="evidence-grid">
+                <div class="evidence-card pathogenic">
+                    <p>Pathogenic</p>
+                    <h2>{{ stats.pathogenic }}</h2>
+                </div>
+
+                <div class="evidence-card uncertain">
+                    <p>Uncertain Significance</p>
+                    <h2>{{ stats.uncertain }}</h2>
+                </div>
+
+                <div class="evidence-card benign">
+                    <p>Benign</p>
+                    <h2>{{ stats.benign }}</h2>
+                </div>
+            </div>
+        </section>
+
+        <section id="search" class="panel search-panel">
+            <div class="section-heading">
+                <h2>Search DNA Variant</h2>
+                <p>Enter a ClinVar VariationID to inspect its record.</p>
+            </div>
+
+            <form method="POST" action="#search" class="search-form">
+                <input
+                    type="text"
+                    name="variation_id"
+                    placeholder="Example: 15333"
+                    value="{{ search_id }}"
+                    inputmode="numeric"
+                    aria-label="ClinVar VariationID"
+                    required
+                >
+                <button type="submit">Analyze Variant →</button>
+            </form>
+
+            {% if message %}
+                <div class="message-error">{{ message }}</div>
+            {% endif %}
+        </section>
+
+        {% if result %}
+        <section id="result" class="panel result-panel">
+
+            <div class="result-heading">
+                <div>
+                    <h2>Variant Analysis Result</h2>
+                    <p>Database record for VariationID {{ result.VariationID }}</p>
+                </div>
+                <span class="evidence-badge">
+                    {{ result.EvidenceCategory }}
+                </span>
+            </div>
+
+            <div class="details-grid">
+                <div class="detail-card">
+                    <p>Variation ID</p>
+                    <strong>{{ result.VariationID }}</strong>
+                </div>
+
+                <div class="detail-card">
+                    <p>Variant Type</p>
+                    <strong>{{ result.VariantType }}</strong>
+                </div>
+
+                <div class="detail-card">
+                    <p>Reference Allele</p>
+                    <strong>{{ result.ReferenceAllele }}</strong>
+                </div>
+
+                <div class="detail-card">
+                    <p>Alternate Allele</p>
+                    <strong>{{ result.AlternateAllele }}</strong>
+                </div>
+
+                <div class="detail-card">
+                    <p>Sequence Validation</p>
+                    <strong>{{ result.SequenceValidation }}</strong>
+                </div>
+
+                <div class="detail-card">
+                    <p>Evidence Category</p>
+                    <strong>{{ result.EvidenceCategory }}</strong>
+                </div>
+            </div>
+
+            <div class="information-block">
+                <p>Variant Description</p>
+                <strong>{{ result.VariantName }}</strong>
+            </div>
+
+            <div class="information-block">
+                <p>Condition Association</p>
+                <strong>{{ result.Conditions }}</strong>
+            </div>
+
+            <div class="information-block">
+                <p>Review Evidence</p>
+                <strong>{{ result.ReviewEvidence }}</strong>
+            </div>
+
+            <div class="sequence-comparison">
+                <div class="section-heading">
+                    <h2>DNA Sequence Comparison</h2>
+                    <p>Highlighted regions show differences between the sequences.</p>
+                </div>
+
+                <h3>Reference DNA Sequence</h3>
+                <div class="sequence-box reference-sequence">
+                    <span>{{ result.sequence_diff.ref_before }}</span><span class="changed-base reference-highlight">{{ result.sequence_diff.ref_changed if result.sequence_diff.ref_changed else '∅' }}</span><span>{{ result.sequence_diff.ref_after }}</span>
+                </div>
+
+                <h3>Alternate DNA Sequence</h3>
+                <div class="sequence-box alternate-sequence">
+                    <span>{{ result.sequence_diff.alt_before }}</span><span class="changed-base alternate-highlight">{{ result.sequence_diff.alt_changed if result.sequence_diff.alt_changed else '∅' }}</span><span>{{ result.sequence_diff.alt_after }}</span>
+                </div>
+
+                <div class="sequence-legend">
+                    <span class="legend-reference">
+                        <span class="legend-dot red-dot"></span>
+                        Reference changed region
+                    </span>
+                    <span class="legend-alternate">
+                        <span class="legend-dot green-dot"></span>
+                        Alternate changed region
+                    </span>
+                </div>
+
+                <div class="difference-info">
+                    First difference starts at position
+                    <strong>{{ result.sequence_diff.change_position }}</strong>
+                    in the displayed sequence window.
+                </div>
+            </div>
+
+            <div class="gc-section">
+                <h3>DNA GC Content</h3>
+
+                <div class="gc-grid">
+                    <div class="gc-card">
+                        <p>Reference GC Content</p>
+                        <strong>
+                            {{ "%.2f"|format(
+                                (result.ReferenceSequence.count('G') +
+                                result.ReferenceSequence.count('C')) /
+                                (result.ReferenceSequence|length) * 100
+                            ) }}%
+                        </strong>
+                    </div>
+
+                    <div class="gc-card">
+                        <p>Alternate GC Content</p>
+                        <strong>
+                            {{ "%.2f"|format(
+                                (result.AlternateSequence.count('G') +
+                                result.AlternateSequence.count('C')) /
+                                (result.AlternateSequence|length) * 100
+                            ) }}%
+                        </strong>
+                    </div>
+                </div>
+            </div>
+
+            <div class="report-download">
+                <h3>Download Analysis Report</h3>
+                <p>Generate a PDF containing variant information and DNA sequence details.</p>
+
+                <a
+                    href="{{ url_for('download_report', variation_id=result.VariationID) }}"
+                    class="download-button"
+                >
+                    ↓ Download PDF Report
+                </a>
+            </div>
+
+            <div class="disclaimer">
+                Research prototype only. ClinVar variant evidence does not
+                establish a patient's diagnosis. Clinical interpretation
+                requires appropriate genetic and medical evaluation.
+            </div>
+        </section>
+        {% endif %}
+
+        <section id="database" class="panel database-panel">
+            <div class="section-heading">
+                <h2>Variant Database</h2>
+                <p>Preview of the selected HBB variant records.</p>
+            </div>
+
+            <input
+                type="text"
+                id="tableSearch"
+                class="table-search"
+                placeholder="Filter by ID, variant or evidence..."
+            >
+
+            <div class="table-wrapper">
+                <table id="variantTable">
+                    <thead>
+                        <tr>
+                            <th>Variation ID</th>
+                            <th>Variant</th>
+                            <th>Type</th>
+                            <th>Evidence</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        {% for variant in variants %}
+                        <tr>
+                            <td>{{ variant.VariationID }}</td>
+                            <td>{{ variant.VariantName }}</td>
+                            <td>{{ variant.VariantType }}</td>
+                            <td>{{ variant.EvidenceCategory }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="table-count">
+                Showing {{ variants|length }} selected records.
+            </p>
+        </section>
+
+        <section id="about" class="panel about-panel">
+            <div class="section-heading">
+                <h2>About GeneScope</h2>
+            </div>
+
+            <p>
+                GeneScope is a bioinformatics research prototype developed
+                to explore HBB genetic variants associated with sickle-cell
+                related conditions.
+            </p>
+
+            <p>
+                The system uses ClinVar variant evidence and GRCh38 reference
+                genome sequence information to display variant records and
+                compare reference and alternate DNA sequences.
+            </p>
+
+            <p>
+                This project is intended for academic and research demonstration.
+                It is not a clinical diagnostic system.
+            </p>
+        </section>
+
+        <footer>
+            GeneScope | DNA Variant Analysis Research Prototype
+            <br>
+            <span>Academic project – Not for clinical diagnosis</span>
+        </footer>
+
+    </main>
+</div>
+
+<script>
+    const tableSearch = document.getElementById("tableSearch");
+
+    if (tableSearch) {
+        tableSearch.addEventListener("input", function () {
+            const filter = this.value.toLowerCase();
+
+            const rows = document.querySelectorAll(
+                "#variantTable tbody tr"
+            );
+
+            rows.forEach(function (row) {
+                row.style.display =
+                    row.innerText.toLowerCase().includes(filter)
+                    ? ""
+                    : "none";
+            });
+        });
+    }
+</script>
+
+</body>
+</html>

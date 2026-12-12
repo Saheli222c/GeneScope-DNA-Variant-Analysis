@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="318128927">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.-78A&gt;C AND not provided</Title>
+  <ReferenceClinVarAssertion ID="1172369" DateLastUpdated="2026-10-31" DateCreated="2017-09-30">
+    <ClinVarAccession Acc="RCV000508592" Version="31" Type="RCV" DateUpdated="2026-10-31" DateCreated="2017-09-30"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, multiple submitters, no conflicts</ReviewStatus>
+        <Description DateLastEvaluated="2025-07-21" SubmissionCount="3">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="214359887">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="214359887">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="214359887">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15470" Acc="VCV000015470" Version="124">
+      <Measure Type="single nucleotide variant" ID="30509">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.-78A&gt;C</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">-28 (A&gt;C)</ElementValue>
+          <XRef ID="ithaID:28" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5227098:T:G</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.-78A&gt;C" Type="HGVS, coding" MANESelect="true">NM_000518.5:c.-78A&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="c.-78A&gt;C" Accession="NM_000518.4(HBB)" Type="HGVS, coding, RefSeq">NM_000518.4(HBB):c.-78A&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.4973A&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.4973A&gt;C" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.4973A&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.5034T&gt;G" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.5034T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.630T&gt;G" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.630T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70517A&gt;C" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70517A&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5227099T&gt;G" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5227099T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248329T&gt;G" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248329T&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.-78A&gt;C" Type="HGVS, previous">NM_000518.4(HBB):c.-78A&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.-78A&gt;C" Type="HGVS, previous">NM_000518.4:c.-78A&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="nucleotide change">-28A-C, PROMOTER</Attribute>
+        </AttributeSet>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5227099" stop="5227099" display_start="5227099" display_stop="5227099" variantLength="1" positionVCF="5227099" referenceAlleleVCF="T" alternateAlleleVCF="G"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248329" stop="5248329" display_start="5248329" display_stop="5248329" variantLength="1" positionVCF="5248329" referenceAlleleVCF="T" alternateAlleleVCF="G"/>
+        <MeasureRelationship Type="near gene, upstream">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="5301" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="ithaID:28" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        <XRef Type="Allelic variant" ID="141900.0380" DB="OMIM"/>
+        <XRef Type="rs" ID="33931746" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.-78A&gt;C</ElementValue>
+      </Name>
+      <XRef ID="CA125328" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="9460">
+      <Trait ID="17556" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">not provided</ElementValue>
+          <XRef ID="13DG0619" DB="Genomic Medicine Center of Excellence, King Faisal Specialist Hospital and Research Centre"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">none provided</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="public definition">The term 'not provided' is registered in MedGen to support identification of submissions to ClinVar for which no condition was named when assessing the variant. 'not provided' differs from 'not specified', which is used when a variant is asserted to be benign, likely benign, or of uncertain significance for conditions that have not been specified.</Attribute>
+        </AttributeSet>
+        <XRef ID="C3661900" DB="MedGen"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="1172283" SubmissionName="SUB2915479">
+    <ClinVarSubmissionID localKey="NM_000518.4:c.-78A&gt;C|not provided" submittedAssembly="GRCh37" submitter="Quest Diagnostics Nichols Institute San Juan Capistrano" submitterDate="2017-08-01"/>
+    <ClinVarAccession Acc="SCV000605839" Version="2" Type="SCV" OrgID="500110" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2022-01-03" DateCreated="2017-09-30"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2017-04-20">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">28385923</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">7076659</ID>
+      </Citation>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Quest Diagnostics criteria</Attribute>
+      <Citation>
+        <ID Source="PubMed">26467025</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.-78A&gt;C</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">not provided</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="1838274">
+    <ClinVarSubmissionID localKey="4691386|MedGen:CN517202" submittedAssembly="GRCh37" submitter="Labcorp Genetics (formerly Invitae), Labcorp" submitterDate="2026-02-05"/>
+    <ClinVarAccession Acc="SCV000944281" Version="8" Type="SCV" OrgID="500031" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2026-02-15" DateCreated="2019-08-14"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2024-02-16">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">2200760</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">8619407</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">16103715</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">17994378</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">19960060</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">2987224</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">24616209</ID>
+      </Citation>
+      <Comment Type="public">This variant occurs in a non-coding region of the HBB gene. It does not change the encoded amino acid sequence of the HBB protein. This variant is not present in population databases (gnomAD no frequency). This variant has been observed in individual(s) with autosomal recessive HBB-related disease (PMID: 2200760, 8619407, 16103715, 17994378, 19960060). In at least one individual the data is consistent with being in trans (on the opposite chromosome) from a pathogenic variant. This variant is also known as -28 A&gt;C. ClinVar contains an entry for this variant (Variation ID: 15470). Studies have shown that this variant alters HBB gene expression (PMID: 2987224, 24616209). For these reasons, this variant has been classified as Pathogenic.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Labcorp Genetics (formerly Invitae)" ID="4691386"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Invitae Variant Classification Sherloc (09022015)</Attribute>
+      <Citation>
+        <ID Source="PubMed">28492532</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NC_000011.9:g.5248329T&gt;G</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="CN517202" Type="CUI"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="2280877">
+    <ClinVarSubmissionID localKey="5301|MedGen:C3661900" submittedAssembly="GRCh37" submitter="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories" submitterDate="2026-01-09"/>
+    <ClinVarAccession Acc="SCV001156631" Version="7" Type="SCV" OrgID="25969" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2026-01-24" DateCreated="2020-02-10"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2025-07-21">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment Type="public">The HBB c.-78A&gt;C variant (rs33931746, HbVar ID: 768), also known as -28 (A&gt;C), is reported in the literature in individuals affected with beta (+) thalassemia (Agouti 2008, Gamarra 2009, Perea 1996, Poncz 1982, HbVar database) or in heterozygous carriers with microcytic anemia (Gamarra 2009, Perea 1996). In several individuals with beta thalassemia major, this variant was observed in trans to a beta-0 pathogenic variant (Gamarra 2009, Perea 1996). The c.-78A&gt;C variant is located in the TATA box of the HBB gene (Poncz 1982), and functional analyses in transfected HeLa cells suggest it leads to a 2- to 3-fold decrease in beta globin transcription (Surrey 1985). Another variant at this position, c.-78A&gt;G, is a common beta+ pathogenic variant that leads to a 3- to 5-fold reduction in HBB transcripts (Orkin 1983, Yamsri 2011). The c.-78A&gt;C variant is absent from the Genome Aggregation Database, indicating it is not a common polymorphism. Based on available information, this variant is considered to be pathogenic. References: Link to HbVar database: https://globin.bx.psu.edu/hbvar/menu.html Agouti I et al. Molecular basis of beta-thalassemia in Morocco: possible origins of the molecular heterogeneity. Genet Test. 2008 Dec;12(4):563-8. PMID: 18976160. Gamarra S et al. beta-Thalassaemia Major in a Spanish Patient due to a Compound Heterozygosity for CD39 C &gt; T/-28 A &gt; C. Adv Hematol. 2009;2009:476342. PMID: 19960060. Orkin SH et al. ATA box transcription mutation in beta-thalassemia. Nucleic Acids Res. 1983; 11(14):4727-34. PMID: 6308558. Perea FJ et al. Haplotype analysis of the Mexican frameshift Cd 11 (-T) and -28 A-&gt;C beta-thalassemia alleles. Am J Hematol. 1996 Mar;51(3):240-2. PMID: 8619407. Poncz M et al. beta-Thalassemia in a Kurdish Jew. Single base changes in the T-A-T-A box. J Biol Chem. 1982 Jun 10;257(11):5994-6. PMID: 7076659. Surrey S et al. Functional analysis of a beta-globin gene containing a TATA box mutation from a Kurdish Jew with beta thalassemia. J Biol Chem. 1985 Jun 10;260(11):6507-10. PMID: 2987224. Yamsri S et al. Genotype and phenotype characterizations in a large cohort of beta-thalassemia heterozygote with different forms of alpha-thalassemia in northeast Thailand. Blood Cells Mol Dis. 2011; 47(2):120-4. PMID: 21664157.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="ARUP Laboratories, Molecular Genetics and Genomics" ID="5301"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ARUP Molecular Germline Variant Investigation Process 2024</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/api/2.0/files/xwiqgyug/arup_molecular_germline_variant_investigation_process_arup-info-0022_2024.pdf/?format=attachment</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NC_000011.9:g.5248329T&gt;G</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="C3661900" Type="CUI"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

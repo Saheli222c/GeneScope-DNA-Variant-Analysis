@@ -1,0 +1,391 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="320536269">
+  <RecordStatus>current</RecordStatus>
+  <Replaces>RCV000016315</Replaces>
+  <Replaces>RCV000016316</Replaces>
+  <Replaces>RCV000016318</Replaces>
+  <Replaces>RCV000016319</Replaces>
+  <Replaces>RCV000016320</Replaces>
+  <Title>NM_000518.4(HBB):c.364G&gt;C (p.Glu122Gln) AND Hb D-Los Angeles</Title>
+  <ReferenceClinVarAssertion ID="73820" DateLastUpdated="2026-11-14" DateCreated="2013-04-04">
+    <ClinVarAccession Acc="RCV000016317" Version="17" Type="RCV" DateUpdated="2026-11-14" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>no assertion criteria provided</ReviewStatus>
+        <Description DateLastEvaluated="2017-12-12" SubmissionCount="1">other</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="239555882">
+        <Attribute Type="Description">See Benzer et al. (1958), Bowman and Ingram (1961), Stout et al. (1964), Schneider et al. (1968), Lehmann and Carrell (1969), Ozsoylu (1970), Imamura and Riggs (1972), Bunn et al. (1978), Trent et al. (1984), Worthington and Lehmann (1985), Husquinet et al. (1986), and Harano et al. (1987). Hemoglobin D (Punjab) is common worldwide. It is the most frequent abnormal hemoglobin in Xinjiang Uygur Autonomous Region of China (Li et al., 1986). Zeng et al. (1989) used the PCR method for population studies of this variant. Using PCR and direct sequencing, Schnee et al. (1990) demonstrated the predicted G-to-C substitution in codon 121.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">13590135</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">13872094</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">14160125</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">2307460</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">2887538</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">3557993</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">4078867</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">4991321</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">5050915</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">7338475</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">750553</ID>
+        </Citation>
+        <Citation Type="general">
+          <CitationText>Schneider, R. Personal Communication. 1978. Galveston, Tex.</CitationText>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">6322284</ID>
+        </Citation>
+        <Citation Type="general">
+          <CitationText>Lehmann, H. Haemolyse aufgrund instabiler Haemoglobine. In: Nowicki, L., Martin, H., Schubert, J. C. F. (eds.) Haemolyse-haemolytische Erkrankungen. Munich: J. F. Lehmanns Verlag (pub.) 1973.</CitationText>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">2079437</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15152" Acc="VCV000015152" Version="134">
+      <Measure Type="single nucleotide variant" ID="30191">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.4(HBB):c.364G&gt;C (p.Glu122Gln)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">E121Q</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0065" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0276" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0407" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0502" DB="OMIM"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5225677:C:G</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.364G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.364G&gt;C" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.364G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.6394G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_053049" Version="1" Change="g.1999C&gt;G" Type="HGVS, genomic, RefSeqGene">NG_053049.1:g.1999C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.3613C&gt;G" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.3613C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.6394G&gt;C" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.6394G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.71938G&gt;C" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.71938G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5225678C&gt;G" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5225678C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5246908C&gt;G" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5246908C&gt;G</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.364G&gt;C" Type="HGVS, previous">NM_000518.4:c.364G&gt;C</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Glu122Gln" Type="HGVS, protein">LRG_1232p1:p.Glu122Gln</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Glu122Gln" Type="HGVS, protein">P68871:p.Glu122Gln</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Glu122Gln" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu122Gln</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Glu122Gln" Accession="NP_000509" Version="1" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu122Gln</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.4:exon 3</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:exon 3</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.364G&gt;C" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">E122Q</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">Glu121Gln</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00060" Source="1000 Genomes Project"/>
+          <AlleleFrequency Value="0.00017" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+          <AlleleFrequency Value="0.00047" Source="1000 Genomes Project 30x"/>
+        </AlleleFrequencyList>
+        <GlobalMinorAlleleFrequency Value="0.00060" Source="1000 Genomes Project" MinorAllele="G"/>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225678" stop="5225678" display_start="5225678" display_stop="5225678" variantLength="1" positionVCF="5225678" referenceAlleleVCF="C" alternateAlleleVCF="G"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246908" stop="5246908" display_start="5246908" display_stop="5246908" variantLength="1" positionVCF="5246908" referenceAlleleVCF="C" alternateAlleleVCF="G"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">beta-globin gene 3' regulatory region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC110006319</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5223780" stop="5226590" display_start="5223780" display_stop="5226590" Strand="+"/>
+          <XRef ID="110006319" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <Citation Type="general">
+          <ID Source="PubMed">2930724</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">19460936</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">20704537</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">12709369</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">21119755</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15108284</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">640855</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">20437613</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">893136</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">16540414</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">1177278</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">4613830</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">1244906</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">20838957</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">16370495</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">19440680</ID>
+        </Citation>
+        <XRef ID="2216" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="509" DB="HBVAR"/>
+        <XRef ID="685797" DB="Illumina Laboratory Services, Illumina"/>
+        <XRef ID="P68871#VAR_003048" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0065" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0276" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0407" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0502" DB="OMIM"/>
+        <XRef Type="rs" ID="33946267" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.4(HBB):c.364G&gt;C (p.Glu122Gln)</ElementValue>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">GDX:690822</Attribute>
+      </AttributeSet>
+      <XRef ID="CA124824" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="4359">
+      <Trait ID="11634" Type="NamedProteinVariant">
+        <Name>
+          <ElementValue Type="Preferred">Hb D-Los Angeles</ElementValue>
+          <XRef ID="509" DB="HBVAR"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HEMOGLOBIN D (PUNJAB)</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0065" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HEMOGLOBIN D (CHICAGO)</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0065" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HEMOGLOBIN D (PORTUGAL)</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0065" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HEMOGLOBIN D (NORTH CAROLINA)</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0065" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HEMOGLOBIN OAK RIDGE</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0065" DB="OMIM"/>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="36585">
+    <ClinVarSubmissionID localKey="141900.0065_HEMOGLOBIN D (LOS ANGELES)" submitter="OMIM" submitterDate="2017-12-12" title="HBB, GLU121GLN_HEMOGLOBIN D (LOS ANGELES)"/>
+    <ClinVarAccession Acc="SCV000036585" Version="8" Type="SCV" OrgID="3" OrganizationCategory="resource" OrgType="primary" DateUpdated="2018-03-25" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <ReplacedList>
+      <Replaced Accession="SCV000036588" DateChanged="2014-06-25" Version="1"/>
+      <Replaced Accession="SCV000036586" DateChanged="2014-06-25" Version="1"/>
+      <Replaced Accession="SCV000036587" DateChanged="2014-06-25" Version="1"/>
+      <Replaced Accession="SCV000036584" DateChanged="2014-06-25" Version="1"/>
+      <Replaced Accession="SCV000036583" DateChanged="2014-06-25" Version="1"/>
+    </ReplacedList>
+    <Classification DateLastEvaluated="2017-12-12">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>other</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to included disease"/>
+    <ExternalID DB="OMIM" ID="141900.0065" Type="Allelic variant"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">See Benzer et al. (1958), Bowman and Ingram (1961), Stout et al. (1964), Schneider et al. (1968), Lehmann and Carrell (1969), Ozsoylu (1970), Imamura and Riggs (1972), Bunn et al. (1978), Trent et al. (1984), Worthington and Lehmann (1985), Husquinet et al. (1986), and Harano et al. (1987). Hemoglobin D (Punjab) is common worldwide. It is the most frequent abnormal hemoglobin in Xinjiang Uygur Autonomous Region of China (Li et al., 1986). Zeng et al. (1989) used the PCR method for population studies of this variant. Using PCR and direct sequencing, Schnee et al. (1990) demonstrated the predicted G-to-C substitution in codon 121.</Attribute>
+        <Citation>
+          <ID Source="PubMed">13590135</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">13872094</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">14160125</ID>
+        </Citation>
+        <Citation>
+          <CitationText>Schneider, R. Personal Communication. 1978. Galveston, Tex.</CitationText>
+        </Citation>
+        <Citation>
+          <CitationText>Lehmann, H. Haemolyse aufgrund instabiler Haemoglobine. In: Nowicki, L., Martin, H., Schubert, J. C. F. (eds.) Haemolyse-haemolytische Erkrankungen. Munich: J. F. Lehmanns Verlag (pub.) 1973.</CitationText>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">4991321</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">5050915</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">750553</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">6322284</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">4078867</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">3557993</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">2887538</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">2079437</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">7338475</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">2307460</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">HBB, GLU121GLN</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">GLU121GLN</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="141900.0065" Type="Allelic variant"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="included">HEMOGLOBIN D (LOS ANGELES)</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

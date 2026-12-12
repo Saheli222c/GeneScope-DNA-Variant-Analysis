@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="318137892">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.82G&gt;T (p.Ala28Ser) AND Hemoglobinopathy</Title>
+  <ReferenceClinVarAssertion ID="1797691" DateLastUpdated="2026-10-31" DateCreated="2019-06-03">
+    <ClinVarAccession Acc="RCV000780311" Version="2" Type="RCV" DateUpdated="2026-10-31" DateCreated="2019-06-03"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+        <Description DateLastEvaluated="2018-05-02" SubmissionCount="1">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="225088353">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15239" Acc="VCV000015239" Version="52">
+      <Measure Type="single nucleotide variant" ID="30278">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.82G&gt;T (p.Ala28Ser)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">A27S</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0149" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">cd27 G&gt;T</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">CD 27 GCC&gt;TCC [Ala&gt;Ser]</ElementValue>
+          <XRef ID="ithaID:91" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5226939:C:A</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.82G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.82G&gt;T" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.82G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5132G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.471C&gt;A" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.471C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4875C&gt;A" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4875C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5132G&gt;T" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5132G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70676G&gt;T" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70676G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5226940C&gt;A" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5226940C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248170C&gt;A" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248170C&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.82G&gt;T" Type="HGVS, previous">NM_000518.4:c.82G&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein">p.Ala27Ser</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Ala28Ser" Type="HGVS, protein">LRG_1232p1:p.Ala28Ser</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Ala28Ser" Type="HGVS, protein">P68871:p.Ala28Ser</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Ala28Ser" Type="HGVS, protein, RefSeq">NP_000509.1:p.Ala28Ser</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.82G&gt;T" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">A28S</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">ALA27SER</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.00001" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.00002" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00000" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00001" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.00002" Source="Trans-Omics for Precision Medicine (TOPMed)"/>
+        </AlleleFrequencyList>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226940" stop="5226940" display_start="5226940" display_stop="5226940" variantLength="1" positionVCF="5226940" referenceAlleleVCF="C" alternateAlleleVCF="A"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248170" stop="5248170" display_start="5248170" display_stop="5248170" variantLength="1" positionVCF="5248170" referenceAlleleVCF="C" alternateAlleleVCF="A"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="ithaID:91" DB="The ITHANET community portal, The Cyprus Institute of Neurology and Genetics"/>
+        <XRef ID="P68871#VAR_002910" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0149" DB="OMIM"/>
+        <XRef Type="rs" ID="35424040" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.82G&gt;T (p.Ala28Ser)</ElementValue>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">GDX:691227</Attribute>
+      </AttributeSet>
+      <XRef ID="CA124983" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="11981">
+      <Trait ID="16728" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hemoglobinopathy</ElementValue>
+          <XRef ID="MONDO:0044348" DB="MONDO"/>
+          <XRef ID="80141007" DB="SNOMED CT"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Hemoglobin disorder</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Haemoglobinopathies</ElementValue>
+        </Name>
+        <Citation Type="general" Abbrev="EMQN, 2014">
+          <ID Source="PubMed">25052315</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="ACOG, 2021">
+          <ID Source="PubMed">17197616</ID>
+        </Citation>
+        <XRef ID="MONDO:0044348" DB="MONDO"/>
+        <XRef ID="C0019045" DB="MedGen"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="1794095" SubmissionName="SUB5494893">
+    <ClinVarSubmissionID localKey="NM_000518.4:c.82G&gt;T|MedGen:C0019045" submittedAssembly="GRCh37" submitter="Women's Health and Genetics/Laboratory Corporation of America, LabCorp" submitterDate="2019-04-24"/>
+    <ClinVarAccession Acc="SCV000917478" Version="1" Type="SCV" OrgID="500026" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2019-06-03" DateCreated="2019-06-03"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2018-05-02">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">3955238</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">3942130</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">9495372</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">23321370</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">17949282</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">6733281</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">9140720</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">25332589</ID>
+      </Citation>
+      <Comment>Variant summary: HBB c.82G&gt;T (p.Ala28Ser) results in a conservative amino acid change located in the Globin domain (IPR000971) of the encoded protein sequence. Three of five in-silico tools predict a damaging effect of the variant on protein function. Although 5/5 computational tools predict no significant impact on normal splicing, all 5 tools predict the presence of a cryptic 5' donor site upstream of the canonical splice site. These predictions are supported by a study that showed the presence of an alternative transcript for c.82G&gt;T (Orkin_1984). The variant allele was found at a frequency of 1.2e-05 in 247346 control chromosomes (gnomAD and publications). This frequency is not higher than expected for a pathogenic variant in HBB causing Beta Thalassemia (1.2e-05 vs 1.10e-02), allowing no conclusion about variant significance. The variant, c.82G&gt;T, has been reported in the literature in multiple individuals affected with Beta Thalassemia (Orkin_1984, Baklouti_1986, El-Kalla_1997, Tadmouri_1998, Sirdah_2013, Nasouhipur_2014). Clinical presentation ranged from mild to severe b-thal intermedia with a varying need for transfusions depending on the second pathogenic allele found. Based on the published reports, most cases have been diagnosed relatively late in childhood or puberty and some are much later in adulthood. Oxygen affinity studies showed a significantly decreased affinity for p.A28S for both heterozygous carriers and Hb Knossos-b-thalassemia compound heterozygotes (Fessas_1986). Two clinical diagnostic laboratories have submitted clinical-significance assessments for this variant to ClinVar after 2014 without evidence for independent evaluation and classified the variant as pathogenic/likely pathogenic. Based on the evidence outlined above, the variant was classified as pathogenic.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">LabCorp Variant Classification Summary - May 2015</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/rtxspsnt/labcorp_variant_classification_method_-_may_2015.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.82G&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hemoglobinopathy</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="C0019045" Type="CUI"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>

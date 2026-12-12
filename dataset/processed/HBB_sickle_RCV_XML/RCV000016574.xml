@@ -1,0 +1,2676 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+                        
+<ClinVarResult-Set><ClinVarSet ID="320536310">
+  <RecordStatus>current</RecordStatus>
+  <Title>NM_000518.5(HBB):c.20A&gt;T (p.Glu7Val) AND Hb SS disease</Title>
+  <ReferenceClinVarAssertion ID="74077" DateLastUpdated="2026-11-14" DateCreated="2013-04-04">
+    <ClinVarAccession Acc="RCV000016574" Version="98" Type="RCV" DateUpdated="2026-11-14" DateCreated="2013-04-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classifications>
+      <GermlineClassification>
+        <ReviewStatus>criteria provided, multiple submitters, no conflicts</ReviewStatus>
+        <Description DateLastEvaluated="2026-02-26" SubmissionCount="28">Pathogenic</Description>
+      </GermlineClassification>
+    </Classifications>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance" integerValue="263">Autosomal recessive inheritance</Attribute>
+      <XRef ID="41327921" DB="Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine"/>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>biparental</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <NamePlatform>Illumina NextSeq 500 sequencing platform</NamePlatform>
+        <Description>Agilent V6+UTR exome enrichment, Illumina NextSeq 500 sequencing</Description>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="239555742">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <Method>
+        <NamePlatform>NovaSeq 6000</NamePlatform>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="239555743">
+        <Attribute integerValue="1" Type="VariantAlleles"/>
+      </ObservedData>
+      <ObservedData ID="239555743">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555743">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555743">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555743">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555743">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555743">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555743">
+        <Attribute integerValue="0" Type="NumberMosaic"/>
+      </ObservedData>
+      <ObservedData ID="239555743">
+        <Attribute Type="SecondaryFinding">no</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555743">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555743">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555743">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555743">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Ethnicity>Asian</Ethnicity>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <NamePlatform>NovaSeq 6000</NamePlatform>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="239555744">
+        <Attribute integerValue="1" Type="VariantAlleles"/>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData ID="239555745">
+        <Attribute integerValue="1" Type="VariantAlleles"/>
+      </ObservedData>
+      <ObservedData ID="239555745">
+        <Attribute Type="SampleLocalID">11:5248232:T:00507D</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555745">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555745">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>6</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData ID="239555746">
+        <Attribute integerValue="6" Type="VariantAlleles"/>
+      </ObservedData>
+      <ObservedData ID="239555746">
+        <Attribute Type="SampleLocalID">11:5248232:T:00110</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555746">
+        <Attribute Type="SampleLocalID">11:5248232:T:00215M</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555746">
+        <Attribute Type="SampleLocalID">11:5248232:T:00283</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555746">
+        <Attribute Type="SampleLocalID">11:5248232:T:00293</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555746">
+        <Attribute Type="SampleLocalID">11:5248232:T:00391</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555746">
+        <Attribute Type="SampleLocalID">11:5248232:T:00392</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555746">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555746">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555746">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>no</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="239555893">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>maternal</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData ID="239555894">
+        <Attribute integerValue="1" Type="VariantAlleles"/>
+      </ObservedData>
+      <ObservedData ID="239555894">
+        <Attribute Type="SampleLocalID">11:5248232:T:00215C</Attribute>
+      </ObservedData>
+      <ObservedData ID="239555894">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>paternal</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData ID="239555895">
+        <Attribute integerValue="1" Type="VariantAlleles"/>
+      </ObservedData>
+      <ObservedData ID="239555895">
+        <Attribute Type="SampleLocalID">11:5248232:T:00507C</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <Method>
+        <NamePlatform>NovaSeq 6000</NamePlatform>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData ID="239556019">
+        <Attribute integerValue="2" Type="VariantAlleles"/>
+      </ObservedData>
+      <ObservedData ID="239556019">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239556019">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239556019">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239556019">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <ObservedData ID="239556019">
+        <Attribute integerValue="0" Type="NumberMosaic"/>
+      </ObservedData>
+      <ObservedData ID="239556019">
+        <Attribute Type="SecondaryFinding">no</Attribute>
+      </ObservedData>
+      <ObservedData ID="239556019">
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">The change from glutamic acid to valine in sickle hemoglobin was reported by Ingram (1959). Ingram (1956) had reported that the difference between hemoglobin A and hemoglobin S lies in a single tryptic peptide. His analysis of this peptide, peptide 4, was possible by the methods developed by Sanger for determining the structure of insulin and Edman's stepwise degradation of peptides.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">13369537</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">13852872</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Kan and Dozy (1978) used the HpaI restriction endonuclease polymorphism (actually the linkage principle) to make the prenatal diagnosis of sickle cell anemia (603903). As described in 143020, when 'normal' DNA is digested with HpaI, the beta-globin gene is contained in a fragment 7.6 kilobases long. In persons of African extraction 2 variants were detected, 7.0 kb and 13.0 kb long. These variants resulted from alteration in the normal HpaI recognition site 5000 nucleotides to the 3-prime side of the beta-globin gene. The 7.6 and 7.0 kb fragments were present in persons with Hb A, while 87% of persons with Hb S had the 13.0 kb variant. The method is sufficiently sensitive that the cells in 15 ml of uncultured amniotic fluid sufficed. Restriction enzyme studies indicate that whereas Hb S and Hb C originated against the same genetic background (as independent mutations) and the Hb S in the Mediterranean littoral probably is the same mutation as the West African Hb S, Hb S in Asia is apparently a separate mutation. It does not show association with the noncoding polymorphism (Kan and Dozy, 1979).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">81926</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">909565</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Mears et al. (1981) used the linkage of the sickle gene with restriction polymorphisms to trace the origin of the sickle gene in Africa. They found evidence that 2 different chromosomes bearing sickle genes were subjected to selection and expansion in 2 physically close but ethnically separate regions of West Africa, with subsequent diffusion to other areas of Africa. The restriction enzyme MnlI recognizes the sequence G-A-G-G, which also is eliminated by the sickle mutation. The MstII enzyme recognizes the sequence C-C-T-N-A-G-G. Predictably, the resulting fragments are larger than those produced by some other enzymes, and MstII is, therefore, particularly useful in prenatal diagnosis (Wilson et al., 1982). The sickle cell mutation can be identified directly in DNA by use of either of 2 restriction endonucleases, DdeI or MstII (Geever et al., 1981; Kazazian, 1982). The nucleotide substitution alters a specific cleavage site recognized by each of these 2 enzymes. The fifth, sixth, and seventh codons of Hb A are CCT-GAG-GAG; in Hb S, they are CCT-GTG-GAG. The recognition site for DdeI is C-T-N-A-G, in which N = any nucleoside. Chang and Kan (1982) and Orkin et al. (1982) found that the assay using the restriction enzyme MstII is sufficiently sensitive that it can be applied to uncultured amniotic fluid cells. The enzyme DdeI requires that the amniotic cells be cultured to obtain enough DNA for the assay.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">3048433</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">6268660</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">6272289</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">6280057</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">6285354</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">9859938</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Antonarakis et al. (1984) applied the Kazazian haplotype method to the study of the origin of the sickle mutation in Africans. Among 170 beta-S bearing chromosomes, 16 different haplotypes of polymorphic sites were found. The 3 most common beta-S haplotypes, accounting for 151 of the 170, were only rarely seen in chromosomes bearing the beta-A gene in these populations (6 out of 47). They suggested the occurrence of up to 4 independent mutations and/or interallelic gene conversions. By haplotype analysis of the beta-globin gene cluster in cases of Hb S in different parts of Africa, Pagnier et al. (1984) concluded that the sickle mutation arose at least 3 times on separate preexisting chromosomal haplotypes. The Hb S gene is closely linked to 3 different haplotypes of polymorphic endonuclease restriction sites in the beta-like gene cluster: one prevalent in Atlantic West Africa, another in central West Africa, and the last in Bantu-speaking Africa (equatorial, East, and southern Africa). Nagel et al. (1985) found hematologic differences between the first 2 types explicable probably by differences in fetal hemoglobin production. Ramsay and Jenkins (1987) found that 20 of 23 sickle-associated haplotypes in southern-African Bantu-speaking black subjects were the same as those found commonly in the Central African Republic, a finding providing the first convincing biologic evidence for the common ancestry of geographically widely separated speakers of languages belonging to the Bantu family. The 3 haplotypes seen with the beta-S gene in Africa are referred to as Senegal, Benin, and Bantu. The 'Bantu line' extends across the waist of Africa; south of the line, Bantu languages are spoken. Based on their study, Ramsay and Jenkins (1987) suggested that the sickle cell mutation arose only once in the Bantu speakers, presumably in their nuclear area of origin, before the Bantu expansion occurred about 2,000 years ago. In Yaounde, the capital city of Cameroon, Lapoumeroulie et al. (1992) observed a novel RFLP pattern in the study of beta-S chromosomes. This chromosome contained an A-gamma-T gene and the RFLP haplotype was different from all the other beta(S) chromosomes in both the 5-prime and 3-prime regions. All the carriers of this specific chromosome belonged to the Eton ethnic group and originated from the Sanaga river valley.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">1376298</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">2579336</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">2891298</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">6583683</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">6584911</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Kulozik et al. (1986) found that the sickle gene in Saudi Arabia and on the west and east coasts of India exists in a haplotype not found in Africa. They concluded that the data are most consistent with an independent Asian origin of the sickle cell mutation. The distribution of the Asian beta-S-haplotype corresponded to the reported geographic distribution of a mild clinical phenotype of homozygous SS disease. Ragusa et al. (1988) found that the beta-S gene in Sicily is in linkage disequilibrium with the Benin haplotype, the same haplotype observed among sickle cell anemia patients from Central West Africa. In addition, this haplotype is either nonexistent or very rare among nonsickling Sicilian persons. They concluded that the beta-S gene was introduced into Sicily from North Africa and that the gene flow originated in Central West Africa, traveling north through historically well-defined trans-Saharan commercial routes.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">2893541</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">3752087</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Zeng et al. (1994) indicated that 5 different haplotypes associated with Hb S had been described, 4 in Africa (Bantu, Benin, Senegal, and Cameroon) and 1 found in both India and Saudi Arabia (Chebloune et al., 1988). There is a correlation between disease severity and haplotype for at least the 2 extremes of severity: patients with the Indian/Arabian haplotype have the mildest course of disease, while those with the Bantu haplotype exhibit the most severe course. Nucleotide -530 is a binding site for a protein called BP1 (601911), which may be a repressor of the HBB gene. BP1 binds with the highest affinity to the Indian haplotype sequence and with the weakest affinity to the Bantu sequence, which might explain the differences in clinical course in these different population groups. Zeng et al. (1994) demonstrated the same sequence at -530 bp in patients with the Arabian haplotype as in Indian sickle cell anemia patients. This supports the idea of a common origin of the sickle cell mutation in individuals in India and Saudi Arabia.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">2898142</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">8199597</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Sammarco et al. (1988) presented further strong evidence that the Hb S gene in Sicily was brought by North African populations, probably during the Muslim invasions.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">2898460</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Currat et al. (2002) studied the genetic diversity of the beta-globin gene cluster in an ethnically well-defined population, the Mandenka from eastern Senegal. The absence of recent admixture and amalgamation in this population permitted application of population genetics methods to investigate the origin of the sickle cell mutation (Flint et al., 1993) and to estimate its age. The frequency of the sickle cell mutation in the Mandenka was estimated as 11.7%. The mutation was found strictly associated with the single Senegal haplotype. Approximately 600 bp of the upstream region of the beta-globin gene were sequenced for 94 chromosomes, showing the presence of 4 transversions, 5 transitions, and a composite microsatellite polymorphism. The sequence of 22 chromosomes carrying the sickle mutation was also identical to the previously defined Senegal haplotype, suggesting that the mutation is very recent. Maximum likelihood estimates of the age of the mutation using Monte Carlo simulations were 45 to 70 generations (1,350-2,100 years) for different demographic scenarios.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">11741197</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">8462981</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Embury et al. (1987) described a new method for rapid prenatal diagnosis of sickle cell anemia by DNA analysis. The first step involved a 200,000-fold enzymatic amplification of the specific beta-globin DNA sequences suspected of carrying the sickle mutation. Next, a short radiolabelled synthetic DNA sequence homologous to normal beta-A-globin gene sequences is hybridized to the amplified target sequence. The hybrid duplexes are then digested sequentially with 2 restriction endonucleases. The presence of the beta-A or beta-S gene sequence in the amplified target DNA from the patient determines whether the beta-A hybridization probe anneals perfectly or with a single nucleotide mismatch. This difference affects the restriction enzyme digestion of the DNA and the size of the resulting radiolabelled digestion products which can be distinguished by electrophoresis followed by autoradiography. The method was sufficiently sensitive and rapid that same-day prenatal diagnosis using fetal DNA was possible. The same test could be applied to the diagnosis of hemoglobin C disease. Hemoglobin C (Georgetown) also sickles. See Herrick (1910), Sherman (1940), Neel (1949), Pauling et al. (1949), Allison (1954), Ingram (1956, 1957, 1959), Chang and Kan (1981), and Shalev et al. (1988).</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">13066514</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">13369537</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">13464827</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">13852872</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">15395398</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">3354556</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">3821796</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">13115700</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">11501714</ID>
+        </Citation>
+        <Citation Type="general">
+          <CitationText>Sherman, I. J. The sickling phenomenon, with special reference to the difference of sickle cell anemia from the sickle cell trait. Bull. Johns Hopkins Hosp. 67: 309-324, 1940.</CitationText>
+        </Citation>
+        <Citation Type="general">
+          <CitationText>Chang, J. C., Temple, G. F., Trecartin, R. F., Kan, Y. W. Beta-zero thalassemia: a nonsense mutation in man, and its correction in vitro. (Abstract) Clin. Res. 27: 457A, 1979.</CitationText>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Barany (1991) described a new assay designed to detect single base substitutions using a thermostable enzyme similar to the DNA polymerase used in PCR. This enzyme, DNA ligase, specifically links adjacent oligonucleotides only when the nucleotides are perfectly base-paired at the junction. In the presence of a second set of adjacent oligonucleotides, complementary to the first set and the target, the oligonucleotide products may be exponentially amplified by thermal cycling of the ligation reaction. Because a single base mismatch precludes ligation and amplification, it will be easily distinguished. Barany (1991) demonstrated the utility of the method in discriminating between normal and sickle globin genotypes from 10 microliter blood samples.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">1986365</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Prezant and Fischel-Ghodsian (1992) described a trapped-oligonucleotide nucleotide incorporation (TONI) assay for the screening of a mitochondrial polymorphism and also showed that it could distinguish the genotypes of hemoglobins A/C, A/A, A/S, and S/S. The method was considered particularly useful for diagnosing mutations that do not produce alterations detectable by restriction enzyme analysis. It also requires only a single oligonucleotide and no electrophoretic separation of the allele-specific products. It represents an improved and simplified modification of the allele-specific primer extension methods. (TONI, the acronym for the method, is also the given name of the first author.)</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">1301203</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Grosveld et al. (1987) identified dominant control region (DCR) sequences that flank the human beta-globin locus and direct high-level, copy-number-dependent expression of the human beta-globin gene in erythroid cells in transgenic mice. By inserting a construct that included 2 human alpha genes and the defective human beta-sickle gene, all driven by the DCR sequences, Greaves et al. (1990) produced 2 mice with relatively high levels of human Hb S in their red cells. Use of this as an animal model for the study of this disease was suggested.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">2296310</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">3690667</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Turhan et al. (2002) presented evidence suggesting that a pathogenetic mechanism in sickle cell vasoocclusion may reside in adherent leukocytes. Using intravital microscopy in mice expressing human sickle hemoglobin, they demonstrated that SS red blood cells bind to adherent leukocytes in inflamed venules, producing vasoocclusion of cremasteric venules. SS mice deficient in P- and E-selectins, which display defective leukocyte recruitment to the vessel wall, were protected from vasoocclusion. Thus, drugs targeting SS RBC-leukocyte or leukocyte-endothelial interactions might prevent or treat the vascular complications of this disease.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">11880644</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Nitric oxide (NO), essential for maintaining vascular tone, is produced from arginine by NO synthase. Plasma arginine levels are low in sickle cell anemia, and Romero et al. (2002) reported that the sickle transgenic mouse model has low plasma arginine. They supplemented these mice with a 4-fold increase in arginine over a period of several months. Mean corpuscular hemoglobin concentration decreased and the percent high-density red cells was reduced. Romero et al. (2002) concluded that the major mechanism by which arginine supplementation reduces red cell density in these mice is by inhibiting the Ca(++)-activated K(+) channel.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">11830454</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">In a Jamaican study, Serjeant et al. (1968) described 60 patients with homozygous sickle cell disease who were 30 years of age or older, and Platt et al. (1994) estimated a median survival of 42 to 48 years. Serjeant et al. (2007) stated that the sickle cell clinic at the University of West Indies had treated 102 patients (64.7% women) who survived beyond their 60th birthday. None of the patients received hydroxyurea, and only 2 patients with renal impairment received regular transfusions. The ages of the patients ranged from 60.2 to 85.6 years. Measurement of fetal hemoglobin levels suggested that higher fetal hemoglobin levels probably conferred protection in childhood. The major clinical problems emerging with age were renal impairment and decreased levels of hemoglobin.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">17287491</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">4232783</ID>
+        </Citation>
+        <Citation Type="general">
+          <ID Source="PubMed">7993409</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Kwiatkowski (2005) noted that HbS homozygotes have sickle-cell disease, whereas heterozygosity confers a 10-fold increase in protection from life-threatening malaria (611162) and lesser protection against mild malaria.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">16001361</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Cholera et al. (2008) found that P. falciparum (Pf)-infected HbA/HbS erythrocytes did not bind to microvascular endothelial cells as well as Pf-infected HbA/HbA erythrocytes. Reduced binding correlated with altered display of the major Pf cytoadherence ligand on erythrocyte membranes. Cholera et al. (2008) noted that this protective mechanism had features in common with that of HbC (141900.0038), and they suggested that weakening of cytoadherence interactions may influence the degree of malaria protection in HbA/HbS children.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">18192399</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Modiano et al. (2008) adopted 2 partially independent haplotypic approaches to study the Mossi population in Burkina Faso, where both the HbS and HbC alleles are common. They showed that both alleles are monophyletic, but that the HbC allele has acquired higher recombinatorial and DNA slippage haplotypic variability or linkage disequilibrium decay and is likely older than HbS. Modiano et al. (2008) inferred that the HbC allele has accumulated mainly through recessive rather than a semidominant mechanism of selection.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">18048408</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Gouagna et al. (2010) used cross-sectional surveys of 3,739 human subjects and transmission experiments involving 60 children and over 6,000 mosquitoes in Burkina Faso, West Africa, to test whether the HBB variants HbC and HbS, which are protective against malaria, are associated with transmission of the parasite from the human host to the Anopheles mosquito vector. They found that HbC and HbS were associated with significant 2-fold in vivo (P = 1.0 x 10(-6)) and 4-fold ex vivo (P = 7.0 x 10(-5)) increases of parasite transmission from host to vector. In addition, mean oocyte densities were particularly high in mosquitoes fed from HbS carriers.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">20305663</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Ferreira et al. (2011) demonstrated that wildtype mice or mice expressing normal human Hb, but not mice expressing Hbs, developed experimental cerebral malaria (ECM) 6 to 12 days after infection with the murine malaria parasite, Plasmodium berghei. The Hbs mice eventually succumbed to the unrelated condition of hyperparasitemia-induced anemia. Tolerance to Plasmodium infection was associated with high levels of Hmox1 (141250) expression in hematopoietic cells, and mice expressing Hbs became susceptible to ECM when Hmox1 expression was inhibited. Hbs induced expression of Hmox1 in an Nrf2 (NFE2L2; 600492)-dependent manner, which inhibited the production of chemokines and Cd8-positive T cells associated with ECM pathogenesis. Ferreira et al. (2011) concluded that sickle hemoglobin suppresses the onset of ECM via induction of HMOX1 and the production of carbon monoxide, which inhibits the accumulation of free heme, affording tolerance to Plasmodium infection.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">21529713</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData ID="239556155">
+        <Attribute Type="Description">Cyrklaff et al. (2011) found that HbS and HbC affect the trafficking system that directs parasite-encoded proteins to the surface of infected erythrocytes. Cryoelectron tomography revealed that P. falciparum generates a host-derived actin cytoskeleton within the cytoplasm of wildtype red blood cells that connects the Maurer clefts with the host cell membrane and to which transport vesicles are attached. The actin cytoskeleton and the Maurer clefts were aberrant in erythrocytes containing HbS or HbC. Hemoglobin oxidation products, enriched in HbS and HbC erythrocytes, inhibited actin polymerization in vitro and may account for the protective role in malaria.</Attribute>
+        <Citation Type="general">
+          <ID Source="PubMed">22075726</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant" ID="15333" Acc="VCV000015333" Version="185">
+      <Measure Type="single nucleotide variant" ID="30372">
+        <Name>
+          <ElementValue Type="Preferred">NM_000518.5(HBB):c.20A&gt;T (p.Glu7Val)</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">E6V</ElementValue>
+          <XRef Type="Allelic variant" ID="141900.0039" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0040" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0243" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0244" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0245" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0246" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0247" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0521" DB="OMIM"/>
+          <XRef Type="Allelic variant" ID="141900.0523" DB="OMIM"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HbS</ElementValue>
+        </Name>
+        <CanonicalSPDI>NC_000011.10:5227001:T:A</CanonicalSPDI>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232t1" Type="HGVS, coding, LRG">LRG_1232t1:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="5" Change="c.20A&gt;T" Type="HGVS, coding, RefSeq" MANESelect="true">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232" Type="HGVS, genomic, LRG">LRG_1232:g.5070A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_046672" Version="1" Change="g.4937T&gt;A" Type="HGVS, genomic, RefSeqGene">NG_046672.1:g.4937T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_059281" Version="1" Change="g.5070A&gt;T" Type="HGVS, genomic, RefSeqGene">NG_059281.1:g.5070A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_042296" Version="1" Change="g.533T&gt;A" Type="HGVS, genomic, RefSeqGene">NG_042296.1:g.533T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NG_000007" Version="3" Change="g.70614A&gt;T" Type="HGVS, genomic, RefSeqGene">NG_000007.3:g.70614A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="10" Change="g.5227002T&gt;A" Type="HGVS, genomic, top level" integerValue="38">NC_000011.10:g.5227002T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NC_000011" Version="9" Change="g.5248232T&gt;A" Type="HGVS, genomic, top level, previous" integerValue="37">NC_000011.9:g.5248232T&gt;A</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NM_000518" Version="4" Change="c.20A&gt;T" Type="HGVS, previous">NM_000518.4:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS, protein"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="LRG_1232p1" Change="p.Glu7Val" Type="HGVS, protein">LRG_1232p1:p.Glu7Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="P68871" Change="p.Glu7Val" Type="HGVS, protein">P68871:p.Glu7Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Accession="NP_000509" Version="1" Change="p.Glu7Val" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu7Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Change="p.Glu7Val" Accession="NP_000509" Version="1" Type="HGVS, protein, RefSeq">NP_000509.1:p.Glu7Val</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.4:exon 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:exon 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="MolecularConsequence">missense variant</Attribute>
+          <XRef ID="SO:0001583" DB="Sequence Ontology"/>
+          <XRef ID="NM_000518.5:c.20A&gt;T" DB="RefSeq"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange1LetterCode">E7V</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="ProteinChange3LetterCode">Glu6Val</Attribute>
+        </AttributeSet>
+        <AlleleFrequencyList>
+          <AlleleFrequency Value="0.02736" Source="1000 Genomes Project"/>
+          <AlleleFrequency Value="0.00438" Source="Exome Aggregation Consortium (ExAC)"/>
+          <AlleleFrequency Value="0.01288" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.01298" Source="The Genome Aggregation Database (gnomAD)"/>
+          <AlleleFrequency Value="0.00348" Source="The Genome Aggregation Database (gnomAD), exomes"/>
+          <AlleleFrequency Value="0.02873" Source="1000 Genomes Project 30x"/>
+        </AlleleFrequencyList>
+        <GlobalMinorAlleleFrequency Value="0.02736" Source="1000 Genomes Project" MinorAllele="A"/>
+        <CytogeneticLocation>11p15.4</CytogeneticLocation>
+        <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5227002" stop="5227002" display_start="5227002" display_stop="5227002" variantLength="1" positionVCF="5227002" referenceAlleleVCF="T" alternateAlleleVCF="A"/>
+        <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5248232" stop="5248232" display_start="5248232" display_stop="5248232" variantLength="1" positionVCF="5248232" referenceAlleleVCF="T" alternateAlleleVCF="A"/>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">HBB recombination region</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5226570" stop="5228834" display_start="5226570" display_stop="5228834" Strand="+"/>
+          <XRef ID="106099062" DB="Gene"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5225464" stop="5227071" display_start="5225464" display_stop="5227071" Strand="-"/>
+          <SequenceLocation Assembly="GRCh37" AssemblyAccessionVersion="GCF_000001405.25" AssemblyStatus="previous" Chr="11" Accession="NC_000011.9" start="5246695" stop="5248300" display_start="5246695" display_stop="5248300" variantLength="1606" Strand="-"/>
+          <XRef ID="3043" DB="Gene"/>
+          <XRef Type="MIM" ID="141900" DB="OMIM"/>
+          <XRef ID="HGNC:4827" DB="HGNC"/>
+        </MeasureRelationship>
+        <MeasureRelationship Type="within multiple genes by overlap">
+          <Name>
+            <ElementValue Type="Preferred">origin of replication at HBB</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">LOC107133510</ElementValue>
+          </Symbol>
+          <SequenceLocation Assembly="GRCh38" AssemblyAccessionVersion="GCF_000001405.38" AssemblyStatus="current" Chr="11" Accession="NC_000011.10" start="5222166" stop="5229620" display_start="5222166" display_stop="5229620" Strand="+"/>
+          <XRef ID="107133510" DB="Gene"/>
+        </MeasureRelationship>
+        <XRef ID="2300" DB="ARUP Laboratories, Molecular Genetics and Genomics, ARUP Laboratories"/>
+        <XRef ID="582909" DB="Illumina Laboratory Services, Illumina"/>
+        <XRef ID="P68871#VAR_002863" DB="UniProtKB"/>
+        <XRef Type="Allelic variant" ID="141900.0039" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0040" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0243" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0244" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0245" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0246" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0247" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0521" DB="OMIM"/>
+        <XRef Type="Allelic variant" ID="141900.0523" DB="OMIM"/>
+        <XRef Type="rs" ID="334" DB="dbSNP"/>
+      </Measure>
+      <Name>
+        <ElementValue Type="Preferred">NM_000518.5(HBB):c.20A&gt;T (p.Glu7Val)</ElementValue>
+      </Name>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">GDX:25247</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">ALLELE_532</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">641300</Attribute>
+      </AttributeSet>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">46e69c8d-7fde-4756-b9b0-78b81536d9d1</Attribute>
+      </AttributeSet>
+      <XRef ID="CA125138" DB="ClinGen"/>
+    </MeasureSet>
+    <TraitSet Type="Disease" ID="4606">
+      <Trait ID="5915" Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hb SS disease</ElementValue>
+          <XRef ID="127040003" DB="SNOMED CT"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Sickle cell anemia</ElementValue>
+          <XRef ID="232" DB="Orphanet"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Sickle cell disease</ElementValue>
+          <XRef ID="MONDO:0011382" DB="MONDO"/>
+          <XRef ID="C34383" DB="NCI"/>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">HbS disease</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Hemoglobin S Disease</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Sickling disorder due to hemoglobin S</ElementValue>
+        </Name>
+        <Name>
+          <ElementValue Type="Alternate">Hemoglobin SS</ElementValue>
+        </Name>
+        <Symbol>
+          <ElementValue Type="Preferred">SCD</ElementValue>
+        </Symbol>
+        <AttributeSet>
+          <Attribute Type="public definition">Sickle cell disease (SCD) is characterized by intermittent vaso-occlusive events and chronic hemolytic anemia. Vaso-occlusive events result in tissue ischemia leading to acute and chronic pain as well as organ damage that can affect any organ system, including the bones, spleen, liver, brain, lungs, kidneys, and joints. Dactylitis (pain and/or swelling of the hands or feet) is often the earliest manifestation of SCD. In children, the spleen can become engorged with blood cells in a "splenic sequestration." The spleen is particularly vulnerable to infarction and the majority of individuals with SCD who are not on hydroxyurea or transfusion therapy become functionally asplenic in early childhood, increasing their risk for certain types of bacterial infections, primarily encapsulated organisms. Acute chest syndrome (ACS) is a major cause of mortality in SCD. Chronic hemolysis can result in varying degrees of anemia, jaundice, cholelithiasis, and delayed growth and sexual maturation as well as activating pathways that contribute to the pathophysiology directly. Individuals with the highest rates of hemolysis are at higher risk for pulmonary artery hypertension, priapism, and leg ulcers and may be relatively protected from vaso-occlusive pain.</Attribute>
+          <XRef ID="NBK1377" DB="GeneReviews"/>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="GARD id" integerValue="8614"/>
+          <XRef ID="8614" DB="Office of Rare Diseases"/>
+        </AttributeSet>
+        <Citation Type="review" Abbrev="GeneReviews">
+          <ID Source="PubMed">20301551</ID>
+          <ID Source="BookShelf">NBK1377</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="USPSTF, 2009">
+          <ID Source="PubMed">19323364</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="ACMG, 2006">
+          <ID Source="pmc">3111605</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT Sheet, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Sickle-Cell-Anemia-HBss.pdf</URL>
+          <CitationText>American College of Medical Genetics ACT SHEET, Sickle Cell Anemia, 2023</CitationText>
+        </Citation>
+        <Citation Type="general" Abbrev="Yawn et al., 2014">
+          <ID Source="PubMed">25203083</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="AHA/ASA, 2014">
+          <ID Source="PubMed">25355838</ID>
+        </Citation>
+        <Citation Type="general" Abbrev="EMQN, 2014">
+          <ID Source="PubMed">25052315</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2023">
+          <URL>https://www.acmg.net/wp-content/uploads/2026/09/Sickle-Cell-CarrierTrait.pdf</URL>
+          <CitationText>American College of Medical Genetics ACT SHEET, Newborn Screening ACT Sheet, Sickle cell carrier (trait) (HbAS)</CitationText>
+        </Citation>
+        <Citation Type="general" Abbrev="ACOG, 2021">
+          <ID Source="PubMed">17197616</ID>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Sickle-Cell-Carrier-ACT-Sheet.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Carrier Screening ACT Sheet, Sickle Cell Carrier/Trait, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG ACT, 2012">
+          <URL>https://www.acmg.net/PDFLibrary/Sickle-Cell-Disease-Transition.pdf</URL>
+          <CitationText>American College of Medical Genetics and Genomics, Transition to Adult Health Care ACT Sheet, Sickle Cell Disease, 2012</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Hemoglobin-FS-Algorithm.pdf</URL>
+          <CitationText>ACMG Algorithm, FS: Hemoglobin S Screening Result, 2023</CitationText>
+        </Citation>
+        <Citation Type="practice guideline" Abbrev="ACMG Algorithm, 2023">
+          <URL>https://www.acmg.net/PDFLibrary/Hemoglobin-AS-Algorithm.pdf</URL>
+          <CitationText>ACMG Algorithm, FAS: Sickle Cell Trait Screening Result, 2023</CitationText>
+        </Citation>
+        <XRef ID="MONDO:0011382" DB="MONDO"/>
+        <XRef ID="C0002895" DB="MedGen"/>
+        <XRef ID="232" DB="Orphanet"/>
+        <XRef Type="MIM" ID="603903" DB="OMIM"/>
+      </Trait>
+    </TraitSet>
+  </ReferenceClinVarAssertion>
+  <ClinVarAssertion ID="337953">
+    <ClinVarSubmissionID localKey="NM_000518.4:c.20A&gt;T|OMIM:603903" submittedAssembly="not applicable" submitter="GeneReviews" submitterDate="2022-04-06"/>
+    <ClinVarAccession Acc="SCV000190688" Version="3" Type="SCV" OrgID="500062" OrganizationCategory="resource" OrgType="primary" DateUpdated="2022-10-01" DateCreated="2015-10-05"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification>
+      <ReviewStatus>no classification provided</ReviewStatus>
+      <GermlineClassification>not provided</GermlineClassification>
+      <Citation>
+        <ID Source="BookShelf">NBK1377</ID>
+      </Citation>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.20A&gt;T</Attribute>
+        </AttributeSet>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="MedGen" ID="C0002895" Type="CUI"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="1139223" SubmissionName="SUB4072568">
+    <ClinVarSubmissionID localKey="11:5248232:T" localKeyIsSubmitted="1" submittedAssembly="GRCh37" submitter="HudsonAlpha Institute for Biotechnology, HudsonAlpha Institute for Biotechnology" submitterDate="2018-05-24"/>
+    <ClinVarAccession Acc="SCV000584093" Version="2" Type="SCV" OrgID="505530" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2018-06-30" DateCreated="2017-07-29"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2018-04-16">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="HudsonAlpha Institute for Biotechnology" ID="11:5248232"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SampleLocalID">11:5248232:T:00507D</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>paternal</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SampleLocalID">11:5248232:T:00507C</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SampleLocalID">11:5248232:T:00110</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SampleLocalID">11:5248232:T:00215M</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>maternal</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SampleLocalID">11:5248232:T:00215C</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SampleLocalID">11:5248232:T:00283</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SampleLocalID">11:5248232:T:00293</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SampleLocalID">11:5248232:T:00391</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SampleLocalID">11:5248232:T:00392</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <SequenceLocation Assembly="GRCh37" Chr="11" alternateAllele="A" referenceAllele="T" start="5248232" stop="5248232" variantLength="1"/>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+    <StudyName>CSER-HudsonAlpha</StudyName>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="1789586">
+    <ClinVarSubmissionID localKey=":Chr.11_5248232_T_A|OMIM:603903" submittedAssembly="GRCh37" submitter="Illumina Laboratory Services, Illumina" submitterDate="2023-06-29"/>
+    <ClinVarAccession Acc="SCV000914520" Version="2" Type="SCV" OrgID="504895" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2023-07-22" DateCreated="2019-05-27"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2023-05-06">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">25023084</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">25023085</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">26275168</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">21045822</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">2296310</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">12124399</ID>
+      </Citation>
+      <Comment>The HBB c.20A&gt;T (p.Glu7Val) missense variant, also referred to as p.Glu6Val, has been reported in a homozygous state in more than 1000 individuals with sickle cell anemia (PMID: 25023084; 25023085; 26275168). The highest frequency of this allele in the Genome Aggregation Database is 0.04490 in the African/African-American population (version 2.1.1). This frequency is high, however, carriers are hypothesized to confer protection against Plasmodium falciparum malaria infection (PMID: 21045822). In mice expressing the sickle trait variant, erythrocytes were shown to sickle with deoxygenation, similar to that seen in humans with sickle cell anemia (PMID: 2296310), and in mice with 100% expression of the sickle cell variant, chronic hemolytic anemia with circulating sickled erythrocytes, as well as chronic tissue damage, was observed (PMID: 12124399). Based on the available evidence, the c.20A&gt;T (p.Glu7Val) variant is classified as pathogenic for sickle cell disease.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ICSLVariantClassificationCriteria RUGD 01 April 2020</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/api/2.0/files/dy7elfgy/icslvariantclassificationcriteria_rugd_01_april_2020.pdf/?format=attachment</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <SequenceLocation Assembly="GRCh37" Chr="11" alternateAllele="A" referenceAllele="T" start="5248232" stop="5248232" variantLength="1"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="1895465">
+    <ClinVarSubmissionID localKey="41327921|Orphanet:ORPHA232" submittedAssembly="GRCh38" submitter="Laboratory for Molecular Medicine, Mass General Brigham Personalized Medicine" submitterDate="2024-04-19"/>
+    <ClinVarAccession Acc="SCV000967671" Version="2" Type="SCV" OrgID="21766" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2024-04-20" DateCreated="2019-08-26"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2024-04-11">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">20301551</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">4232783</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">2296310</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">2888754</ID>
+      </Citation>
+      <Comment>The p.Glu7Val variant (also known as p.Glu6Val or hemoglobin S variant) in HBB is a well-established variant which, in the homozygous state, causes sickle cell anemia and which accounts for 60-70% of sickle cell disease in the US (Bender 2003 PMID: 20301551, Serjeant 1968 PMID: 4232783). Co-inheritance with a second HBB variant associated with abnormal hemoglobin (such as Hb C, Hb D, Hb O, Hb E and β-thalassemia pathogenic variants) also results in sickle cell disease. This variant has also been reported by other clinical laboratories in ClinVar (Variation ID 15333) and has been identified in 1799/41432 (4.3%) of African/African American chromosomes, including 9 homozygotes, by gnomAD (http://gnomad.broadinstitute.org, v.3.1.2). In vitro functional studies support an impact on protein function as this variant is shown to affect hemoglobin polymerization, resulting in abnormally shaped red blood cells (He 2017 PMID: 12124399, Adachi 1991 PMID: 1802884). Transgenic mouse models have also shown that this variant causes sickle cell disease, as mouse red blood cells with the variant had a sickle shape upon deoxygenation (Greaves 1990 PMID: 2296310). In summary, this variant meets criteria to be classified as pathogenic autosomal recessive sickle cell disease. ACMG/AMP Criteria applied: PM3_Very Strong, PS3.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Laboratory for Molecular Medicine" ID="41327921"/>
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">Autosomal recessive inheritance</Attribute>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:exon 1</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="HGVS">NC_000011.10:g.5227002T&gt;A</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="Orphanet" ID="ORPHA232"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="1954716">
+    <ClinVarSubmissionID localKey="NM_000518.5:c.20A&gt;T|Sickle cell anemia" submittedAssembly="GRCh38" submitter="Rady Children's Institute for Genomic Medicine, Rady Children's Hospital San Diego" submitterDate="2026-02-26"/>
+    <ClinVarAccession Acc="SCV000996163" Version="2" Type="SCV" OrgID="506081" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2026-03-28" DateCreated="2019-10-20"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2025-12-26">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">1802884</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">2888754</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">12124399</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">14084634</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">20301551</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">20301599</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">21302591</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">25203083</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">26041415</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">28356267</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">34334128</ID>
+      </Citation>
+      <Comment Type="public">This variant is also referred to as p.Glu6Val or the hemoglobin S allele (HbS) in the literature. Missense variation is an established mechanism of disease for HBB-related disorders (PMID: 20301599, 20301551). The c.20A&gt;T (p.Glu7Val) variant affects a weakly conserved amino acid and in silico tools used to predict the effect of this variant on protein function yield discordant results. This is a known Pathogenic variant that causes sickle cell disease when present in homozygosity, but can result in HbS/beta-thalassemia when in compound heterozygosity with other HBB variants (PMID: 20301551, 25203083, 21302591, 34334128, 14084634, 26041415). Different amino acid changes at the same residue (p.Glu7Lys, p.Glu7Gln, p.Glu7Ala) have been previously reported in individuals with HBB-related disorders (PMID: 19460936, 38708170, 6129204, 27117572). Functional analyses demonstrated that this variant reduces protein stability and causes hemoglobin polymerization that results in sickle-shaped red blood cells (PMID: 2888754, 12124399, 28356267, 1802884). The c.20A&gt;T (p.Glu7Val) variant is present in the latest version of the gnomAD population database at an allele frequency of 0.27% (4272/1610650), including 40 homozygous individuals. Based on the available evidence, c.20A&gt;T (p.Glu7Val) is classified as Pathogenic.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Sickle cell anemia</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="2292351">
+    <ClinVarSubmissionID localKey="1966|OMIM:603903" submittedAssembly="GRCh37" submitter="Baylor Genetics" submitterDate="2023-02-19"/>
+    <ClinVarAccession Acc="SCV001163295" Version="2" Type="SCV" OrgID="1006" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2023-03-11" DateCreated="2020-03-01"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2021-04-29">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Baylor Genetics" ID="1966"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="2668971" SubmissionName="SUB6913290">
+    <ClinVarSubmissionID localKey="NM_000518.4:c.20A&gt;T|MedGen:CN202572" submittedAssembly="GRCh37" submitter="Women's Health and Genetics/Laboratory Corporation of America, LabCorp" submitterDate="2020-03-06"/>
+    <ClinVarAccession Acc="SCV001360653" Version="1" Type="SCV" OrgID="500026" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2020-06-22" DateCreated="2020-06-22"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2019-10-14">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">1802884</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">24493127</ID>
+      </Citation>
+      <Comment Type="public">Variant summary: HBB c.20A&gt;T (p.Glu7Val) results in a non-conservative amino acid change located in the Globin domain (IPR000971) of the encoded protein sequence. Four of five in-silico tools predict a benign effect of the variant on protein function. The variant allele was found at a frequency of 0.0035 in 251180 control chromosomes in the gnomAD database, including 3 homozygotes. c.20A&gt;T has been reported in the literature in multiple individuals affected with Sickle Cell Disease, an inherited monogenic disease characterized by intravascular sickling, haemolysis, anemia and leukocytosis as well as the association between sickled red blood cells and other blood components (example, Domingos_2014). These data indicate that the variant is very likely to be associated with disease. At least one publication reports experimental evidence evaluating an impact on protein function. The most pronounced variant effect results in decreased solubility of deoxygenated Hb S, and polymerization which leads to the formation of an extensive network of fibers in red blood cells (example, Adachi_1991). Eleven clinical diagnostic laboratories have submitted clinical-significance assessments for this variant to ClinVar after 2014 without evidence for independent evaluation. All laboratories classified the variant as pathogenic. Based on the evidence outlined above, the variant was classified as pathogenic.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">LabCorp Variant Classification Summary - May 2015</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/ft/byid/rtxspsnt/labcorp_variant_classification_method_-_may_2015.pdf</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Sickle cell disease and related diseases</ElementValue>
+        </Name>
+        <XRef DB="MedGen" ID="CN202572" Type="CUI"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="2807005" SubmissionName="SUB7483583">
+    <ClinVarSubmissionID localKey="NCH:2512|OMIM:603903" submittedAssembly="GRCh37" submitter="Institute for Genomic Medicine (IGM) Clinical Laboratory, Nationwide Children's Hospital" submitterDate="2020-05-21"/>
+    <ClinVarAccession Acc="SCV001423600" Version="1" Type="SCV" OrgID="196472" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2020-07-27" DateCreated="2020-07-27"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2018-05-09">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment>[ACMG/AMP: PS3, PM3, PM5, PS4_Moderate, PP5] This alteration is supported by well-established in vitro or in vivo functional studies to have a damaging effect on protein function or splicing [PS3], is detected in trans with a known pathogenic variant [PM3], is a novel missense change at an amino residue where a different missense change has been deemed to be pathogenic [PM5], has previously been observed in multiple unrelated patients with the same phenotype [PS4_Moderate], was reported as a pathogenic/likely pathogenic alteration by a reputable source (ClinVar or other correspondence from a clinical testing laboratory) [PP5].</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Institute for Genomic Medicine (IGM) Clinical Laboratory" ID="NCH:2512"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="3877973" SubmissionName="SUB10465084">
+    <ClinVarSubmissionID localKey="NM_000518.5:c.20A&gt;T|OMIM:603903" submittedAssembly="GRCh37" submitter="Dubai Health Genomic Medicine Center, Dubai Health" submitterDate="2021-10-04"/>
+    <ClinVarAccession Acc="SCV001984022" Version="1" Type="SCV" OrgID="507199" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2021-10-30" DateCreated="2021-10-30"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2021-03-10">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+    <Comment Type="public">The p.Glu7Val variant (also known as Glu6Val and hemoglobin S variant) in HBB has been identified in 1121/24964 (4.5% 4 homozygotes) of African chromosomes by the Genome Aggregation Database. In the homozygous state the p.Glu7Val variant in HBB causes sickle cell anemia. Co-inheritance with a second HBB variant associated with abnormal hemoglobin (such as Hb C Hb D Hb O Hb E and β-thalassemia pathogenic variants) results in sickle cell disease (PMID: 20301551). In summary this variant meets our criteria to be classified as pathogenic for sickle cell disease.</Comment>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="3955101" SubmissionName="SUB10521672">
+    <ClinVarSubmissionID localKey=":Chr.11_5248232_T_A|not specified" submittedAssembly="GRCh37" submitter="H3Africa Consortium" submitterDate="2022-10-12"/>
+    <ClinVarAccession Acc="SCV002014636" Version="2" Type="SCV" OrgID="508299" OrganizationCategory="consortium" OrgType="primary" DateUpdated="2022-10-15" DateCreated="2021-11-13"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2022-10-12">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment>While the frequency of the alternate allele in gnoMAD v2.0.2 is 0.53, its frequency in African populations is &gt;5%, as there is a high prevalence of sickle cell disease in African ancestry individuals.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">Autosomal recessive inheritance</Attribute>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Choudhury A et al. (Nature 2020)</Attribute>
+      <Citation>
+        <ID Source="PubMed">33116287</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <SequenceLocation Assembly="GRCh37" Chr="11" alternateAllele="A" referenceAllele="T" start="5248232" stop="5248232" variantLength="1"/>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">LOC106099062</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hb SS disease</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+    <StudyName>H3Africa</StudyName>
+    <StudyDescription>Analysis of high depth whole genome sequence data from 426 individuals comprising 50 ethnolinguistic groups from Africa</StudyDescription>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="3978181" SubmissionName="SUB10730449">
+    <ClinVarSubmissionID localKey="NM_000518.4:c.20A&gt;T|OMIM:603903" submittedAssembly="GRCh37" submitter="CENTOGENE GmbH and LLC - Guiding Precision Medicine" submitterDate="2021-11-29"/>
+    <ClinVarAccession Acc="SCV002028318" Version="1" Type="SCV" OrgID="279559" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2021-12-04" DateCreated="2021-12-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2021-09-22">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="3983143">
+    <ClinVarSubmissionID localKey="NM_000518.4:c.20A&gt;T|OMIM:603903" submittedAssembly="GRCh37" submitter="Baylor Genetics" submitterDate="2022-02-11"/>
+    <ClinVarAccession Acc="SCV002030204" Version="2" Type="SCV" OrgID="1006" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2022-02-13" DateCreated="2021-12-12"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2022-01-11">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment>This variant was determined to be pathogenic according to ACMG Guidelines, 2015 [PMID:25741868].</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.4:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+    <StudyName>CSER-TexasKidsCanSeq</StudyName>
+    <StudyDescription>The Texas KidsCanSeq Study is part of the Clinical Sequencing Evidence-Generating Research (CSER) consortium funded by the NIH National Human Genome Research Institute.</StudyDescription>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="4031959">
+    <ClinVarSubmissionID localKey="11-5227002-T-A|OMIM:603903" submittedAssembly="GRCh38" submitter="3billion" submitterDate="2026-06-02"/>
+    <ClinVarAccession Acc="SCV002058326" Version="5" Type="SCV" OrgID="507830" OrganizationCategory="other" OrgType="primary" DateUpdated="2026-06-20" DateCreated="2022-01-08"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2026-01-22">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation>
+        <ID Source="PubMed">28356267</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">29542687</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">25023084</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">3267215</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">12124399</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">23591685</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">19460936</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">25023085</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">25203083</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">2296310</ID>
+      </Citation>
+      <Citation>
+        <ID Source="PubMed">1802884</ID>
+      </Citation>
+      <Comment Type="public">The variant is observed in the gnomAD v4.1.0 dataset (total allele frequency: 0.265%). Predicted Consequence/Location: Missense variant Functional studies provide strong evidence of the variant having a damaging effect on the gene or gene product (PMID: 12124399, 1802884, 2296310, 28356267). The same nucleotide change resulting in the same amino acid change has been previously reported as pathogenic/likely pathogenic with strong evidence (ClinVar ID: VCV000015333 /PMID: 3267215 /3billion dataset). The variant has been observed in multiple (&gt;3) similarly affected unrelated individuals (PMID: 25023084, 25023085, 25203083). The variant has been reported to be in trans with a pathogenic variant as either compound heterozygous or homozygous in at least one similarly affected unrelated individual (PMID: 23591685, 29542687). Different missense changes at the same codon (p.Glu7Ala, p.Glu7Gln, p.Glu7Lys, p.Glu7Met) have been reported as pathogenic/likely pathogenic with strong evidence (ClinVar ID: VCV000015126, VCV000036301 /PMID: 19460936, 6129204, 8294201 /3billion dataset). Therefore, this variant is classified as Pathogenic according to the recommendation of ACMG/AMP guideline.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="3billion" ID="11-5227002-T-A"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <TypePlatform>exome sequencing</TypePlatform>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="4047207">
+    <ClinVarSubmissionID localKey="NM_000518.5(HBB):c.20A&gt;T (p.Glu7Val)|Hb SS disease" submittedAssembly="GRCh37" submitter="Genetic Services Laboratory, University of Chicago" submitterDate="2022-12-05"/>
+    <ClinVarAccession Acc="SCV002064353" Version="3" Type="SCV" OrgID="1238" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2022-12-11" DateCreated="2022-01-29"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2022-01-07">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Genetic Services Laboratory" ID="NM_000518.5(HBB):c.20A&gt;T (p.Glu7Val)"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="Preferred">Hb SS disease</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="4064471" SubmissionName="SUB11041369">
+    <ClinVarSubmissionID localKey="MUCKK37|OMIM:603903" submittedAssembly="GRCh37" submitter="Genomics Facility, Ludwig-Maximilians-Universität München" submitterDate="2022-02-07"/>
+    <ClinVarAccession Acc="SCV002073896" Version="2" Type="SCV" OrgID="507363" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2025-04-13" DateCreated="2022-02-13"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2021-12-28">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Genomics Facility" ID="MUCKK37"/>
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">Autosomal recessive inheritance</Attribute>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>biparental</Origin>
+        <Tissue>PBMCs</Tissue>
+        <Species TaxonomyId="9606">human</Species>
+        <Age Type="minimum" age_unit="years">0</Age>
+        <Age Type="maximum" age_unit="years">9</Age>
+        <AffectedStatus>yes</AffectedStatus>
+        <Sex>female</Sex>
+      </Sample>
+      <Method>
+        <NamePlatform>Illumina NextSeq 500 sequencing platform</NamePlatform>
+        <TypePlatform>next-generation sequencing; PCR</TypePlatform>
+        <Description>Agilent V6+UTR exome enrichment, Illumina NextSeq 500 sequencing</Description>
+        <MethodType>clinical testing</MethodType>
+        <MethodAttribute>
+          <Attribute Type="TestName">Whole Exome Sequencing; Sanger method</Attribute>
+        </MethodAttribute>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <TraitSet DateLastEvaluated="2021-11-08" Type="Finding">
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0008346"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0001878"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0030058"/>
+        </Trait>
+      </TraitSet>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <SequenceLocation Assembly="GRCh37" Chr="11" alternateAllele="A" referenceAllele="T" start="5248232" stop="5248232" variantLength="1"/>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="4101862">
+    <ClinVarSubmissionID localKey="NM_000518.5:c.20A&gt;T" localKeyIsSubmitted="1" submittedAssembly="GRCh38" submitter="New York Genome Center" submitterDate="2024-12-09"/>
+    <ClinVarAccession Acc="SCV002097812" Version="2" Type="SCV" OrgID="507558" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2024-12-14" DateCreated="2022-02-20"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2021-02-10">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment>The c.20A&gt;T (p.Glu7Val) variant in HBB (also known as p.Glu6Val) is the most prevalent genotype associated with sickle cell disease [PMID: 25203083]. This variant is an established disease-associated mutation and has been reported as pathogenic by multiple clinical diagnostic laboratories in ClinVar (variant ID: 15333). This variant is identified in gnomAD in 1826 heterozygous individuals, 9 homozygous individuals, with an allele frequency of 1.27e-2. Based on the available evidence, the c.20A&gt;T (p.Glu7Val) variant is classified as pathogenic.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">NYGC Assertion Criteria 2020</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/api/2.0/files/hhfhf6ms/nygc_assertion_criteria_2020.pdf/?format=attachment</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <NamePlatform>NovaSeq 6000</NamePlatform>
+        <MethodType>clinical testing</MethodType>
+        <MethodAttribute>
+          <Attribute Type="TestName">whole genome sequencing</Attribute>
+        </MethodAttribute>
+      </Method>
+      <ObservedData>
+        <Attribute Type="NumberMosaic" integerValue="0"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="CompoundHeterozygote" integerValue="1"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SecondaryFinding">no</Attribute>
+      </ObservedData>
+      <TraitSet Type="Finding">
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0001250"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0000750"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0000790"/>
+        </Trait>
+        <Comment>Hemoglobin SC disease</Comment>
+      </TraitSet>
+    </ObservedIn>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <NumberTested>1</NumberTested>
+      </Sample>
+      <Method>
+        <NamePlatform>NovaSeq 6000</NamePlatform>
+        <MethodType>clinical testing</MethodType>
+        <MethodAttribute>
+          <Attribute Type="TestName">whole genome sequencing</Attribute>
+        </MethodAttribute>
+      </Method>
+      <ObservedData>
+        <Attribute Type="NumberMosaic" integerValue="0"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SingleHeterozygote" integerValue="1"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="SecondaryFinding">no</Attribute>
+      </ObservedData>
+      <TraitSet Type="Finding">
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0001249"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0002342"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0000717"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0000365"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0001263"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0001537"/>
+        </Trait>
+        <Trait ClinicalFeaturesAffectedStatus="present" Type="Finding">
+          <XRef DB="HP" ID="HP:0001903"/>
+        </Trait>
+      </TraitSet>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+    <StudyName>CSER-NYCKidSeq</StudyName>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="5002451">
+    <ClinVarSubmissionID localKey="sa_pathology/molecular_genetics_frome_rd/vc13630" localKeyIsSubmitted="1" submitter="Genetics and Molecular Pathology, SA Pathology" submitterDate="2022-12-11"/>
+    <ClinVarAccession Acc="SCV002556497" Version="2" Type="SCV" OrgID="506043" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2022-12-17" DateCreated="2022-08-08"/>
+    <AdditionalSubmitters>
+      <SubmitterDescription OrgID="508197" SubmitterName="Shariant Australia, Australian Genomics" Type="behalf" category="consortium"/>
+    </AdditionalSubmitters>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2020-02-06">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment>PS4, PS3, PP1, PP5, PP4.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">Autosomal recessive inheritance</Attribute>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+      <AttributeSet>
+        <Attribute Type="SubmitterVariantId">ALLELE_532</Attribute>
+      </AttributeSet>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="5049350" SubmissionName="SUB12159843">
+    <ClinVarSubmissionID localKey="53615827|OMIM:603903" submittedAssembly="GRCh37" submitter="Greenwood Genetic Center Diagnostic Laboratories, Greenwood Genetic Center" submitterDate="2022-10-14"/>
+    <ClinVarAccession Acc="SCV002583820" Version="1" Type="SCV" OrgID="1019" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2022-10-22" DateCreated="2022-10-22"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2022-08-10">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment>PS3, PS4, PM3, PP1</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Greenwood Genetic Center Diagnostic Laboratories" ID="53615827"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="7184926" SubmissionName="SUB12995308">
+    <ClinVarSubmissionID localKey="SUB12995308" submittedAssembly="hg19" submitter="Lifecell International Pvt. Ltd" submitterDate="2023-03-28" title="SUB12995308"/>
+    <ClinVarAccession Acc="SCV003845197" Version="1" Type="SCV" OrgID="507720" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2023-04-01" DateCreated="2023-04-01"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification>
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation Type="general">
+        <ID Source="PubMed">30002798</ID>
+      </Citation>
+      <Comment>A Heterozygous Missense variant c.20A&gt;T in Exon 1 of the HBB gene that results in the amino acid substitution p.Glu7Val was identified. The observed variant has a minor allele frequency of 0.00348% in gnomAD exomes and genomes, respectively. The severity of the impact of this variant on the protein is medium, based on the effect of the protein and REVEL score. Rare Exome Variant Ensemble Learner (REVEL) is an ensembl method for predicting the pathogenicity of missense variants based on a combination of scores from 13 individual tools: MutPred, FATHMM v2.3, VEST 3.0, PolyPhen-2, SIFT, PROVEAN, MutationAssessor, MutationTaster, LRT, GERP++, SiPhy, phyloP, and phastCons. The REVEL score for an individual missense variant can range from 0 to 1, with higher scores reflecting greater likelihood that the variant is disease-causing. ClinVar has also classified this variant as Pathogenic, Likely Benign, and Conflicting Interpretations (Variant ID: 15333). This variant has previously been reported for sickle cell anemia by Jaripour ME, et, al., 2018. Experimental studies have shown that this missense change affects HBB function by Eshbach ML, et, al, 2017. Based on the above evidence this variant has been classified as Pathogenic according to the ACMG guidelines.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">Autosomal recessive inheritance</Attribute>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Ethnicity>Asian</Ethnicity>
+        <GeographicOrigin>India</GeographicOrigin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <NamePlatform>NovaSeq 6000</NamePlatform>
+        <TypePlatform>Next-generation exome sequencing</TypePlatform>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="CompoundHeterozygote" integerValue="1"/>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <AttributeSet>
+          <Attribute Type="Location">NM_000518.5:exon 1</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="dbSNP" ID="rs334"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="7528546" SubmissionName="SUB13748295">
+    <ClinVarSubmissionID localKey="11-5248232-T-A|OMIM:603903" submittedAssembly="GRCh37" submitter="Genomics And Bioinformatics Analysis Resource, Columbia University" submitterDate="2023-08-09"/>
+    <ClinVarAccession Acc="SCV004024078" Version="1" Type="SCV" OrgID="509221" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2023-08-13" DateCreated="2023-08-13"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification>
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Genomics And Bioinformatics Analysis Resource" ID="11-5248232-T-A"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>research</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+    <Comment>Homozygous</Comment>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="7575263">
+    <ClinVarSubmissionID localKey="40207400659" localKeyIsSubmitted="1" submittedAssembly="GRCh37" submitter="Neuberg Centre For Genomic Medicine, NCGM" submitterDate="2025-05-02"/>
+    <ClinVarAccession Acc="SCV004048527" Version="3" Type="SCV" OrgID="508108" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2025-05-25" DateCreated="2023-10-28"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2024-02-01">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment>The missense c.20A&gt;T (p.Glu7Val) variant in the HBB gene has been reported previously in homozygous and compound heterozygous states in multiple individuals affected with HBB-related sickle cell anemia (Kutlar et al. 2010; Meher et al., 2016). It is the most common pathogenic HBB variant in individuals of African ancestry. Experimental studies have shown that this missense change affects HBB function (Eshbach ML et al., 2017). The variant usually occurs as an asymptomatic trait, as a mild-tointermediate microcytic condition in combination with b-thalassemia (b-thal), as a severe sickle cell disease, and more rarely, in cultures with traditions of high consanguinity, in the homozygous state, again, a rather asymptomatic condition (Das et al., 2015).</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Neuberg Centre For Genomic Medicine" ID="91"/>
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">Autosomal recessive inheritance</Attribute>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="9143772" SubmissionName="Exome-1-2024">
+    <ClinVarSubmissionID localKey="7062|OMIM:603903" submittedAssembly="GRCh37" submitter="Genomic Research Center, Shahid Beheshti University of Medical Sciences" submitterDate="2024-04-22"/>
+    <ClinVarAccession Acc="SCV004934109" Version="2" Type="SCV" OrgID="504864" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2025-04-13" DateCreated="2024-05-01"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2024-04-22">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <ExternalID DB="Genomic Research Center" ID="7062"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>unknown</Origin>
+        <GeographicOrigin>Iran</GeographicOrigin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <Sex>female</Sex>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="9796651">
+    <ClinVarSubmissionID localKey="141900.0243_SICKLE CELL DISEASE" submitter="OMIM" submitterDate="2023-09-15" title="HBB, GLU6VAL_SICKLE CELL DISEASE"/>
+    <ClinVarAccession Acc="SCV005046837" Version="1" Type="SCV" OrgID="3" OrganizationCategory="resource" OrgType="primary" DateUpdated="2024-06-09" DateCreated="2024-06-09"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2011-12-02">
+      <ReviewStatus>no assertion criteria provided</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to included disease"/>
+    <ExternalID DB="OMIM" ID="141900.0243" Type="Allelic variant"/>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species>human</Species>
+        <AffectedStatus>not provided</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>literature only</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">The change from glutamic acid to valine in sickle hemoglobin was reported by Ingram (1959). Ingram (1956) had reported that the difference between hemoglobin A and hemoglobin S lies in a single tryptic peptide. His analysis of this peptide, peptide 4, was possible by the methods developed by Sanger for determining the structure of insulin and Edman's stepwise degradation of peptides.</Attribute>
+        <Citation>
+          <ID Source="PubMed">13852872</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">13369537</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Kan and Dozy (1978) used the HpaI restriction endonuclease polymorphism (actually the linkage principle) to make the prenatal diagnosis of sickle cell anemia (603903). As described in 143020, when 'normal' DNA is digested with HpaI, the beta-globin gene is contained in a fragment 7.6 kilobases long. In persons of African extraction 2 variants were detected, 7.0 kb and 13.0 kb long. These variants resulted from alteration in the normal HpaI recognition site 5000 nucleotides to the 3-prime side of the beta-globin gene. The 7.6 and 7.0 kb fragments were present in persons with Hb A, while 87% of persons with Hb S had the 13.0 kb variant. The method is sufficiently sensitive that the cells in 15 ml of uncultured amniotic fluid sufficed. Restriction enzyme studies indicate that whereas Hb S and Hb C originated against the same genetic background (as independent mutations) and the Hb S in the Mediterranean littoral probably is the same mutation as the West African Hb S, Hb S in Asia is apparently a separate mutation. It does not show association with the noncoding polymorphism (Kan and Dozy, 1979).</Attribute>
+        <Citation>
+          <ID Source="PubMed">909565</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">81926</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+        <XRef DB="OMIM" ID="143020" Type="MIM"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Mears et al. (1981) used the linkage of the sickle gene with restriction polymorphisms to trace the origin of the sickle gene in Africa. They found evidence that 2 different chromosomes bearing sickle genes were subjected to selection and expansion in 2 physically close but ethnically separate regions of West Africa, with subsequent diffusion to other areas of Africa. The restriction enzyme MnlI recognizes the sequence G-A-G-G, which also is eliminated by the sickle mutation. The MstII enzyme recognizes the sequence C-C-T-N-A-G-G. Predictably, the resulting fragments are larger than those produced by some other enzymes, and MstII is, therefore, particularly useful in prenatal diagnosis (Wilson et al., 1982). The sickle cell mutation can be identified directly in DNA by use of either of 2 restriction endonucleases, DdeI or MstII (Geever et al., 1981; Kazazian, 1982). The nucleotide substitution alters a specific cleavage site recognized by each of these 2 enzymes. The fifth, sixth, and seventh codons of Hb A are CCT-GAG-GAG; in Hb S, they are CCT-GTG-GAG. The recognition site for DdeI is C-T-N-A-G, in which N = any nucleoside. Chang and Kan (1982) and Orkin et al. (1982) found that the assay using the restriction enzyme MstII is sufficiently sensitive that it can be applied to uncultured amniotic fluid cells. The enzyme DdeI requires that the amniotic cells be cultured to obtain enough DNA for the assay.</Attribute>
+        <Citation>
+          <ID Source="PubMed">6268660</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">6285354</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">6272289</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">3048433</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">9859938</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">6280057</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Antonarakis et al. (1984) applied the Kazazian haplotype method to the study of the origin of the sickle mutation in Africans. Among 170 beta-S bearing chromosomes, 16 different haplotypes of polymorphic sites were found. The 3 most common beta-S haplotypes, accounting for 151 of the 170, were only rarely seen in chromosomes bearing the beta-A gene in these populations (6 out of 47). They suggested the occurrence of up to 4 independent mutations and/or interallelic gene conversions. By haplotype analysis of the beta-globin gene cluster in cases of Hb S in different parts of Africa, Pagnier et al. (1984) concluded that the sickle mutation arose at least 3 times on separate preexisting chromosomal haplotypes. The Hb S gene is closely linked to 3 different haplotypes of polymorphic endonuclease restriction sites in the beta-like gene cluster: one prevalent in Atlantic West Africa, another in central West Africa, and the last in Bantu-speaking Africa (equatorial, East, and southern Africa). Nagel et al. (1985) found hematologic differences between the first 2 types explicable probably by differences in fetal hemoglobin production. Ramsay and Jenkins (1987) found that 20 of 23 sickle-associated haplotypes in southern-African Bantu-speaking black subjects were the same as those found commonly in the Central African Republic, a finding providing the first convincing biologic evidence for the common ancestry of geographically widely separated speakers of languages belonging to the Bantu family. The 3 haplotypes seen with the beta-S gene in Africa are referred to as Senegal, Benin, and Bantu. The 'Bantu line' extends across the waist of Africa; south of the line, Bantu languages are spoken. Based on their study, Ramsay and Jenkins (1987) suggested that the sickle cell mutation arose only once in the Bantu speakers, presumably in their nuclear area of origin, before the Bantu expansion occurred about 2,000 years ago. In Yaounde, the capital city of Cameroon, Lapoumeroulie et al. (1992) observed a novel RFLP pattern in the study of beta-S chromosomes. This chromosome contained an A-gamma-T gene and the RFLP haplotype was different from all the other beta(S) chromosomes in both the 5-prime and 3-prime regions. All the carriers of this specific chromosome belonged to the Eton ethnic group and originated from the Sanaga river valley.</Attribute>
+        <Citation>
+          <ID Source="PubMed">6583683</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">6584911</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">2579336</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">2891298</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">1376298</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Kulozik et al. (1986) found that the sickle gene in Saudi Arabia and on the west and east coasts of India exists in a haplotype not found in Africa. They concluded that the data are most consistent with an independent Asian origin of the sickle cell mutation. The distribution of the Asian beta-S-haplotype corresponded to the reported geographic distribution of a mild clinical phenotype of homozygous SS disease. Ragusa et al. (1988) found that the beta-S gene in Sicily is in linkage disequilibrium with the Benin haplotype, the same haplotype observed among sickle cell anemia patients from Central West Africa. In addition, this haplotype is either nonexistent or very rare among nonsickling Sicilian persons. They concluded that the beta-S gene was introduced into Sicily from North Africa and that the gene flow originated in Central West Africa, traveling north through historically well-defined trans-Saharan commercial routes.</Attribute>
+        <Citation>
+          <ID Source="PubMed">3752087</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">2893541</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Zeng et al. (1994) indicated that 5 different haplotypes associated with Hb S had been described, 4 in Africa (Bantu, Benin, Senegal, and Cameroon) and 1 found in both India and Saudi Arabia (Chebloune et al., 1988). There is a correlation between disease severity and haplotype for at least the 2 extremes of severity: patients with the Indian/Arabian haplotype have the mildest course of disease, while those with the Bantu haplotype exhibit the most severe course. Nucleotide -530 is a binding site for a protein called BP1 (601911), which may be a repressor of the HBB gene. BP1 binds with the highest affinity to the Indian haplotype sequence and with the weakest affinity to the Bantu sequence, which might explain the differences in clinical course in these different population groups. Zeng et al. (1994) demonstrated the same sequence at -530 bp in patients with the Arabian haplotype as in Indian sickle cell anemia patients. This supports the idea of a common origin of the sickle cell mutation in individuals in India and Saudi Arabia.</Attribute>
+        <Citation>
+          <ID Source="PubMed">8199597</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">2898142</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="601911" Type="MIM"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Sammarco et al. (1988) presented further strong evidence that the Hb S gene in Sicily was brought by North African populations, probably during the Muslim invasions.</Attribute>
+        <Citation>
+          <ID Source="PubMed">2898460</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Currat et al. (2002) studied the genetic diversity of the beta-globin gene cluster in an ethnically well-defined population, the Mandenka from eastern Senegal. The absence of recent admixture and amalgamation in this population permitted application of population genetics methods to investigate the origin of the sickle cell mutation (Flint et al., 1993) and to estimate its age. The frequency of the sickle cell mutation in the Mandenka was estimated as 11.7%. The mutation was found strictly associated with the single Senegal haplotype. Approximately 600 bp of the upstream region of the beta-globin gene were sequenced for 94 chromosomes, showing the presence of 4 transversions, 5 transitions, and a composite microsatellite polymorphism. The sequence of 22 chromosomes carrying the sickle mutation was also identical to the previously defined Senegal haplotype, suggesting that the mutation is very recent. Maximum likelihood estimates of the age of the mutation using Monte Carlo simulations were 45 to 70 generations (1,350-2,100 years) for different demographic scenarios.</Attribute>
+        <Citation>
+          <ID Source="PubMed">11741197</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">8462981</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Embury et al. (1987) described a new method for rapid prenatal diagnosis of sickle cell anemia by DNA analysis. The first step involved a 200,000-fold enzymatic amplification of the specific beta-globin DNA sequences suspected of carrying the sickle mutation. Next, a short radiolabelled synthetic DNA sequence homologous to normal beta-A-globin gene sequences is hybridized to the amplified target sequence. The hybrid duplexes are then digested sequentially with 2 restriction endonucleases. The presence of the beta-A or beta-S gene sequence in the amplified target DNA from the patient determines whether the beta-A hybridization probe anneals perfectly or with a single nucleotide mismatch. This difference affects the restriction enzyme digestion of the DNA and the size of the resulting radiolabelled digestion products which can be distinguished by electrophoresis followed by autoradiography. The method was sufficiently sensitive and rapid that same-day prenatal diagnosis using fetal DNA was possible. The same test could be applied to the diagnosis of hemoglobin C disease. Hemoglobin C (Georgetown) also sickles. See Herrick (1910), Sherman (1940), Neel (1949), Pauling et al. (1949), Allison (1954), Ingram (1956, 1957, 1959), Chang and Kan (1981), and Shalev et al. (1988).</Attribute>
+        <Citation>
+          <ID Source="PubMed">3821796</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">11501714</ID>
+        </Citation>
+        <Citation>
+          <CitationText>Sherman, I. J. The sickling phenomenon, with special reference to the difference of sickle cell anemia from the sickle cell trait. Bull. Johns Hopkins Hosp. 67: 309-324, 1940.</CitationText>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">13066514</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">15395398</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">13115700</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">13369537</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">13464827</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">13852872</ID>
+        </Citation>
+        <Citation>
+          <CitationText>Chang, J. C., Temple, G. F., Trecartin, R. F., Kan, Y. W. Beta-zero thalassemia: a nonsense mutation in man, and its correction in vitro. (Abstract) Clin. Res. 27: 457A, 1979.</CitationText>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">3354556</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Barany (1991) described a new assay designed to detect single base substitutions using a thermostable enzyme similar to the DNA polymerase used in PCR. This enzyme, DNA ligase, specifically links adjacent oligonucleotides only when the nucleotides are perfectly base-paired at the junction. In the presence of a second set of adjacent oligonucleotides, complementary to the first set and the target, the oligonucleotide products may be exponentially amplified by thermal cycling of the ligation reaction. Because a single base mismatch precludes ligation and amplification, it will be easily distinguished. Barany (1991) demonstrated the utility of the method in discriminating between normal and sickle globin genotypes from 10 microliter blood samples.</Attribute>
+        <Citation>
+          <ID Source="PubMed">1986365</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Prezant and Fischel-Ghodsian (1992) described a trapped-oligonucleotide nucleotide incorporation (TONI) assay for the screening of a mitochondrial polymorphism and also showed that it could distinguish the genotypes of hemoglobins A/C, A/A, A/S, and S/S. The method was considered particularly useful for diagnosing mutations that do not produce alterations detectable by restriction enzyme analysis. It also requires only a single oligonucleotide and no electrophoretic separation of the allele-specific products. It represents an improved and simplified modification of the allele-specific primer extension methods. (TONI, the acronym for the method, is also the given name of the first author.)</Attribute>
+        <Citation>
+          <ID Source="PubMed">1301203</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Grosveld et al. (1987) identified dominant control region (DCR) sequences that flank the human beta-globin locus and direct high-level, copy-number-dependent expression of the human beta-globin gene in erythroid cells in transgenic mice. By inserting a construct that included 2 human alpha genes and the defective human beta-sickle gene, all driven by the DCR sequences, Greaves et al. (1990) produced 2 mice with relatively high levels of human Hb S in their red cells. Use of this as an animal model for the study of this disease was suggested.</Attribute>
+        <Citation>
+          <ID Source="PubMed">3690667</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">2296310</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Turhan et al. (2002) presented evidence suggesting that a pathogenetic mechanism in sickle cell vasoocclusion may reside in adherent leukocytes. Using intravital microscopy in mice expressing human sickle hemoglobin, they demonstrated that SS red blood cells bind to adherent leukocytes in inflamed venules, producing vasoocclusion of cremasteric venules. SS mice deficient in P- and E-selectins, which display defective leukocyte recruitment to the vessel wall, were protected from vasoocclusion. Thus, drugs targeting SS RBC-leukocyte or leukocyte-endothelial interactions might prevent or treat the vascular complications of this disease.</Attribute>
+        <Citation>
+          <ID Source="PubMed">11880644</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Nitric oxide (NO), essential for maintaining vascular tone, is produced from arginine by NO synthase. Plasma arginine levels are low in sickle cell anemia, and Romero et al. (2002) reported that the sickle transgenic mouse model has low plasma arginine. They supplemented these mice with a 4-fold increase in arginine over a period of several months. Mean corpuscular hemoglobin concentration decreased and the percent high-density red cells was reduced. Romero et al. (2002) concluded that the major mechanism by which arginine supplementation reduces red cell density in these mice is by inhibiting the Ca(++)-activated K(+) channel.</Attribute>
+        <Citation>
+          <ID Source="PubMed">11830454</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">In a Jamaican study, Serjeant et al. (1968) described 60 patients with homozygous sickle cell disease who were 30 years of age or older, and Platt et al. (1994) estimated a median survival of 42 to 48 years. Serjeant et al. (2007) stated that the sickle cell clinic at the University of West Indies had treated 102 patients (64.7% women) who survived beyond their 60th birthday. None of the patients received hydroxyurea, and only 2 patients with renal impairment received regular transfusions. The ages of the patients ranged from 60.2 to 85.6 years. Measurement of fetal hemoglobin levels suggested that higher fetal hemoglobin levels probably conferred protection in childhood. The major clinical problems emerging with age were renal impairment and decreased levels of hemoglobin.</Attribute>
+        <Citation>
+          <ID Source="PubMed">4232783</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">7993409</ID>
+        </Citation>
+        <Citation>
+          <ID Source="PubMed">17287491</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Kwiatkowski (2005) noted that HbS homozygotes have sickle-cell disease, whereas heterozygosity confers a 10-fold increase in protection from life-threatening malaria (611162) and lesser protection against mild malaria.</Attribute>
+        <Citation>
+          <ID Source="PubMed">16001361</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="611162" Type="MIM"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Cholera et al. (2008) found that P. falciparum (Pf)-infected HbA/HbS erythrocytes did not bind to microvascular endothelial cells as well as Pf-infected HbA/HbA erythrocytes. Reduced binding correlated with altered display of the major Pf cytoadherence ligand on erythrocyte membranes. Cholera et al. (2008) noted that this protective mechanism had features in common with that of HbC (141900.0038), and they suggested that weakening of cytoadherence interactions may influence the degree of malaria protection in HbA/HbS children.</Attribute>
+        <Citation>
+          <ID Source="PubMed">18192399</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Modiano et al. (2008) adopted 2 partially independent haplotypic approaches to study the Mossi population in Burkina Faso, where both the HbS and HbC alleles are common. They showed that both alleles are monophyletic, but that the HbC allele has acquired higher recombinatorial and DNA slippage haplotypic variability or linkage disequilibrium decay and is likely older than HbS. Modiano et al. (2008) inferred that the HbC allele has accumulated mainly through recessive rather than a semidominant mechanism of selection.</Attribute>
+        <Citation>
+          <ID Source="PubMed">18048408</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Gouagna et al. (2010) used cross-sectional surveys of 3,739 human subjects and transmission experiments involving 60 children and over 6,000 mosquitoes in Burkina Faso, West Africa, to test whether the HBB variants HbC and HbS, which are protective against malaria, are associated with transmission of the parasite from the human host to the Anopheles mosquito vector. They found that HbC and HbS were associated with significant 2-fold in vivo (P = 1.0 x 10(-6)) and 4-fold ex vivo (P = 7.0 x 10(-5)) increases of parasite transmission from host to vector. In addition, mean oocyte densities were particularly high in mosquitoes fed from HbS carriers.</Attribute>
+        <Citation>
+          <ID Source="PubMed">20305663</ID>
+        </Citation>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Ferreira et al. (2011) demonstrated that wildtype mice or mice expressing normal human Hb, but not mice expressing Hbs, developed experimental cerebral malaria (ECM) 6 to 12 days after infection with the murine malaria parasite, Plasmodium berghei. The Hbs mice eventually succumbed to the unrelated condition of hyperparasitemia-induced anemia. Tolerance to Plasmodium infection was associated with high levels of Hmox1 (141250) expression in hematopoietic cells, and mice expressing Hbs became susceptible to ECM when Hmox1 expression was inhibited. Hbs induced expression of Hmox1 in an Nrf2 (NFE2L2; 600492)-dependent manner, which inhibited the production of chemokines and Cd8-positive T cells associated with ECM pathogenesis. Ferreira et al. (2011) concluded that sickle hemoglobin suppresses the onset of ECM via induction of HMOX1 and the production of carbon monoxide, which inhibits the accumulation of free heme, affording tolerance to Plasmodium infection.</Attribute>
+        <Citation>
+          <ID Source="PubMed">21529713</ID>
+        </Citation>
+        <XRef DB="OMIM" ID="141250" Type="MIM"/>
+        <XRef DB="OMIM" ID="600492" Type="MIM"/>
+      </ObservedData>
+      <ObservedData>
+        <Attribute Type="Description">Cyrklaff et al. (2011) found that HbS and HbC affect the trafficking system that directs parasite-encoded proteins to the surface of infected erythrocytes. Cryoelectron tomography revealed that P. falciparum generates a host-derived actin cytoskeleton within the cytoplasm of wildtype red blood cells that connects the Maurer clefts with the host cell membrane and to which transport vesicles are attached. The actin cytoskeleton and the Maurer clefts were aberrant in erythrocytes containing HbS or HbC. Hemoglobin oxidation products, enriched in HbS and HbC erythrocytes, inhibited actin polymerization in vitro and may account for the protective role in malaria.</Attribute>
+        <Citation>
+          <ID Source="PubMed">22075726</ID>
+        </Citation>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Preferred">HBB, GLU6VAL</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="NonHGVS">GLU6VAL</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="OMIM" ID="141900.0243" Type="Allelic variant"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <Name>
+          <ElementValue Type="included">SICKLE CELL DISEASE</ElementValue>
+        </Name>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="14204211" SubmissionName="SUB15932156">
+    <ClinVarSubmissionID localKey="NM_000518.5:c.20A&gt;T|OMIM:603903" submittedAssembly="GRCh38" submitter="Variantyx, Inc." submitterDate="2026-01-13"/>
+    <ClinVarAccession Acc="SCV007448816" Version="1" Type="SCV" OrgID="506526" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2026-02-15" DateCreated="2026-02-15"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2025-03-27">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment Type="public">This is a nonsynonymous variant in the HBB gene (OMIM: 141900). Pathogenic variants in this gene have been associated with autosomal recessive sickle cell anemia. This variant has been identified in the homozygous or compound heterozygous state in at least eleven unrelated patients (PM3_VeryStrong). Functional studies have shown that this variant alters HBB protein function (PMID: 1802884) (PS3). This variant lies within a known hotspot for pathogenic variants or a well-established critical functional domain of the HBB protein (PMID: 22028795) (PM1). Computational algorithms produce conflicting evidence regarding the predicted functional impact of this variant (REVEL score: 0.535). This variant has a 4.9487% maximum allele frequency in non-founder control populations (https://gnomad.broadinstitute.org/). Based on the current evidence, this variant is classified as pathogenic for autosomal recessive sickle cell anemia.While heterozygosity for the p.Glu7Val variant is insufficient to cause sickle cell anemia, it is associated with sickle cell trait (PMID: 20301551).</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">Variantyx Assertion Criteria 2022</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/api/2.0/files/2zdwovk5/variantyx_assertion_criteria_2022.pdf/?format=attachment</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>maternal</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="14362706" SubmissionName="SUB16026715">
+    <ClinVarSubmissionID localKey="SUB16026715" submittedAssembly="GRCh38" submitter="Department of Molecular Genetics, Istishari Arab Hospital" submitterDate="2026-03-10" title="SUB16026715"/>
+    <ClinVarAccession Acc="SCV007496267" Version="1" Type="SCV" OrgID="509930" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2026-03-14" DateCreated="2026-03-14"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2026-02-26">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Citation Type="general">
+        <ID Source="PubMed">25203083</ID>
+      </Citation>
+      <Citation Type="general">
+        <ID Source="PubMed">12124399</ID>
+      </Citation>
+      <Citation Type="general">
+        <ID Source="PubMed">1802884</ID>
+      </Citation>
+      <Citation Type="general">
+        <ID Source="PubMed">19460936</ID>
+      </Citation>
+      <Citation Type="general">
+        <ID Source="PubMed">2296310</ID>
+      </Citation>
+      <Citation Type="general">
+        <ID Source="PubMed">23591685</ID>
+      </Citation>
+      <Citation Type="general">
+        <ID Source="PubMed">25023084</ID>
+      </Citation>
+      <Citation Type="general">
+        <ID Source="PubMed">25023085</ID>
+      </Citation>
+      <Citation Type="general">
+        <ID Source="PubMed">28356267</ID>
+      </Citation>
+      <Citation Type="general">
+        <ID Source="PubMed">29542687</ID>
+      </Citation>
+      <Citation Type="general">
+        <ID Source="PubMed">3267215</ID>
+      </Citation>
+      <Citation Type="general">
+        <ID Source="PubMed">19460936</ID>
+      </Citation>
+      <Citation Type="general">
+        <ID Source="PubMed">6129204</ID>
+      </Citation>
+      <Citation Type="general">
+        <ID Source="PubMed">8294201</ID>
+      </Citation>
+      <Comment Type="public">The HBB variant c.20A&gt;T, p.Glu7Val creates an amino acid change from Glu to Val at position 7. The variant is observed in the gnomAD v4.1.0 dataset (total allele frequency: &lt;0.265%). This variant is the most prevalent genotype associated with sickle cell disease (PMID: The HBB variant c.20A&gt;T, p.Glu7Val creates an amino acid change from Glu to Val at position 7. The variant is observed in the gnomAD v4.1.0 dataset (total allele frequency: &lt;0.265%). This variant is the most prevalent genotype associated with sickle cell disease (PMID: 25203083 12124399‚ 1802884‚ 19460936‚ 2296310‚ 23591685‚ 25023084‚ 25023085‚ 28356267‚ 29542687‚ 3267215). It is classified as pathogenic according to the recommendations of ACMG/AMP/ClinGen SVI guidelines. ). Different missense changes at the same codon (p.Glu7Ala, p.Glu7Gln, p.Glu7Lys, p.Glu7Met) have been reported as pathogenic/likely pathogenic with strong evidence (PMID: 19460936, 6129204, 8294201). It is classified as pathogenic according to the recommendations of ACMG/AMP/ClinGen SVI guidelines.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="ModeOfInheritance">Autosomal recessive inheritance</Attribute>
+    </AttributeSet>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <Name>
+          <ElementValue Type="Alternate">p.Glu7Val</ElementValue>
+        </Name>
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Name>
+            <ElementValue Type="Preferred">hemoglobin subunit beta</ElementValue>
+          </Name>
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+        <XRef DB="dbSNP" ID="rs334"/>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="14366851" SubmissionName="SUB16071046">
+    <ClinVarSubmissionID localKey="NM_000518.5:c.20A&gt;T|OMIM:603903" submittedAssembly="GRCh38" submitter="OLLIN Analises Genomicas, OLLIN" submitterDate="2026-03-19"/>
+    <ClinVarAccession Acc="SCV007520910" Version="1" Type="SCV" OrgID="510370" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2026-03-28" DateCreated="2026-03-28"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2026-02-13">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment Type="public">PS1, PS4, PS3,PM3_VS, PM5</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines 2015 PMID 25741868</Attribute>
+      <Citation>
+        <URL>https://submit.ncbi.nlm.nih.gov/api/2.0/files/haynurcp/acmg_guidelines_-_2015_-_pmid_25741868.pdf/?format=attachment</URL>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <GeographicOrigin>Brazil</GeographicOrigin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>unknown</AffectedStatus>
+        <Sex>female</Sex>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="VariantAlleles" integerValue="1"/>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="14604239" SubmissionName="SUB16327547">
+    <ClinVarSubmissionID localKey="NM_000518.5:c.20A&gt;T|OMIM:603903" submittedAssembly="GRCh37" submitter="Clinical Genomics Laboratory, Washington University in St. Louis" submitterDate="2026-07-13"/>
+    <ClinVarAccession Acc="SCV007654169" Version="1" Type="SCV" OrgID="505219" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2026-08-04" DateCreated="2026-08-04"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification DateLastEvaluated="2025-10-24">
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+      <Comment Type="public">The HBB c.20A&gt;T (p.Glu7Val), also known as p.Glu6Val or HbS (HbVar ID 226), variant has been reported in many individuals affected by sickle cell disease (SCD) and is the most prevalent genotype associated with this phenotype in the homozygous state (Hb S/S) (Yawn BP et al., PMID: 25203083). This variant has been reported in the ClinVar database as a germline pathogenic variant by 64 submitters. The highest population minor allele frequency in the population database Genome Aggregation Database (v.4.1.0) is 4.94% in the African population. Computational predictors are uncertain about the impact of this variant on HBB function. Functional studies show recapitulation of the human phenotype in mouse models, including the erythrocytes of these mice sickling readily upon deoxygenation. Irreversibly sickled cells in the mouse with high levels of HbS indicate that this variant impacts protein function (Greaves DR et al., PMID: 2296310). Another variant in the same codon, c.19G&gt;A (p.Glu7Lys), also known as Hb C, has been reported in several individuals with SCD and is also classified as pathogenic (ClinVar Variation ID: 15126; Bender MA et al., PMID: 20301551). Based on available information and the ACMG/AMP guidelines for variant interpretation (Richards S et al., PMID: 25741868), this variant is classified as pathogenic.</Comment>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>yes</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+  <ClinVarAssertion ID="15461424" SubmissionName="SUB16522184">
+    <ClinVarSubmissionID localKey="NM_000518.5:c.20A&gt;T|OMIM:603903" submittedAssembly="GRCh38" submitter="Kariminejad - Najmabadi Pathology &amp; Genetics Center" submitterDate="2026-09-30"/>
+    <ClinVarAccession Acc="SCV008128317" Version="1" Type="SCV" OrgID="506221" OrganizationCategory="laboratory" OrgType="primary" DateUpdated="2026-10-31" DateCreated="2026-10-31"/>
+    <RecordStatus>current</RecordStatus>
+    <Classification>
+      <ReviewStatus>criteria provided, single submitter</ReviewStatus>
+      <GermlineClassification>Pathogenic</GermlineClassification>
+    </Classification>
+    <Assertion Type="variation to disease"/>
+    <AttributeSet>
+      <Attribute Type="AssertionMethod">ACMG Guidelines, 2015</Attribute>
+      <Citation>
+        <ID Source="PubMed">25741868</ID>
+      </Citation>
+    </AttributeSet>
+    <ObservedIn>
+      <Sample>
+        <Origin>germline</Origin>
+        <Species TaxonomyId="9606">human</Species>
+        <AffectedStatus>no</AffectedStatus>
+      </Sample>
+      <Method>
+        <MethodType>clinical testing</MethodType>
+      </Method>
+      <ObservedData>
+        <Attribute Type="Description">not provided</Attribute>
+      </ObservedData>
+      <Comment Type="public">This variant was identified through clinical carrier screening in an individual without a reported clinical phenotype associated with the condition.</Comment>
+    </ObservedIn>
+    <MeasureSet Type="Variant">
+      <Measure Type="Variation">
+        <AttributeSet>
+          <Attribute Type="HGVS">NM_000518.5:c.20A&gt;T</Attribute>
+        </AttributeSet>
+        <MeasureRelationship Type="variant in gene">
+          <Symbol>
+            <ElementValue Type="Preferred">HBB</ElementValue>
+          </Symbol>
+        </MeasureRelationship>
+      </Measure>
+    </MeasureSet>
+    <TraitSet Type="Disease">
+      <Trait Type="Disease">
+        <XRef DB="OMIM" ID="603903" Type="MIM"/>
+      </Trait>
+    </TraitSet>
+  </ClinVarAssertion>
+</ClinVarSet>
+</ClinVarResult-Set>
